@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 伊斯坦布尔乒乓球世青赛 · U19单打",
-      "snapshot_at": "2026-11-28T15:30:00Z",
+      "snapshot_at": "2026-11-28T16:31:55Z",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Europe/Istanbul"
     },
@@ -4024,7 +4024,7 @@
           }
         ],
         "rule": "late",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-11-28T22:45:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -4032,7 +4032,40 @@
           ],
           "verified_at": "2026-11-28T00:00:00Z"
         },
-        "blocker": "计划开赛时间已过，尚无可交叉核验的完赛逐局比分。"
+        "games": [
+          [
+            19,
+            17
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            11,
+            3
+          ]
+        ],
+        "result_for": [
+          "girls-goda",
+          "girls-hochart"
+        ],
+        "completed_date": "2026-11-28",
+        "verification": {
+          "source_ids": [
+            "gsa-results-nov28",
+            "gugu-results-nov28"
+          ],
+          "verified_at": "2026-11-28T16:31:55Z"
+        }
       }
     ],
     "layout": {
