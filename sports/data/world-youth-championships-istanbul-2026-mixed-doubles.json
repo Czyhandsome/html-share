@@ -15,7 +15,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 伊斯坦布尔乒乓球世青赛 · U19混合双打",
-      "snapshot_at": "2026-11-26T18:01:05Z",
+      "snapshot_at": "2026-11-28T18:58:54+00:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Europe/Istanbul"
     },
@@ -28,7 +28,7 @@
       {
         "id": "mixed-zyworonek-itagaki",
         "name": "Patryk Zyworonek / Koharu Itagaki",
-        "team": "POL/JPN"
+        "team": "POL/GER"
       },
       {
         "id": "mixed-li-yao",
@@ -86,6 +86,13 @@
         "url": "https://www.sportzorg24.tv/wtt-world-youth-championships-istanbul-2026/",
         "kind": "independent",
         "family": "sportzorg24.tv"
+      },
+      {
+        "id": "bttv-itagaki-association",
+        "label": "巴伐利亚乒协：板垣心春代表德国及混双搭档",
+        "url": "https://www.bttv.de/news/data/2026/11/27/jugend-wm-fuer-koharu-itagaki-und-anna-walter-beendet",
+        "kind": "official",
+        "family": "bttv.de"
       }
     ],
     "rules": {
