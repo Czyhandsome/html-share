@@ -57,7 +57,7 @@
       },
       {
         "id": "boys-202895",
-        "name": "Yong Ren Lai",
+        "name": "赖勇仁",
         "team": "MAS"
       },
       {
@@ -162,7 +162,7 @@
       },
       {
         "id": "boys-201107",
-        "name": "Alexander Malov",
+        "name": "亚历山大·马洛夫",
         "team": "ESP"
       },
       {
@@ -197,7 +197,7 @@
       },
       {
         "id": "girls-203956",
-        "name": "Albane Rochut",
+        "name": "阿尔巴内·罗丘特",
         "team": "FRA"
       },
       {
@@ -267,7 +267,7 @@
       },
       {
         "id": "girls-202452",
-        "name": "Eva Lam",
+        "name": "伊娃·拉姆",
         "team": "FRA"
       },
       {
@@ -342,6 +342,13 @@
       }
     ],
     "sources": [
+      {
+        "id": "xinhua-doubles-finalist-names",
+        "label": "新华社：世青赛双打决赛选手中文名",
+        "url": "https://www3.xinhuanet.com/20261128/d4900d30e25645ee9d48a78544f65bac/c.html",
+        "kind": "independent",
+        "family": "xinhuanet.com"
+      },
       {
         "id": "wtt-schedule",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/websitecacheddata/3377/schedule/schedule.json",

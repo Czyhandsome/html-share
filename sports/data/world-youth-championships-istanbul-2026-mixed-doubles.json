@@ -37,7 +37,7 @@
       },
       {
         "id": "mixed-lee-heo",
-        "name": "Lee Hyeonho / Heo Yerim",
+        "name": "李泫澔 / 许玴玪",
         "team": "KOR"
       },
       {
@@ -52,6 +52,13 @@
       }
     ],
     "sources": [
+      {
+        "id": "xinhua-doubles-finalist-names",
+        "label": "新华社：世青赛双打决赛选手中文名",
+        "url": "https://www3.xinhuanet.com/20261128/d4900d30e25645ee9d48a78544f65bac/c.html",
+        "kind": "independent",
+        "family": "xinhuanet.com"
+      },
       {
         "id": "ittf-event",
         "url": "https://www.ittf.com/tournament/3377/ittf-world-youth-championships-istanbul-2026/",

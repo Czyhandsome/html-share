@@ -245,11 +245,11 @@
         "players": [
           {
             "id": "u19-boys-kor-202933",
-            "name": "KIM Daehwan"
+            "name": "金垈奂"
           },
           {
             "id": "u19-boys-kor-202932",
-            "name": "LEE Hyeonho"
+            "name": "李泫澔"
           },
           {
             "id": "u19-boys-kor-205894",
@@ -329,11 +329,11 @@
           },
           {
             "id": "u19-girls-kor-204138",
-            "name": "HEO Yerim"
+            "name": "许玴玪"
           },
           {
             "id": "u19-girls-kor-204513",
-            "name": "JEONG Yein"
+            "name": "郑艺仁"
           }
         ]
       },
@@ -630,7 +630,7 @@
           },
           {
             "id": "u15-boys-esp-201107",
-            "name": "MALOV Alexander"
+            "name": "亚历山大·马洛夫"
           },
           {
             "id": "u15-boys-esp-203962",
@@ -828,11 +828,11 @@
         "players": [
           {
             "id": "u15-girls-fra-202452",
-            "name": "LAM Eva"
+            "name": "伊娃·拉姆"
           },
           {
             "id": "u15-girls-fra-203956",
-            "name": "ROCHUT Albane"
+            "name": "阿尔巴内·罗丘特"
           },
           {
             "id": "u15-girls-fra-201088",
@@ -1002,6 +1002,13 @@
       }
     ],
     "sources": [
+      {
+        "id": "xinhua-doubles-finalist-names",
+        "label": "新华社：世青赛双打决赛选手中文名",
+        "url": "https://www3.xinhuanet.com/20261128/d4900d30e25645ee9d48a78544f65bac/c.html",
+        "kind": "independent",
+        "family": "xinhuanet.com"
+      },
       {
         "id": "wtt-event",
         "url": "https://www.worldtabletennis.com/eventInfo?eventId=3377&selectedTab=Draws",
