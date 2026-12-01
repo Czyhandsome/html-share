@@ -1,0 +1,7850 @@
+{
+  "schema_version": 1,
+  "event_dates": {
+    "start": "2026-01-20",
+    "end": "2026-01-25"
+  },
+  "kind": "bracket-v1",
+  "id": "indonesia-masters-2026",
+  "output": "docs/2026/01/indonesia-masters-2026/index.html",
+  "notices": [
+    "完整收录五个项目的资格赛与正赛。女双资格赛及首轮各有一条 BWF 原始比分异常，按交叉核实的赛果修正。"
+  ],
+  "data": {
+    "schema_version": 1,
+    "event": {
+      "name": "印尼羽毛球大师赛 2026 · 五项目签表",
+      "timezone": "Asia/Shanghai",
+      "venue_timezone": "Asia/Jakarta",
+      "snapshot_at": "2026-12-01T08:03:47+08:00"
+    },
+    "entries": [
+      {
+        "id": "ms-bwf-84764",
+        "name": "Yohanes Saut MARCELLYNO",
+        "team": "INA"
+      },
+      {
+        "id": "ms-bwf-90218",
+        "name": "Muhamad YUSUF",
+        "team": "INA"
+      },
+      {
+        "id": "ms-bwf-59614",
+        "name": "Prahdiska Bagas SHUJIWO",
+        "team": "INA"
+      },
+      {
+        "id": "ms-bwf-87029",
+        "name": "WANG Po-Wei",
+        "team": "TPE"
+      },
+      {
+        "id": "ms-bwf-92508",
+        "name": "Kantaphon WANGCHAROEN",
+        "team": "THA"
+      },
+      {
+        "id": "ms-bwf-95661",
+        "name": "金廷",
+        "team": "INA"
+      },
+      {
+        "id": "ms-bwf-73591",
+        "name": "胡哲安",
+        "team": "CHN"
+      },
+      {
+        "id": "ms-bwf-70399",
+        "name": "Julien CARRAGGI",
+        "team": "BEL"
+      },
+      {
+        "id": "ms-bwf-34810",
+        "name": "周天成",
+        "team": "TPE"
+      },
+      {
+        "id": "ms-bwf-85095",
+        "name": "Nhat NGUYEN",
+        "team": "IRL"
+      },
+      {
+        "id": "ms-bwf-97174",
+        "name": "渡边航贵",
+        "team": "JPN"
+      },
+      {
+        "id": "ms-bwf-93627",
+        "name": "KIDAMBI Srikanth",
+        "team": "IND"
+      },
+      {
+        "id": "ms-bwf-76115",
+        "name": "骆建佑",
+        "team": "SGP"
+      },
+      {
+        "id": "ms-bwf-97030",
+        "name": "Magnus JOHANNESEN",
+        "team": "DEN"
+      },
+      {
+        "id": "ms-bwf-60321",
+        "name": "Moh. Zaki UBAIDILLAH",
+        "team": "INA"
+      },
+      {
+        "id": "ms-bwf-68317",
+        "name": "Kiran GEORGE",
+        "team": "IND"
+      },
+      {
+        "id": "ms-bwf-68870",
+        "name": "Lakshya SEN",
+        "team": "IND"
+      },
+      {
+        "id": "ms-bwf-87375",
+        "name": "王子维",
+        "team": "TPE"
+      },
+      {
+        "id": "ms-bwf-94397",
+        "name": "SU Li  Yang",
+        "team": "TPE"
+      },
+      {
+        "id": "ms-bwf-65634",
+        "name": "Jason GUNAWAN",
+        "team": "HKG"
+      },
+      {
+        "id": "ms-bwf-59322",
+        "name": "LEE Chia Hao",
+        "team": "TPE"
+      },
+      {
+        "id": "ms-bwf-85845",
+        "name": "帕尼查蓬",
+        "team": "THA"
+      },
+      {
+        "id": "ms-bwf-81561",
+        "name": "李梓嘉",
+        "team": "MAS"
+      },
+      {
+        "id": "ms-bwf-83950",
+        "name": "PRANNOY H. S.",
+        "team": "IND"
+      },
+      {
+        "id": "ms-bwf-59543",
+        "name": "Arnaud MERKLE",
+        "team": "FRA"
+      },
+      {
+        "id": "ms-bwf-86672",
+        "name": "Yushi TANAKA",
+        "team": "JPN"
+      },
+      {
+        "id": "ms-bwf-89163",
+        "name": "王正行",
+        "team": "CHN"
+      },
+      {
+        "id": "ms-bwf-68392",
+        "name": "Justin HOH",
+        "team": "MAS"
+      },
+      {
+        "id": "ms-bwf-68322",
+        "name": "Ayush SHETTY",
+        "team": "IND"
+      },
+      {
+        "id": "ms-bwf-58089",
+        "name": "法汉",
+        "team": "INA"
+      },
+      {
+        "id": "ms-bwf-45171",
+        "name": "NG Ka Long Angus",
+        "team": "HKG"
+      },
+      {
+        "id": "ms-bwf-82606",
+        "name": "Jia Heng TEH",
+        "team": "SGP"
+      },
+      {
+        "id": "ms-bwf-77848",
+        "name": "戚又仁",
+        "team": "TPE"
+      },
+      {
+        "id": "ms-bwf-62855",
+        "name": "Rasmus GEMKE",
+        "team": "DEN"
+      },
+      {
+        "id": "ms-bwf-63122",
+        "name": "Brian YANG",
+        "team": "CAN"
+      },
+      {
+        "id": "ms-bwf-91554",
+        "name": "安东森",
+        "team": "DEN"
+      },
+      {
+        "id": "ws-bwf-77296",
+        "name": "WONG Ling Ching",
+        "team": "MAS"
+      },
+      {
+        "id": "ws-bwf-80532",
+        "name": "Kaoru SUGIYAMA",
+        "team": "JPN"
+      },
+      {
+        "id": "ws-bwf-58664",
+        "name": "Anmol KHARB",
+        "team": "IND"
+      },
+      {
+        "id": "ws-bwf-91560",
+        "name": "Wen Yu ZHANG",
+        "team": "CAN"
+      },
+      {
+        "id": "ws-bwf-70651",
+        "name": "Amalie SCHULZ",
+        "team": "DEN"
+      },
+      {
+        "id": "ws-bwf-86604",
+        "name": "Tasnim MIR",
+        "team": "IND"
+      },
+      {
+        "id": "ws-bwf-76851",
+        "name": "Isharani BARUAH",
+        "team": "IND"
+      },
+      {
+        "id": "ws-bwf-80402",
+        "name": "AAKARSHI KASHYAP",
+        "team": "IND"
+      },
+      {
+        "id": "ws-bwf-78778",
+        "name": "陈雨菲",
+        "team": "CHN"
+      },
+      {
+        "id": "ws-bwf-96877",
+        "name": "Polina BUHROVA",
+        "team": "UKR"
+      },
+      {
+        "id": "ws-bwf-77002",
+        "name": "Julie Dawall JAKOBSEN",
+        "team": "DEN"
+      },
+      {
+        "id": "ws-bwf-73173",
+        "name": "辛杜",
+        "team": "IND"
+      },
+      {
+        "id": "ws-bwf-67828",
+        "name": "Manami SUIZU",
+        "team": "JPN"
+      },
+      {
+        "id": "ws-bwf-63437",
+        "name": "Line Højmark KJAERSFELDT",
+        "team": "DEN"
+      },
+      {
+        "id": "ws-bwf-92928",
+        "name": "韩千禧",
+        "team": "CHN"
+      },
+      {
+        "id": "ws-bwf-35642",
+        "name": "因达农",
+        "team": "THA"
+      },
+      {
+        "id": "ws-bwf-91422",
+        "name": "Supanida KATETHONG",
+        "team": "THA"
+      },
+      {
+        "id": "ws-bwf-85302",
+        "name": "Line CHRISTOPHERSEN",
+        "team": "DEN"
+      },
+      {
+        "id": "ws-bwf-58271",
+        "name": "布桑南",
+        "team": "THA"
+      },
+      {
+        "id": "ws-bwf-96713",
+        "name": "奥原希望",
+        "team": "JPN"
+      },
+      {
+        "id": "ws-bwf-99925",
+        "name": "PAI Yu Po",
+        "team": "TPE"
+      },
+      {
+        "id": "ws-bwf-75678",
+        "name": "NGUYEN Thuy Linh",
+        "team": "VIE"
+      },
+      {
+        "id": "ws-bwf-96725",
+        "name": "LIN Hsiang Ti",
+        "team": "TPE"
+      },
+      {
+        "id": "ws-bwf-53806",
+        "name": "Beiwen ZHANG",
+        "team": "USA"
+      },
+      {
+        "id": "ws-bwf-80862",
+        "name": "CHIU Pin-Chian",
+        "team": "TPE"
+      },
+      {
+        "id": "ws-bwf-69463",
+        "name": "碧查梦",
+        "team": "THA"
+      },
+      {
+        "id": "ws-bwf-99042",
+        "name": "Tanvi SHARMA",
+        "team": "IND"
+      },
+      {
+        "id": "ws-bwf-82070",
+        "name": "Tomoka MIYAZAKI",
+        "team": "JPN"
+      },
+      {
+        "id": "ws-bwf-59367",
+        "name": "Karupathevan LETSHANAA",
+        "team": "MAS"
+      },
+      {
+        "id": "ws-bwf-89583",
+        "name": "Wen Chi HSU",
+        "team": "TPE"
+      },
+      {
+        "id": "ws-bwf-88471",
+        "name": "Malvika BANSOD",
+        "team": "IND"
+      },
+      {
+        "id": "ws-bwf-84523",
+        "name": "Michelle LI",
+        "team": "CAN"
+      },
+      {
+        "id": "ws-bwf-61614",
+        "name": "TUNG Ciou-Tong",
+        "team": "TPE"
+      },
+      {
+        "id": "ws-bwf-97685",
+        "name": "HUANG Yu-Hsun",
+        "team": "TPE"
+      },
+      {
+        "id": "ws-bwf-88807",
+        "name": "宋硕芸",
+        "team": "TPE"
+      },
+      {
+        "id": "ws-bwf-76890",
+        "name": "Putri Kusuma WARDANI",
+        "team": "INA"
+      },
+      {
+        "id": "md-bwf-88829-99841",
+        "name": "SU Ching Heng／WU Guan Xun",
+        "team": "TPE"
+      },
+      {
+        "id": "md-bwf-65674-84102",
+        "name": "Peeratchai SUKPHUN／Pakkapon TEERARATSAKUL",
+        "team": "THA"
+      },
+      {
+        "id": "md-bwf-65491-93247",
+        "name": "黄荻／孙文骏",
+        "team": "CHN"
+      },
+      {
+        "id": "md-bwf-67533-70185",
+        "name": "Eng Keat Wesley KOH／Junsuke KUBO",
+        "team": "SGP"
+      },
+      {
+        "id": "md-bwf-67527-89714",
+        "name": "陈旭君／刘阳",
+        "team": "CHN"
+      },
+      {
+        "id": "md-bwf-64394-73474",
+        "name": "CHEN Cheng Kuan／LIN Bing-Wei",
+        "team": "TPE"
+      },
+      {
+        "id": "md-bwf-78192-91112",
+        "name": "Mael CATTOEN／Lucas RENOIR",
+        "team": "FRA"
+      },
+      {
+        "id": "md-bwf-72973-76388",
+        "name": "Ali Faathir RAYHAN／Devin Artha WAHYUDI",
+        "team": "INA"
+      },
+      {
+        "id": "md-bwf-56203-99389",
+        "name": "Aaron CHIA／SOH Wooi Yik",
+        "team": "MAS"
+      },
+      {
+        "id": "md-bwf-60507-68134",
+        "name": "Daniel LUNDGAARD／Mads VESTERGAARD",
+        "team": "DEN"
+      },
+      {
+        "id": "md-bwf-64944-82009",
+        "name": "Hiroki MIDORIKAWA／Kyohei YAMASHITA",
+        "team": "JPN"
+      },
+      {
+        "id": "md-bwf-44414-92980",
+        "name": "Kim ASTRUP／Anders Skaarup RASMUSSEN",
+        "team": "DEN"
+      },
+      {
+        "id": "md-bwf-62220-97601",
+        "name": "胡珂源／林祥毅",
+        "team": "CHN"
+      },
+      {
+        "id": "md-bwf-57811-73633",
+        "name": "Kittinupong KEDREN／Lucas Ekarat WEDLER",
+        "team": "THA"
+      },
+      {
+        "id": "md-bwf-54805-67810",
+        "name": "CHOI Sol Gyu／GOH V Shem",
+        "team": "KOR/MAS"
+      },
+      {
+        "id": "md-bwf-90768-94814",
+        "name": "吴世飞／伊祖丁",
+        "team": "MAS"
+      },
+      {
+        "id": "md-bwf-62618-63739",
+        "name": "CHEN ZHI YI／Presley SMITH",
+        "team": "USA"
+      },
+      {
+        "id": "md-bwf-59609-59709",
+        "name": "LIU Kuang Heng／YANG Po Han",
+        "team": "TPE"
+      },
+      {
+        "id": "md-bwf-72478-76278",
+        "name": "Ben LANE／Sean VENDY",
+        "team": "ENG"
+      },
+      {
+        "id": "md-bwf-56350-88642",
+        "name": "CHOONG Hon Jian／Muhammad HAIKAL",
+        "team": "MAS"
+      },
+      {
+        "id": "md-bwf-62804-90792",
+        "name": "JO Song Hyun／LEE JONGMIN",
+        "team": "KOR"
+      },
+      {
+        "id": "md-bwf-52071-70443",
+        "name": "Nur Mohd Azriyn Ayub AZRIYN／TAN Wee Kiong",
+        "team": "MAS"
+      },
+      {
+        "id": "md-bwf-57424-70231",
+        "name": "Fang-Chih LEE／Fang-Jen LEE",
+        "team": "TPE"
+      },
+      {
+        "id": "md-bwf-79732-93217",
+        "name": "CHIA Weijie／LWI Sheng Hao",
+        "team": "MAS"
+      },
+      {
+        "id": "md-bwf-86136-87432",
+        "name": "Sabar Karyaman GUTAMA／Moh Reza Pahlevi ISFAHANI",
+        "team": "INA"
+      },
+      {
+        "id": "md-bwf-69560-98935",
+        "name": "Hariharan AMSAKARUNAN／M.R. ARJUN",
+        "team": "IND"
+      },
+      {
+        "id": "md-bwf-68681-79052",
+        "name": "CHANG Ko-Chi／PO Li-Wei",
+        "team": "TPE"
+      },
+      {
+        "id": "md-bwf-78409-85129",
+        "name": "MAN Wei Chong／TEE Kai Wun",
+        "team": "MAS"
+      },
+      {
+        "id": "md-bwf-87403-96690",
+        "name": "Eloi ADAM／Leo ROSSI",
+        "team": "FRA"
+      },
+      {
+        "id": "md-bwf-55669-99781",
+        "name": "因德拉／华金",
+        "team": "INA"
+      },
+      {
+        "id": "md-bwf-84064-99066",
+        "name": "ONG Yew Sin／TEO Ee Yi",
+        "team": "MAS"
+      },
+      {
+        "id": "md-bwf-76275-99102",
+        "name": "LEE Jhe-Huei／YANG Po-Hsuan",
+        "team": "TPE"
+      },
+      {
+        "id": "md-bwf-68633-79658",
+        "name": "Leo Rolly CARNANDO／Bagas MAULANA",
+        "team": "INA"
+      },
+      {
+        "id": "md-bwf-64023-87535",
+        "name": "Zhi-Wei HE／HUANG Jui-Hsuan",
+        "team": "TPE"
+      },
+      {
+        "id": "md-bwf-75829-92504",
+        "name": "CHEN Zhi  Ray／LIN Yu Chieh",
+        "team": "TPE"
+      },
+      {
+        "id": "md-bwf-88876-91440",
+        "name": "Fajar ALFIAN／Muhammad Shohibul FIKRI",
+        "team": "INA"
+      },
+      {
+        "id": "wd-bwf-63493-70109",
+        "name": "坑姝良／李华洲",
+        "team": "CHN"
+      },
+      {
+        "id": "wd-bwf-87929-99611",
+        "name": "Rashmi GANESH／Sania SIKKANDAR",
+        "team": "IND"
+      },
+      {
+        "id": "wd-bwf-61633-67290",
+        "name": "Kathrine VANG／Mette WERGE",
+        "team": "DEN"
+      },
+      {
+        "id": "wd-bwf-62520-89290",
+        "name": "Kodchaporn CHAICHANA／Pannawee POLYIAM",
+        "team": "THA"
+      },
+      {
+        "id": "wd-bwf-88785-99375",
+        "name": "Phattharin AIAMVAREESRISAKUL／Sarisa JANPENG",
+        "team": "THA"
+      },
+      {
+        "id": "wd-bwf-50246-87878",
+        "name": "CHENG Su Hui／TAN Zhing Yi",
+        "team": "MAS"
+      },
+      {
+        "id": "wd-bwf-66735-78947",
+        "name": "Nabila Cahya Permata AYU／Nahya MUHYIFA",
+        "team": "INA"
+      },
+      {
+        "id": "wd-bwf-60752-98309",
+        "name": "CHONG Jie Yu／Vanessa NG",
+        "team": "MAS"
+      },
+      {
+        "id": "wd-bwf-68628-85551",
+        "name": "陈康乐／蒂娜",
+        "team": "MAS"
+      },
+      {
+        "id": "wd-bwf-61882-83074",
+        "name": "Francesca CORBETT／Jennie GAI",
+        "team": "USA"
+      },
+      {
+        "id": "wd-bwf-94032-96877",
+        "name": "Polina BUHROVA／Yevheniia KANTEMYR",
+        "team": "UKR"
+      },
+      {
+        "id": "wd-bwf-65203-82408",
+        "name": "LIN Xiao Min／WANG Yu Qiao",
+        "team": "TPE"
+      },
+      {
+        "id": "wd-bwf-67816-92279",
+        "name": "Kaho OSAWA／Mai TANABE",
+        "team": "JPN"
+      },
+      {
+        "id": "wd-bwf-60219-80386",
+        "name": "ONG Xin Yee／Carmen TING",
+        "team": "MAS"
+      },
+      {
+        "id": "wd-bwf-66115-73838",
+        "name": "KIM Yu Jung／LEE Yu Lim",
+        "team": "KOR"
+      },
+      {
+        "id": "wd-bwf-77949-96026",
+        "name": "Yu Hsuan CHEN／LIU Chiao-Yun",
+        "team": "TPE"
+      },
+      {
+        "id": "wd-bwf-65349-74561",
+        "name": "许雅晴／宋祐媗",
+        "team": "TPE"
+      },
+      {
+        "id": "wd-bwf-80653-87259",
+        "name": "Isyana Syahira MEIDA／Rinjani Kwinnara NASTINE",
+        "team": "INA"
+      },
+      {
+        "id": "wd-bwf-62277-85540",
+        "name": "鲍骊婧／李怡婧",
+        "team": "CHN"
+      },
+      {
+        "id": "wd-bwf-57560-81462",
+        "name": "Lanny Tria MAYASARI／Apriyani RAHAYU",
+        "team": "INA"
+      },
+      {
+        "id": "wd-bwf-75864-95205",
+        "name": "TSANG Hiu Yan／YEUNG Pui Lam",
+        "team": "HKG"
+      },
+      {
+        "id": "wd-bwf-56042-99911",
+        "name": "Siti Sarah AZZAHRA／Az Zahra Ditya RAMADHANI",
+        "team": "INA"
+      },
+      {
+        "id": "wd-bwf-68532-95814",
+        "name": "Natasja P. ANTHONISEN／Amalie Cecilie KUDSK",
+        "team": "DEN"
+      },
+      {
+        "id": "wd-bwf-74487-77380",
+        "name": "Paulina CYBULSKA／Kornelia MARCZAK",
+        "team": "POL"
+      },
+      {
+        "id": "wd-bwf-55481-94567",
+        "name": "Rachel Allessya ROSE／Febi SETIANINGRUM",
+        "team": "INA"
+      },
+      {
+        "id": "wd-bwf-65300-92945",
+        "name": "罗徐敏／王漪朵",
+        "team": "CHN"
+      },
+      {
+        "id": "wd-bwf-71673-95958",
+        "name": "CHEN Su Yu／Yi En HSIEH",
+        "team": "TPE"
+      },
+      {
+        "id": "wd-bwf-80024-95905",
+        "name": "FAN Ka Yan／YAU Mau Ying",
+        "team": "HKG"
+      },
+      {
+        "id": "wd-bwf-75270-78687",
+        "name": "CHANG Ching  Hui／YANG Ching Tun",
+        "team": "TPE"
+      },
+      {
+        "id": "wd-bwf-70692-79558",
+        "name": "五十岚有纱／高桥美优",
+        "team": "JPN"
+      },
+      {
+        "id": "wd-bwf-68015-87893",
+        "name": "LUI Lok Lok／YEUNG Nga Ting",
+        "team": "HKG"
+      },
+      {
+        "id": "wd-bwf-79664-82364",
+        "name": "Febriana Dwipuji KUSUMA／Meilysa Trias PUSPITASARI",
+        "team": "INA"
+      },
+      {
+        "id": "wd-bwf-67761-88097",
+        "name": "Amallia Cahaya PRATIWI／Siti Fadia Silva RAMADHANTI",
+        "team": "INA"
+      },
+      {
+        "id": "wd-bwf-60245-99988",
+        "name": "Ornnicha JONGSATHAPORNPARN／Sukitta SUWACHAI",
+        "team": "THA"
+      },
+      {
+        "id": "wd-bwf-76091-84839",
+        "name": "Hathaithip MIJAD／Napapakorn TUNGKASATAN",
+        "team": "THA"
+      },
+      {
+        "id": "wd-bwf-69009-96973",
+        "name": "HSU Yin-Hui／LIN Jhih Yun",
+        "team": "TPE"
+      },
+      {
+        "id": "xd-bwf-62542-73223",
+        "name": "Bimo PRASETYO／Arlya Nabila Thesya MUNGGARAN",
+        "team": "INA"
+      },
+      {
+        "id": "xd-bwf-64944-65212",
+        "name": "Hiroki MIDORIKAWA／Nami MATSUYAMA",
+        "team": "JPN"
+      },
+      {
+        "id": "xd-bwf-82167-82367",
+        "name": "朱一珺／李茜",
+        "team": "CHN"
+      },
+      {
+        "id": "xd-bwf-92404-94156",
+        "name": "Ruben GARCIA／Lucia RODRIGUEZ",
+        "team": "ESP"
+      },
+      {
+        "id": "xd-bwf-92576-96990",
+        "name": "Ratchapol MAKKASASITHORN／Nattamon LAISUAN",
+        "team": "THA"
+      },
+      {
+        "id": "xd-bwf-67290-68337",
+        "name": "Kristoffer KOLDING／Mette WERGE",
+        "team": "DEN"
+      },
+      {
+        "id": "xd-bwf-58240-60335",
+        "name": "Yuta WATANABE／Maya TAGUCHI",
+        "team": "JPN"
+      },
+      {
+        "id": "xd-bwf-61882-62618",
+        "name": "CHEN ZHI YI／Francesca CORBETT",
+        "team": "USA"
+      },
+      {
+        "id": "xd-bwf-68544-70762",
+        "name": "Thom GICQUEL／Delphine DELRUE",
+        "team": "FRA"
+      },
+      {
+        "id": "xd-bwf-60980-69619",
+        "name": "Rohan KAPOOR／GADDE Ruthvika Shivani",
+        "team": "IND"
+      },
+      {
+        "id": "xd-bwf-57372-94165",
+        "name": "DHRUV KAPILA／Tanisha CRASTO",
+        "team": "IND"
+      },
+      {
+        "id": "xd-bwf-73323-98329",
+        "name": "Julien MAIO／Lea PALERMO",
+        "team": "FRA"
+      },
+      {
+        "id": "xd-bwf-65854-69193",
+        "name": "Jafar HIDAYATULLAH／Felisha Alberta Nathaniel PASARIBU",
+        "team": "INA"
+      },
+      {
+        "id": "xd-bwf-72213-81458",
+        "name": "Dejan FERDINANSYAH／Bernadine Anindya WARDANA",
+        "team": "INA"
+      },
+      {
+        "id": "xd-bwf-47007-84340",
+        "name": "Jimmy WONG／LAI Pei Jing",
+        "team": "MAS"
+      },
+      {
+        "id": "xd-bwf-50469-81844",
+        "name": "郭新娃／陈芳卉",
+        "team": "CHN"
+      },
+      {
+        "id": "xd-bwf-59609-82732",
+        "name": "LIU Kuang Heng／JHENG Yu Chieh",
+        "team": "TPE"
+      },
+      {
+        "id": "xd-bwf-80871-86368",
+        "name": "Phuwanat HORBANLUEKIT／Benyapa AIMSAARD",
+        "team": "THA"
+      },
+      {
+        "id": "xd-bwf-72675-80605",
+        "name": "HOO Pang Ron／CHENG Su Yin",
+        "team": "MAS"
+      },
+      {
+        "id": "xd-bwf-88779-99521",
+        "name": "克里斯蒂安森／博尔",
+        "team": "DEN"
+      },
+      {
+        "id": "xd-bwf-63739-83074",
+        "name": "Presley SMITH／Jennie GAI",
+        "team": "USA"
+      },
+      {
+        "id": "xd-bwf-58931-88450",
+        "name": "程星／张驰",
+        "team": "CHN"
+      },
+      {
+        "id": "xd-bwf-81702-99181",
+        "name": "HEE Yong Kai Terry／Gloria Emanuelle WIDJAJA",
+        "team": "SGP/INA"
+      },
+      {
+        "id": "xd-bwf-80886-82061",
+        "name": "Bobby SETIABUDI／Melati Daeva OKTAVIANTI",
+        "team": "INA"
+      },
+      {
+        "id": "xd-bwf-81705-95643",
+        "name": "Jesper TOFT／Amalie MAGELUND",
+        "team": "DEN"
+      },
+      {
+        "id": "xd-bwf-65674-67158",
+        "name": "Pakkapon TEERARATSAKUL／Sapsiree TAERATTANACHAI",
+        "team": "THA"
+      },
+      {
+        "id": "xd-bwf-60838-76281",
+        "name": "Amri SYAHNAWI／Nita Violina MARWAH",
+        "team": "INA"
+      },
+      {
+        "id": "xd-bwf-59621-91090",
+        "name": "陈堂杰／杜依蔚",
+        "team": "MAS"
+      },
+      {
+        "id": "xd-bwf-62804-66115",
+        "name": "LEE JONGMIN／LEE Yu Lim",
+        "team": "KOR"
+      },
+      {
+        "id": "xd-bwf-58324-60507",
+        "name": "Mads VESTERGAARD／Christine BUSCH",
+        "team": "DEN"
+      },
+      {
+        "id": "xd-bwf-63571-83699",
+        "name": "Adnan MAULANA／Indah Cahya Sari JAMIL",
+        "team": "INA"
+      },
+      {
+        "id": "xd-bwf-56352-92593",
+        "name": "GOH Soon Huat／LAI Shevon Jemie",
+        "team": "MAS"
+      },
+      {
+        "id": "xd-bwf-76717-99841",
+        "name": "WU Guan Xun／LEE Chia Hsin",
+        "team": "TPE"
+      },
+      {
+        "id": "xd-bwf-64394-96973",
+        "name": "CHEN Cheng Kuan／HSU Yin-Hui",
+        "team": "TPE"
+      },
+      {
+        "id": "xd-bwf-68532-91167",
+        "name": "Rasmus ESPERSEN／Amalie Cecilie KUDSK",
+        "team": "DEN"
+      },
+      {
+        "id": "xd-bwf-57246-63029",
+        "name": "蒋振邦／魏雅欣",
+        "team": "CHN"
+      }
+    ],
+    "sources": [
+      {
+        "id": "bwf-event",
+        "url": "https://match-centre.bwfbadminton.com/5529",
+        "label": "BWF 官方赛事中心",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "bwf-original",
+        "url": "https://extranet.bwf.sport/docs/events/5643/docs/Draws%20-%20DAIHATSU%20Indonesia%20Masters%202026.pdf",
+        "label": "BWF 官方初始签表（资格赛晋级签位）",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "bwf-day-20",
+        "url": "https://extranet-lv.bwfbadminton.com/api/tournaments/day-matches?tournamentCode=407A6757-08F0-4A1C-A4EE-4024BC3D01E2&date=2026-01-20&order=2&court=0",
+        "label": "BWF 官方 1 月 20 日赛果",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "bwf-day-21",
+        "url": "https://extranet-lv.bwfbadminton.com/api/tournaments/day-matches?tournamentCode=407A6757-08F0-4A1C-A4EE-4024BC3D01E2&date=2026-01-21&order=2&court=0",
+        "label": "BWF 官方 1 月 21 日赛果",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "bwf-day-22",
+        "url": "https://extranet-lv.bwfbadminton.com/api/tournaments/day-matches?tournamentCode=407A6757-08F0-4A1C-A4EE-4024BC3D01E2&date=2026-01-22&order=2&court=0",
+        "label": "BWF 官方 1 月 22 日赛果",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "bwf-day-23",
+        "url": "https://extranet-lv.bwfbadminton.com/api/tournaments/day-matches?tournamentCode=407A6757-08F0-4A1C-A4EE-4024BC3D01E2&date=2026-01-23&order=2&court=0",
+        "label": "BWF 官方 1 月 23 日赛果",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "bwf-day-24",
+        "url": "https://extranet-lv.bwfbadminton.com/api/tournaments/day-matches?tournamentCode=407A6757-08F0-4A1C-A4EE-4024BC3D01E2&date=2026-01-24&order=2&court=0",
+        "label": "BWF 官方 1 月 24 日赛果",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "bwf-day-25",
+        "url": "https://extranet-lv.bwfbadminton.com/api/tournaments/day-matches?tournamentCode=407A6757-08F0-4A1C-A4EE-4024BC3D01E2&date=2026-01-25&order=2&court=0",
+        "label": "BWF 官方 1 月 25 日赛果",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "bwf-draw-1",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data?tmtTab=draw&tmtId=5529&tmtType=0&drawId=1&isPara=false",
+        "label": "BWF 官方签表 1",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "bwf-draw-2",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data?tmtTab=draw&tmtId=5529&tmtType=0&drawId=2&isPara=false",
+        "label": "BWF 官方签表 2",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "bwf-draw-3",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data?tmtTab=draw&tmtId=5529&tmtType=0&drawId=3&isPara=false",
+        "label": "BWF 官方签表 3",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "bwf-draw-4",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data?tmtTab=draw&tmtId=5529&tmtType=0&drawId=4&isPara=false",
+        "label": "BWF 官方签表 4",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "bwf-draw-5",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data?tmtTab=draw&tmtId=5529&tmtType=0&drawId=5&isPara=false",
+        "label": "BWF 官方签表 5",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "bwf-draw-6",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data?tmtTab=draw&tmtId=5529&tmtType=0&drawId=6&isPara=false",
+        "label": "BWF 官方签表 6",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "bwf-draw-7",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data?tmtTab=draw&tmtId=5529&tmtType=0&drawId=7&isPara=false",
+        "label": "BWF 官方签表 7",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "bwf-draw-8",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data?tmtTab=draw&tmtId=5529&tmtType=0&drawId=8&isPara=false",
+        "label": "BWF 官方签表 8",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "bwf-draw-9",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data?tmtTab=draw&tmtId=5529&tmtType=0&drawId=9&isPara=false",
+        "label": "BWF 官方签表 9",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "bwf-draw-10",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data?tmtTab=draw&tmtId=5529&tmtType=0&drawId=10&isPara=false",
+        "label": "BWF 官方签表 10",
+        "kind": "official",
+        "family": "bwfbadminton.com"
+      },
+      {
+        "id": "tirto",
+        "url": "https://tirto.id/hasil-indonesia-masters-2026-hari-pertama-20-januari-pemain-lolos-16-besar-hpzL",
+        "label": "Tirto 女双 Q3 赛果",
+        "kind": "independent",
+        "family": "tirto.id"
+      },
+      {
+        "id": "aiscore",
+        "url": "https://www.aiscore.com/en/badminton/match-phattharin-aiamvareesrisakul-sarisa-janpeng-cheng-su-hui-tan-zhing-yi/rkn68cpng28cwql",
+        "label": "AiScore 女双 Q3 逐局比分",
+        "kind": "independent",
+        "family": "aiscore.com"
+      },
+      {
+        "id": "bam",
+        "url": "https://bam.org.my/news/indonesiamasters2026-day-1-six-malaysians-progressed-to-the-r16-on-day-one-in-jakarta",
+        "label": "马来西亚羽协：女双资格赛晋级及正赛首轮",
+        "kind": "official",
+        "family": "bam.org.my"
+      },
+      {
+        "id": "flashscore",
+        "url": "https://www.flashscore.com/badminton/bwf-world-tour-doubles-women/indonesia-masters/results/",
+        "label": "Flashscore 女双赛果",
+        "kind": "independent",
+        "family": "flashscore.com"
+      },
+      {
+        "id": "jtv",
+        "url": "https://portaljtv.com/news/rekap-hasil-indonesia-masters-2026-debut-manis-tiwifadia-dan-lannyapri-berbuah-kemenangan",
+        "label": "JTV 女双正赛首轮赛果",
+        "kind": "independent",
+        "family": "portaljtv.com"
+      },
+      {
+        "id": "detik",
+        "url": "https://sport.detik.com/raket/d-8316397/indonesia-masters-2026-rachel-febi-susul-ke-16-besar",
+        "label": "Detik 女双十六强参赛对阵",
+        "kind": "independent",
+        "family": "detik.com"
+      },
+      {
+        "id": "pbsi",
+        "url": "https://pbsi.id/2026/01/25/daihatsu-indonesia-masters-2026-wakil-jepang-mundur-pearly-thinaah-juara/",
+        "label": "印尼羽协：女双决赛退赛",
+        "kind": "official",
+        "family": "pbsi.id"
+      },
+      {
+        "id": "aiyuke",
+        "url": "https://cacheapp.aiyuke.com/content/news/n8e5d2c5646e.htm?appTag=%40aykAPP_notitle&cdnv=0&clientVer=3.9",
+        "label": "爱羽客：国羽报名中文名单",
+        "kind": "independent",
+        "family": "aiyuke.com"
+      },
+      {
+        "id": "badmintoncn",
+        "url": "https://www.badmintoncn.com/news.php?id=42037",
+        "label": "中羽在线：国羽资格赛中文名单",
+        "kind": "independent",
+        "family": "badmintoncn.com"
+      },
+      {
+        "id": "xinhua-finals",
+        "url": "https://www2.xinhuanet.com/sports/20260126/74644510a64c4e5ba0fe68465067a544/c.html",
+        "label": "新华社：决赛冠军与选手中文名",
+        "kind": "independent",
+        "family": "xinhuanet.com"
+      }
+    ],
+    "rules": {
+      "badminton": {
+        "best_of": 3,
+        "points": 21,
+        "win_by": 2,
+        "cap": 30
+      }
+    },
+    "draws": [
+      {
+        "id": "ms",
+        "name": "男子单打"
+      },
+      {
+        "id": "ws",
+        "name": "女子单打"
+      },
+      {
+        "id": "md",
+        "name": "男子双打"
+      },
+      {
+        "id": "wd",
+        "name": "女子双打"
+      },
+      {
+        "id": "xd",
+        "name": "混合双打"
+      }
+    ],
+    "groups": [],
+    "matches": [
+      {
+        "id": "ms-1",
+        "draw": "ms",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "ms-bwf-84764"
+          },
+          {
+            "entry": "ms-bwf-90218"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "ms-bwf-84764",
+          "ms-bwf-90218"
+        ],
+        "games": [
+          [
+            14,
+            21
+          ],
+          [
+            18,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-1",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-2",
+        "draw": "ms",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "ms-bwf-59614"
+          },
+          {
+            "entry": "ms-bwf-87029"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "ms-bwf-59614",
+          "ms-bwf-87029"
+        ],
+        "games": [
+          [
+            18,
+            21
+          ],
+          [
+            19,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-1",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-3",
+        "draw": "ms",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "ms-bwf-92508"
+          },
+          {
+            "entry": "ms-bwf-95661"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "ms-bwf-92508",
+          "ms-bwf-95661"
+        ],
+        "games": [
+          [
+            12,
+            21
+          ],
+          [
+            7,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-1",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-4",
+        "draw": "ms",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "ms-bwf-73591"
+          },
+          {
+            "entry": "ms-bwf-70399"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "ms-bwf-73591",
+          "ms-bwf-70399"
+        ],
+        "games": [
+          [
+            14,
+            21
+          ],
+          [
+            17,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-1",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-28",
+        "draw": "ms",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ms-bwf-34810"
+          },
+          {
+            "entry": "ms-bwf-85095"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ms-bwf-34810",
+          "ms-bwf-85095"
+        ],
+        "games": [
+          [
+            21,
+            14
+          ],
+          [
+            21,
+            15
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-29",
+        "draw": "ms",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ms-bwf-97174"
+          },
+          {
+            "entry": "ms-bwf-93627"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ms-bwf-97174",
+          "ms-bwf-93627"
+        ],
+        "games": [
+          [
+            15,
+            21
+          ],
+          [
+            23,
+            21
+          ],
+          [
+            22,
+            24
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-30",
+        "draw": "ms",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ms-bwf-76115"
+          },
+          {
+            "entry": "ms-bwf-97030"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ms-bwf-76115",
+          "ms-bwf-97030"
+        ],
+        "games": [
+          [
+            21,
+            13
+          ],
+          [
+            21,
+            12
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-31",
+        "draw": "ms",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ms-bwf-60321"
+          },
+          {
+            "entry": "ms-bwf-68317"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ms-bwf-60321",
+          "ms-bwf-68317"
+        ],
+        "games": [
+          [
+            21,
+            17
+          ],
+          [
+            21,
+            14
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-32",
+        "draw": "ms",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ms-bwf-68870"
+          },
+          {
+            "entry": "ms-bwf-87375"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ms-bwf-68870",
+          "ms-bwf-87375"
+        ],
+        "games": [
+          [
+            21,
+            13
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            21,
+            14
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-33",
+        "draw": "ms",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ms-bwf-94397"
+          },
+          {
+            "entry": "ms-bwf-65634"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ms-bwf-94397",
+          "ms-bwf-65634"
+        ],
+        "games": [
+          [
+            21,
+            19
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            13,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-34",
+        "draw": "ms",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ms-bwf-59322"
+          },
+          {
+            "entry": "ms-bwf-85845"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ms-bwf-59322",
+          "ms-bwf-85845"
+        ],
+        "games": [
+          [
+            10,
+            21
+          ],
+          [
+            18,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-35",
+        "draw": "ms",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ms-bwf-81561"
+          },
+          {
+            "entry": "ms-bwf-83950"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ms-bwf-81561",
+          "ms-bwf-83950"
+        ],
+        "games": [
+          [
+            21,
+            19
+          ],
+          [
+            21,
+            11
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-36",
+        "draw": "ms",
+        "round": "32进16",
+        "slots": [
+          {
+            "winner": "ms-1"
+          },
+          {
+            "winner": "ms-2"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ms-bwf-90218",
+          "ms-bwf-87029"
+        ],
+        "games": [
+          [
+            11,
+            21
+          ],
+          [
+            17,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-37",
+        "draw": "ms",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ms-bwf-59543"
+          },
+          {
+            "entry": "ms-bwf-86672"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ms-bwf-59543",
+          "ms-bwf-86672"
+        ],
+        "games": [
+          [
+            18,
+            21
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            16,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-38",
+        "draw": "ms",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ms-bwf-89163"
+          },
+          {
+            "entry": "ms-bwf-68392"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ms-bwf-89163",
+          "ms-bwf-68392"
+        ],
+        "games": [
+          [
+            21,
+            15
+          ],
+          [
+            21,
+            11
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-39",
+        "draw": "ms",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ms-bwf-68322"
+          },
+          {
+            "entry": "ms-bwf-58089"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ms-bwf-68322",
+          "ms-bwf-58089"
+        ],
+        "games": [
+          [
+            8,
+            21
+          ],
+          [
+            13,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-40",
+        "draw": "ms",
+        "round": "32进16",
+        "slots": [
+          {
+            "winner": "ms-3"
+          },
+          {
+            "winner": "ms-4"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ms-bwf-95661",
+          "ms-bwf-70399"
+        ],
+        "games": [
+          [
+            12,
+            21
+          ],
+          [
+            21,
+            15
+          ],
+          [
+            21,
+            10
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-41",
+        "draw": "ms",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ms-bwf-45171"
+          },
+          {
+            "entry": "ms-bwf-82606"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ms-bwf-45171",
+          "ms-bwf-82606"
+        ],
+        "games": [
+          [
+            16,
+            21
+          ],
+          [
+            7,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-42",
+        "draw": "ms",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ms-bwf-77848"
+          },
+          {
+            "entry": "ms-bwf-62855"
+          }
+        ],
+        "rule": "badminton",
+        "status": "walkover",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ms-bwf-77848",
+          "ms-bwf-62855"
+        ],
+        "games": [],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        },
+        "winner": "ms-bwf-77848",
+        "reason": "BWF 官方赛果标注赛前弃权。"
+      },
+      {
+        "id": "ms-43",
+        "draw": "ms",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ms-bwf-63122"
+          },
+          {
+            "entry": "ms-bwf-91554"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ms-bwf-63122",
+          "ms-bwf-91554"
+        ],
+        "games": [
+          [
+            16,
+            21
+          ],
+          [
+            14,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-20",
+        "draw": "ms",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "ms-28"
+          },
+          {
+            "winner": "ms-29"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "ms-bwf-34810",
+          "ms-bwf-93627"
+        ],
+        "games": [
+          [
+            21,
+            11
+          ],
+          [
+            21,
+            10
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-21",
+        "draw": "ms",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "ms-30"
+          },
+          {
+            "winner": "ms-31"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "ms-bwf-76115",
+          "ms-bwf-60321"
+        ],
+        "games": [
+          [
+            21,
+            19
+          ],
+          [
+            21,
+            10
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-22",
+        "draw": "ms",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "ms-32"
+          },
+          {
+            "winner": "ms-33"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "ms-bwf-68870",
+          "ms-bwf-65634"
+        ],
+        "games": [
+          [
+            21,
+            10
+          ],
+          [
+            21,
+            11
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-23",
+        "draw": "ms",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "ms-34"
+          },
+          {
+            "winner": "ms-35"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "ms-bwf-85845",
+          "ms-bwf-81561"
+        ],
+        "games": [
+          [
+            15,
+            21
+          ],
+          [
+            21,
+            17
+          ],
+          [
+            21,
+            8
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-24",
+        "draw": "ms",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "ms-36"
+          },
+          {
+            "winner": "ms-37"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "ms-bwf-87029",
+          "ms-bwf-86672"
+        ],
+        "games": [
+          [
+            21,
+            12
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            13,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-25",
+        "draw": "ms",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "ms-38"
+          },
+          {
+            "winner": "ms-39"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "ms-bwf-89163",
+          "ms-bwf-58089"
+        ],
+        "games": [
+          [
+            21,
+            15
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            16,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-26",
+        "draw": "ms",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "ms-40"
+          },
+          {
+            "winner": "ms-41"
+          }
+        ],
+        "rule": "badminton",
+        "status": "walkover",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "ms-bwf-95661",
+          "ms-bwf-82606"
+        ],
+        "games": [],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        },
+        "winner": "ms-bwf-82606",
+        "reason": "BWF 官方赛果标注赛前弃权。"
+      },
+      {
+        "id": "ms-27",
+        "draw": "ms",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "ms-42"
+          },
+          {
+            "winner": "ms-43"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "ms-bwf-77848",
+          "ms-bwf-91554"
+        ],
+        "games": [
+          [
+            21,
+            11
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            21,
+            13
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-16",
+        "draw": "ms",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "ms-20"
+          },
+          {
+            "winner": "ms-21"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "ms-bwf-34810",
+          "ms-bwf-76115"
+        ],
+        "games": [
+          [
+            13,
+            21
+          ],
+          [
+            18,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-17",
+        "draw": "ms",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "ms-22"
+          },
+          {
+            "winner": "ms-23"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "ms-bwf-68870",
+          "ms-bwf-85845"
+        ],
+        "games": [
+          [
+            18,
+            21
+          ],
+          [
+            20,
+            22
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-18",
+        "draw": "ms",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "ms-24"
+          },
+          {
+            "winner": "ms-25"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "ms-bwf-86672",
+          "ms-bwf-58089"
+        ],
+        "games": [
+          [
+            20,
+            22
+          ],
+          [
+            16,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-19",
+        "draw": "ms",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "ms-26"
+          },
+          {
+            "winner": "ms-27"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "ms-bwf-82606",
+          "ms-bwf-77848"
+        ],
+        "games": [
+          [
+            18,
+            21
+          ],
+          [
+            21,
+            13
+          ],
+          [
+            13,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-14",
+        "draw": "ms",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "ms-16"
+          },
+          {
+            "winner": "ms-17"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-24",
+        "result_for": [
+          "ms-bwf-76115",
+          "ms-bwf-85845"
+        ],
+        "games": [
+          [
+            17,
+            21
+          ],
+          [
+            17,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-24"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-15",
+        "draw": "ms",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "ms-18"
+          },
+          {
+            "winner": "ms-19"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-24",
+        "result_for": [
+          "ms-bwf-58089",
+          "ms-bwf-77848"
+        ],
+        "games": [
+          [
+            21,
+            11
+          ],
+          [
+            21,
+            12
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-24"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ms-13",
+        "draw": "ms",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "ms-14"
+          },
+          {
+            "winner": "ms-15"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-25",
+        "result_for": [
+          "ms-bwf-85845",
+          "ms-bwf-58089"
+        ],
+        "games": [
+          [
+            5,
+            21
+          ],
+          [
+            6,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-2",
+            "bwf-day-25"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-76",
+        "draw": "ws",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "ws-bwf-77296"
+          },
+          {
+            "entry": "ws-bwf-80532"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "ws-bwf-77296",
+          "ws-bwf-80532"
+        ],
+        "games": [
+          [
+            21,
+            9
+          ],
+          [
+            21,
+            18
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-3",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-77",
+        "draw": "ws",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "ws-bwf-58664"
+          },
+          {
+            "entry": "ws-bwf-91560"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "ws-bwf-58664",
+          "ws-bwf-91560"
+        ],
+        "games": [
+          [
+            21,
+            18
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            21,
+            19
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-3",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-78",
+        "draw": "ws",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "ws-bwf-70651"
+          },
+          {
+            "entry": "ws-bwf-86604"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "ws-bwf-70651",
+          "ws-bwf-86604"
+        ],
+        "games": [
+          [
+            21,
+            12
+          ],
+          [
+            21,
+            16
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-3",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-79",
+        "draw": "ws",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "ws-bwf-76851"
+          },
+          {
+            "entry": "ws-bwf-80402"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "ws-bwf-76851",
+          "ws-bwf-80402"
+        ],
+        "games": [
+          [
+            13,
+            21
+          ],
+          [
+            17,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-3",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-103",
+        "draw": "ws",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ws-bwf-78778"
+          },
+          {
+            "entry": "ws-bwf-96877"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ws-bwf-78778",
+          "ws-bwf-96877"
+        ],
+        "games": [
+          [
+            21,
+            8
+          ],
+          [
+            21,
+            6
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-104",
+        "draw": "ws",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ws-bwf-77002"
+          },
+          {
+            "winner": "ws-79"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ws-bwf-77002",
+          "ws-bwf-80402"
+        ],
+        "games": [
+          [
+            8,
+            21
+          ],
+          [
+            22,
+            20
+          ],
+          [
+            21,
+            17
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-105",
+        "draw": "ws",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ws-bwf-73173"
+          },
+          {
+            "entry": "ws-bwf-67828"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ws-bwf-73173",
+          "ws-bwf-67828"
+        ],
+        "games": [
+          [
+            22,
+            20
+          ],
+          [
+            21,
+            18
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-106",
+        "draw": "ws",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ws-bwf-63437"
+          },
+          {
+            "entry": "ws-bwf-92928"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ws-bwf-63437",
+          "ws-bwf-92928"
+        ],
+        "games": [
+          [
+            15,
+            21
+          ],
+          [
+            21,
+            15
+          ],
+          [
+            21,
+            8
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-107",
+        "draw": "ws",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ws-bwf-35642"
+          },
+          {
+            "winner": "ws-78"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ws-bwf-35642",
+          "ws-bwf-70651"
+        ],
+        "games": [
+          [
+            21,
+            10
+          ],
+          [
+            21,
+            17
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-108",
+        "draw": "ws",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ws-bwf-91422"
+          },
+          {
+            "entry": "ws-bwf-85302"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ws-bwf-91422",
+          "ws-bwf-85302"
+        ],
+        "games": [
+          [
+            22,
+            20
+          ],
+          [
+            21,
+            18
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-109",
+        "draw": "ws",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ws-bwf-58271"
+          },
+          {
+            "entry": "ws-bwf-96713"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ws-bwf-58271",
+          "ws-bwf-96713"
+        ],
+        "games": [
+          [
+            18,
+            21
+          ],
+          [
+            13,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-110",
+        "draw": "ws",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ws-bwf-99925"
+          },
+          {
+            "winner": "ws-77"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ws-bwf-99925",
+          "ws-bwf-58664"
+        ],
+        "games": [
+          [
+            16,
+            21
+          ],
+          [
+            17,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-111",
+        "draw": "ws",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ws-bwf-75678"
+          },
+          {
+            "entry": "ws-bwf-96725"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ws-bwf-75678",
+          "ws-bwf-96725"
+        ],
+        "games": [
+          [
+            21,
+            14
+          ],
+          [
+            21,
+            11
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-112",
+        "draw": "ws",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ws-bwf-53806"
+          },
+          {
+            "entry": "ws-bwf-80862"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ws-bwf-53806",
+          "ws-bwf-80862"
+        ],
+        "games": [
+          [
+            21,
+            16
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            11,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-113",
+        "draw": "ws",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ws-bwf-69463"
+          },
+          {
+            "winner": "ws-76"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ws-bwf-69463",
+          "ws-bwf-77296"
+        ],
+        "games": [
+          [
+            20,
+            22
+          ],
+          [
+            21,
+            13
+          ],
+          [
+            21,
+            12
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-114",
+        "draw": "ws",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ws-bwf-99042"
+          },
+          {
+            "entry": "ws-bwf-82070"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ws-bwf-99042",
+          "ws-bwf-82070"
+        ],
+        "games": [
+          [
+            21,
+            18
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            16,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-115",
+        "draw": "ws",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ws-bwf-59367"
+          },
+          {
+            "entry": "ws-bwf-89583"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ws-bwf-59367",
+          "ws-bwf-89583"
+        ],
+        "games": [
+          [
+            9,
+            21
+          ],
+          [
+            21,
+            12
+          ],
+          [
+            22,
+            20
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-116",
+        "draw": "ws",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ws-bwf-88471"
+          },
+          {
+            "entry": "ws-bwf-84523"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ws-bwf-88471",
+          "ws-bwf-84523"
+        ],
+        "games": [
+          [
+            21,
+            23
+          ],
+          [
+            12,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-117",
+        "draw": "ws",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ws-bwf-61614"
+          },
+          {
+            "entry": "ws-bwf-97685"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ws-bwf-61614",
+          "ws-bwf-97685"
+        ],
+        "games": [
+          [
+            15,
+            21
+          ],
+          [
+            18,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-118",
+        "draw": "ws",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "ws-bwf-88807"
+          },
+          {
+            "entry": "ws-bwf-76890"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "ws-bwf-88807",
+          "ws-bwf-76890"
+        ],
+        "games": [
+          [
+            15,
+            21
+          ],
+          [
+            15,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-95",
+        "draw": "ws",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "ws-103"
+          },
+          {
+            "winner": "ws-104"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "ws-bwf-78778",
+          "ws-bwf-77002"
+        ],
+        "games": [
+          [
+            21,
+            7
+          ],
+          [
+            21,
+            9
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-96",
+        "draw": "ws",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "ws-105"
+          },
+          {
+            "winner": "ws-106"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "ws-bwf-73173",
+          "ws-bwf-63437"
+        ],
+        "games": [
+          [
+            21,
+            19
+          ],
+          [
+            21,
+            18
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-97",
+        "draw": "ws",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "ws-107"
+          },
+          {
+            "winner": "ws-108"
+          }
+        ],
+        "rule": "badminton",
+        "status": "retired",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "ws-bwf-35642",
+          "ws-bwf-91422"
+        ],
+        "games": [
+          [
+            18,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        },
+        "winner": "ws-bwf-35642",
+        "reason": "BWF 官方赛果标注伤退。保留退赛时未结束局的比分。",
+        "in_progress_game": [
+          8,
+          3
+        ]
+      },
+      {
+        "id": "ws-98",
+        "draw": "ws",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "ws-109"
+          },
+          {
+            "winner": "ws-110"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "ws-bwf-96713",
+          "ws-bwf-58664"
+        ],
+        "games": [
+          [
+            16,
+            21
+          ],
+          [
+            21,
+            14
+          ],
+          [
+            21,
+            11
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-99",
+        "draw": "ws",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "ws-111"
+          },
+          {
+            "winner": "ws-112"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "ws-bwf-75678",
+          "ws-bwf-80862"
+        ],
+        "games": [
+          [
+            21,
+            17
+          ],
+          [
+            23,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-100",
+        "draw": "ws",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "ws-113"
+          },
+          {
+            "winner": "ws-114"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "ws-bwf-69463",
+          "ws-bwf-82070"
+        ],
+        "games": [
+          [
+            21,
+            10
+          ],
+          [
+            21,
+            13
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-101",
+        "draw": "ws",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "ws-115"
+          },
+          {
+            "winner": "ws-116"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "ws-bwf-59367",
+          "ws-bwf-84523"
+        ],
+        "games": [
+          [
+            21,
+            14
+          ],
+          [
+            21,
+            14
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-102",
+        "draw": "ws",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "ws-117"
+          },
+          {
+            "winner": "ws-118"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "ws-bwf-97685",
+          "ws-bwf-76890"
+        ],
+        "games": [
+          [
+            21,
+            17
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            21,
+            17
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-91",
+        "draw": "ws",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "ws-95"
+          },
+          {
+            "winner": "ws-96"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "ws-bwf-78778",
+          "ws-bwf-73173"
+        ],
+        "games": [
+          [
+            21,
+            13
+          ],
+          [
+            21,
+            17
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-92",
+        "draw": "ws",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "ws-97"
+          },
+          {
+            "winner": "ws-98"
+          }
+        ],
+        "rule": "badminton",
+        "status": "retired",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "ws-bwf-35642",
+          "ws-bwf-96713"
+        ],
+        "games": [
+          [
+            21,
+            15
+          ],
+          [
+            20,
+            22
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        },
+        "winner": "ws-bwf-96713",
+        "reason": "BWF 官方赛果标注伤退。保留退赛时未结束局的比分。"
+      },
+      {
+        "id": "ws-93",
+        "draw": "ws",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "ws-99"
+          },
+          {
+            "winner": "ws-100"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "ws-bwf-75678",
+          "ws-bwf-69463"
+        ],
+        "games": [
+          [
+            21,
+            18
+          ],
+          [
+            24,
+            26
+          ],
+          [
+            12,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-94",
+        "draw": "ws",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "ws-101"
+          },
+          {
+            "winner": "ws-102"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "ws-bwf-59367",
+          "ws-bwf-97685"
+        ],
+        "games": [
+          [
+            21,
+            17
+          ],
+          [
+            21,
+            18
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-89",
+        "draw": "ws",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "ws-91"
+          },
+          {
+            "winner": "ws-92"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-24",
+        "result_for": [
+          "ws-bwf-78778",
+          "ws-bwf-96713"
+        ],
+        "games": [
+          [
+            21,
+            15
+          ],
+          [
+            24,
+            22
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-24"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-90",
+        "draw": "ws",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "ws-93"
+          },
+          {
+            "winner": "ws-94"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-24",
+        "result_for": [
+          "ws-bwf-69463",
+          "ws-bwf-59367"
+        ],
+        "games": [
+          [
+            21,
+            15
+          ],
+          [
+            21,
+            17
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-24"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "ws-88",
+        "draw": "ws",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "ws-89"
+          },
+          {
+            "winner": "ws-90"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-25",
+        "result_for": [
+          "ws-bwf-78778",
+          "ws-bwf-69463"
+        ],
+        "games": [
+          [
+            23,
+            21
+          ],
+          [
+            21,
+            13
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-4",
+            "bwf-day-25"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-151",
+        "draw": "md",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "md-bwf-88829-99841"
+          },
+          {
+            "entry": "md-bwf-65674-84102"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-88829-99841",
+          "md-bwf-65674-84102"
+        ],
+        "games": [
+          [
+            14,
+            21
+          ],
+          [
+            12,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-5",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-152",
+        "draw": "md",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "md-bwf-65491-93247"
+          },
+          {
+            "entry": "md-bwf-67533-70185"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-65491-93247",
+          "md-bwf-67533-70185"
+        ],
+        "games": [
+          [
+            14,
+            21
+          ],
+          [
+            18,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-5",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-153",
+        "draw": "md",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "md-bwf-67527-89714"
+          },
+          {
+            "entry": "md-bwf-64394-73474"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-67527-89714",
+          "md-bwf-64394-73474"
+        ],
+        "games": [
+          [
+            18,
+            21
+          ],
+          [
+            17,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-5",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-154",
+        "draw": "md",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "md-bwf-78192-91112"
+          },
+          {
+            "entry": "md-bwf-72973-76388"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-78192-91112",
+          "md-bwf-72973-76388"
+        ],
+        "games": [
+          [
+            22,
+            20
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            14,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-5",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-178",
+        "draw": "md",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "md-bwf-56203-99389"
+          },
+          {
+            "entry": "md-bwf-60507-68134"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-56203-99389",
+          "md-bwf-60507-68134"
+        ],
+        "games": [
+          [
+            22,
+            20
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            16,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-179",
+        "draw": "md",
+        "round": "32进16",
+        "slots": [
+          {
+            "winner": "md-153"
+          },
+          {
+            "entry": "md-bwf-64944-82009"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "md-bwf-64394-73474",
+          "md-bwf-64944-82009"
+        ],
+        "games": [
+          [
+            14,
+            21
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            18,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-180",
+        "draw": "md",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "md-bwf-44414-92980"
+          },
+          {
+            "entry": "md-bwf-62220-97601"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-44414-92980",
+          "md-bwf-62220-97601"
+        ],
+        "games": [
+          [
+            16,
+            21
+          ],
+          [
+            26,
+            28
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-181",
+        "draw": "md",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "md-bwf-57811-73633"
+          },
+          {
+            "entry": "md-bwf-54805-67810"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-57811-73633",
+          "md-bwf-54805-67810"
+        ],
+        "games": [
+          [
+            26,
+            24
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            13,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-182",
+        "draw": "md",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "md-bwf-90768-94814"
+          },
+          {
+            "entry": "md-bwf-62618-63739"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-90768-94814",
+          "md-bwf-62618-63739"
+        ],
+        "games": [
+          [
+            21,
+            15
+          ],
+          [
+            21,
+            17
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-183",
+        "draw": "md",
+        "round": "32进16",
+        "slots": [
+          {
+            "winner": "md-152"
+          },
+          {
+            "entry": "md-bwf-59609-59709"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-67533-70185",
+          "md-bwf-59609-59709"
+        ],
+        "games": [
+          [
+            12,
+            21
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            19,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-184",
+        "draw": "md",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "md-bwf-72478-76278"
+          },
+          {
+            "entry": "md-bwf-56350-88642"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-72478-76278",
+          "md-bwf-56350-88642"
+        ],
+        "games": [
+          [
+            17,
+            21
+          ],
+          [
+            21,
+            17
+          ],
+          [
+            21,
+            3
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-185",
+        "draw": "md",
+        "round": "32进16",
+        "slots": [
+          {
+            "winner": "md-151"
+          },
+          {
+            "entry": "md-bwf-62804-90792"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-65674-84102",
+          "md-bwf-62804-90792"
+        ],
+        "games": [
+          [
+            18,
+            21
+          ],
+          [
+            21,
+            23
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-186",
+        "draw": "md",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "md-bwf-52071-70443"
+          },
+          {
+            "entry": "md-bwf-57424-70231"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-52071-70443",
+          "md-bwf-57424-70231"
+        ],
+        "games": [
+          [
+            21,
+            13
+          ],
+          [
+            21,
+            18
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-187",
+        "draw": "md",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "md-bwf-79732-93217"
+          },
+          {
+            "entry": "md-bwf-86136-87432"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-79732-93217",
+          "md-bwf-86136-87432"
+        ],
+        "games": [
+          [
+            18,
+            21
+          ],
+          [
+            21,
+            19
+          ],
+          [
+            10,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-188",
+        "draw": "md",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "md-bwf-69560-98935"
+          },
+          {
+            "winner": "md-154"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-69560-98935",
+          "md-bwf-72973-76388"
+        ],
+        "games": [
+          [
+            21,
+            19
+          ],
+          [
+            21,
+            13
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-189",
+        "draw": "md",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "md-bwf-68681-79052"
+          },
+          {
+            "entry": "md-bwf-78409-85129"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-68681-79052",
+          "md-bwf-78409-85129"
+        ],
+        "games": [
+          [
+            13,
+            21
+          ],
+          [
+            6,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-190",
+        "draw": "md",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "md-bwf-87403-96690"
+          },
+          {
+            "entry": "md-bwf-55669-99781"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-87403-96690",
+          "md-bwf-55669-99781"
+        ],
+        "games": [
+          [
+            20,
+            22
+          ],
+          [
+            21,
+            15
+          ],
+          [
+            10,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-191",
+        "draw": "md",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "md-bwf-84064-99066"
+          },
+          {
+            "entry": "md-bwf-76275-99102"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-84064-99066",
+          "md-bwf-76275-99102"
+        ],
+        "games": [
+          [
+            18,
+            21
+          ],
+          [
+            15,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-192",
+        "draw": "md",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "md-bwf-68633-79658"
+          },
+          {
+            "entry": "md-bwf-64023-87535"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-68633-79658",
+          "md-bwf-64023-87535"
+        ],
+        "games": [
+          [
+            21,
+            16
+          ],
+          [
+            21,
+            16
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-193",
+        "draw": "md",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "md-bwf-75829-92504"
+          },
+          {
+            "entry": "md-bwf-88876-91440"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "md-bwf-75829-92504",
+          "md-bwf-88876-91440"
+        ],
+        "games": [
+          [
+            16,
+            21
+          ],
+          [
+            10,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-170",
+        "draw": "md",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "md-178"
+          },
+          {
+            "winner": "md-179"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "md-bwf-60507-68134",
+          "md-bwf-64944-82009"
+        ],
+        "games": [
+          [
+            30,
+            28
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            21,
+            19
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-171",
+        "draw": "md",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "md-180"
+          },
+          {
+            "winner": "md-181"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "md-bwf-62220-97601",
+          "md-bwf-54805-67810"
+        ],
+        "games": [
+          [
+            23,
+            25
+          ],
+          [
+            21,
+            23
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-172",
+        "draw": "md",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "md-182"
+          },
+          {
+            "winner": "md-183"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "md-bwf-90768-94814",
+          "md-bwf-59609-59709"
+        ],
+        "games": [
+          [
+            17,
+            21
+          ],
+          [
+            21,
+            14
+          ],
+          [
+            21,
+            16
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-173",
+        "draw": "md",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "md-184"
+          },
+          {
+            "winner": "md-185"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "md-bwf-72478-76278",
+          "md-bwf-62804-90792"
+        ],
+        "games": [
+          [
+            16,
+            21
+          ],
+          [
+            15,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-174",
+        "draw": "md",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "md-186"
+          },
+          {
+            "winner": "md-187"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "md-bwf-52071-70443",
+          "md-bwf-86136-87432"
+        ],
+        "games": [
+          [
+            21,
+            19
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            17,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-175",
+        "draw": "md",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "md-188"
+          },
+          {
+            "winner": "md-189"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "md-bwf-69560-98935",
+          "md-bwf-78409-85129"
+        ],
+        "games": [
+          [
+            17,
+            21
+          ],
+          [
+            21,
+            9
+          ],
+          [
+            16,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-176",
+        "draw": "md",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "md-190"
+          },
+          {
+            "winner": "md-191"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "md-bwf-55669-99781",
+          "md-bwf-76275-99102"
+        ],
+        "games": [
+          [
+            14,
+            21
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            24,
+            22
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-177",
+        "draw": "md",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "md-192"
+          },
+          {
+            "winner": "md-193"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "md-bwf-68633-79658",
+          "md-bwf-88876-91440"
+        ],
+        "games": [
+          [
+            16,
+            21
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            13,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-166",
+        "draw": "md",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "md-170"
+          },
+          {
+            "winner": "md-171"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "md-bwf-60507-68134",
+          "md-bwf-54805-67810"
+        ],
+        "games": [
+          [
+            15,
+            21
+          ],
+          [
+            22,
+            20
+          ],
+          [
+            21,
+            14
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-167",
+        "draw": "md",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "md-172"
+          },
+          {
+            "winner": "md-173"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "md-bwf-90768-94814",
+          "md-bwf-62804-90792"
+        ],
+        "games": [
+          [
+            21,
+            17
+          ],
+          [
+            21,
+            13
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-168",
+        "draw": "md",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "md-174"
+          },
+          {
+            "winner": "md-175"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "md-bwf-86136-87432",
+          "md-bwf-78409-85129"
+        ],
+        "games": [
+          [
+            22,
+            20
+          ],
+          [
+            21,
+            19
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-169",
+        "draw": "md",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "md-176"
+          },
+          {
+            "winner": "md-177"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "md-bwf-55669-99781",
+          "md-bwf-88876-91440"
+        ],
+        "games": [
+          [
+            18,
+            21
+          ],
+          [
+            21,
+            19
+          ],
+          [
+            21,
+            14
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-164",
+        "draw": "md",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "md-166"
+          },
+          {
+            "winner": "md-167"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-24",
+        "result_for": [
+          "md-bwf-60507-68134",
+          "md-bwf-90768-94814"
+        ],
+        "games": [
+          [
+            9,
+            21
+          ],
+          [
+            15,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-24"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-165",
+        "draw": "md",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "md-168"
+          },
+          {
+            "winner": "md-169"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-24",
+        "result_for": [
+          "md-bwf-86136-87432",
+          "md-bwf-55669-99781"
+        ],
+        "games": [
+          [
+            19,
+            21
+          ],
+          [
+            14,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-24"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "md-163",
+        "draw": "md",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "md-164"
+          },
+          {
+            "winner": "md-165"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-25",
+        "result_for": [
+          "md-bwf-90768-94814",
+          "md-bwf-55669-99781"
+        ],
+        "games": [
+          [
+            21,
+            19
+          ],
+          [
+            21,
+            13
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-6",
+            "bwf-day-25"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-226",
+        "draw": "wd",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "wd-bwf-63493-70109"
+          },
+          {
+            "entry": "wd-bwf-87929-99611"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-63493-70109",
+          "wd-bwf-87929-99611"
+        ],
+        "games": [
+          [
+            23,
+            21
+          ],
+          [
+            21,
+            10
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-7",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-227",
+        "draw": "wd",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "wd-bwf-61633-67290"
+          },
+          {
+            "entry": "wd-bwf-62520-89290"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-61633-67290",
+          "wd-bwf-62520-89290"
+        ],
+        "games": [
+          [
+            12,
+            21
+          ],
+          [
+            21,
+            9
+          ],
+          [
+            21,
+            13
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-7",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-228",
+        "draw": "wd",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "wd-bwf-88785-99375"
+          },
+          {
+            "entry": "wd-bwf-50246-87878"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-88785-99375",
+          "wd-bwf-50246-87878"
+        ],
+        "games": [
+          [
+            16,
+            21
+          ],
+          [
+            17,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "tirto",
+            "aiscore",
+            "bwf-original",
+            "bam"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-229",
+        "draw": "wd",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "wd-bwf-66735-78947"
+          },
+          {
+            "entry": "wd-bwf-60752-98309"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-66735-78947",
+          "wd-bwf-60752-98309"
+        ],
+        "games": [
+          [
+            21,
+            16
+          ],
+          [
+            13,
+            21
+          ],
+          [
+            19,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-7",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-253",
+        "draw": "wd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "wd-bwf-68628-85551"
+          },
+          {
+            "entry": "wd-bwf-61882-83074"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-68628-85551",
+          "wd-bwf-61882-83074"
+        ],
+        "games": [
+          [
+            21,
+            15
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            21,
+            19
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-254",
+        "draw": "wd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "wd-bwf-94032-96877"
+          },
+          {
+            "entry": "wd-bwf-65203-82408"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-94032-96877",
+          "wd-bwf-65203-82408"
+        ],
+        "games": [
+          [
+            7,
+            21
+          ],
+          [
+            17,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-255",
+        "draw": "wd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "wd-bwf-67816-92279"
+          },
+          {
+            "entry": "wd-bwf-60219-80386"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-67816-92279",
+          "wd-bwf-60219-80386"
+        ],
+        "games": [
+          [
+            21,
+            19
+          ],
+          [
+            21,
+            18
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-256",
+        "draw": "wd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "wd-bwf-66115-73838"
+          },
+          {
+            "entry": "wd-bwf-77949-96026"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-66115-73838",
+          "wd-bwf-77949-96026"
+        ],
+        "games": [
+          [
+            21,
+            15
+          ],
+          [
+            21,
+            13
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-257",
+        "draw": "wd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "wd-bwf-65349-74561"
+          },
+          {
+            "entry": "wd-bwf-80653-87259"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-65349-74561",
+          "wd-bwf-80653-87259"
+        ],
+        "games": [
+          [
+            15,
+            21
+          ],
+          [
+            22,
+            20
+          ],
+          [
+            21,
+            14
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-258",
+        "draw": "wd",
+        "round": "32进16",
+        "slots": [
+          {
+            "winner": "wd-228"
+          },
+          {
+            "winner": "wd-227"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-50246-87878",
+          "wd-bwf-61633-67290"
+        ],
+        "games": [
+          [
+            22,
+            20
+          ],
+          [
+            21,
+            13
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-259",
+        "draw": "wd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "wd-bwf-62277-85540"
+          },
+          {
+            "entry": "wd-bwf-57560-81462"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-62277-85540",
+          "wd-bwf-57560-81462"
+        ],
+        "games": [
+          [
+            14,
+            21
+          ],
+          [
+            13,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-260",
+        "draw": "wd",
+        "round": "32进16",
+        "slots": [
+          {
+            "winner": "wd-229"
+          },
+          {
+            "entry": "wd-bwf-75864-95205"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-60752-98309",
+          "wd-bwf-75864-95205"
+        ],
+        "games": [
+          [
+            16,
+            21
+          ],
+          [
+            10,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-261",
+        "draw": "wd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "wd-bwf-56042-99911"
+          },
+          {
+            "entry": "wd-bwf-68532-95814"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-56042-99911",
+          "wd-bwf-68532-95814"
+        ],
+        "games": [
+          [
+            23,
+            21
+          ],
+          [
+            21,
+            16
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "flashscore",
+            "jtv"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-262",
+        "draw": "wd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "wd-bwf-74487-77380"
+          },
+          {
+            "entry": "wd-bwf-55481-94567"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-74487-77380",
+          "wd-bwf-55481-94567"
+        ],
+        "games": [
+          [
+            13,
+            21
+          ],
+          [
+            9,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-263",
+        "draw": "wd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "wd-bwf-65300-92945"
+          },
+          {
+            "entry": "wd-bwf-71673-95958"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-65300-92945",
+          "wd-bwf-71673-95958"
+        ],
+        "games": [
+          [
+            21,
+            9
+          ],
+          [
+            21,
+            15
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-264",
+        "draw": "wd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "wd-bwf-80024-95905"
+          },
+          {
+            "entry": "wd-bwf-75270-78687"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-80024-95905",
+          "wd-bwf-75270-78687"
+        ],
+        "games": [
+          [
+            21,
+            17
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            21,
+            15
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-265",
+        "draw": "wd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "wd-bwf-70692-79558"
+          },
+          {
+            "winner": "wd-226"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-70692-79558",
+          "wd-bwf-63493-70109"
+        ],
+        "games": [
+          [
+            21,
+            18
+          ],
+          [
+            21,
+            13
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-266",
+        "draw": "wd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "wd-bwf-68015-87893"
+          },
+          {
+            "entry": "wd-bwf-79664-82364"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-68015-87893",
+          "wd-bwf-79664-82364"
+        ],
+        "games": [
+          [
+            21,
+            16
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            17,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-267",
+        "draw": "wd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "wd-bwf-67761-88097"
+          },
+          {
+            "entry": "wd-bwf-60245-99988"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-67761-88097",
+          "wd-bwf-60245-99988"
+        ],
+        "games": [
+          [
+            21,
+            8
+          ],
+          [
+            21,
+            15
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-268",
+        "draw": "wd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "wd-bwf-76091-84839"
+          },
+          {
+            "entry": "wd-bwf-69009-96973"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "wd-bwf-76091-84839",
+          "wd-bwf-69009-96973"
+        ],
+        "games": [
+          [
+            23,
+            21
+          ],
+          [
+            21,
+            15
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-245",
+        "draw": "wd",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "wd-253"
+          },
+          {
+            "winner": "wd-254"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "wd-bwf-68628-85551",
+          "wd-bwf-65203-82408"
+        ],
+        "games": [
+          [
+            21,
+            13
+          ],
+          [
+            21,
+            12
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-246",
+        "draw": "wd",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "wd-255"
+          },
+          {
+            "winner": "wd-256"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "wd-bwf-67816-92279",
+          "wd-bwf-66115-73838"
+        ],
+        "games": [
+          [
+            13,
+            21
+          ],
+          [
+            8,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-247",
+        "draw": "wd",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "wd-257"
+          },
+          {
+            "winner": "wd-258"
+          }
+        ],
+        "rule": "badminton",
+        "status": "walkover",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "wd-bwf-65349-74561",
+          "wd-bwf-50246-87878"
+        ],
+        "games": [],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        },
+        "winner": "wd-bwf-65349-74561",
+        "reason": "BWF 官方赛果标注赛前弃权。"
+      },
+      {
+        "id": "wd-248",
+        "draw": "wd",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "wd-259"
+          },
+          {
+            "winner": "wd-260"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "wd-bwf-57560-81462",
+          "wd-bwf-75864-95205"
+        ],
+        "games": [
+          [
+            21,
+            17
+          ],
+          [
+            21,
+            18
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-249",
+        "draw": "wd",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "wd-261"
+          },
+          {
+            "winner": "wd-262"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "wd-bwf-56042-99911",
+          "wd-bwf-55481-94567"
+        ],
+        "games": [
+          [
+            21,
+            19
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            16,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "flashscore",
+            "detik"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-250",
+        "draw": "wd",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "wd-263"
+          },
+          {
+            "winner": "wd-264"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "wd-bwf-65300-92945",
+          "wd-bwf-80024-95905"
+        ],
+        "games": [
+          [
+            21,
+            12
+          ],
+          [
+            21,
+            9
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-251",
+        "draw": "wd",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "wd-265"
+          },
+          {
+            "winner": "wd-266"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "wd-bwf-70692-79558",
+          "wd-bwf-79664-82364"
+        ],
+        "games": [
+          [
+            21,
+            15
+          ],
+          [
+            21,
+            8
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-252",
+        "draw": "wd",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "wd-267"
+          },
+          {
+            "winner": "wd-268"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "wd-bwf-67761-88097",
+          "wd-bwf-76091-84839"
+        ],
+        "games": [
+          [
+            21,
+            17
+          ],
+          [
+            21,
+            14
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-241",
+        "draw": "wd",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "wd-245"
+          },
+          {
+            "winner": "wd-246"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "wd-bwf-68628-85551",
+          "wd-bwf-66115-73838"
+        ],
+        "games": [
+          [
+            21,
+            15
+          ],
+          [
+            21,
+            9
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-242",
+        "draw": "wd",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "wd-247"
+          },
+          {
+            "winner": "wd-248"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "wd-bwf-65349-74561",
+          "wd-bwf-57560-81462"
+        ],
+        "games": [
+          [
+            23,
+            21
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            19,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-243",
+        "draw": "wd",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "wd-249"
+          },
+          {
+            "winner": "wd-250"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "wd-bwf-55481-94567",
+          "wd-bwf-65300-92945"
+        ],
+        "games": [
+          [
+            18,
+            21
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            21,
+            10
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-244",
+        "draw": "wd",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "wd-251"
+          },
+          {
+            "winner": "wd-252"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "wd-bwf-70692-79558",
+          "wd-bwf-67761-88097"
+        ],
+        "games": [
+          [
+            16,
+            21
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            21,
+            14
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-239",
+        "draw": "wd",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "wd-241"
+          },
+          {
+            "winner": "wd-242"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-24",
+        "result_for": [
+          "wd-bwf-68628-85551",
+          "wd-bwf-57560-81462"
+        ],
+        "games": [
+          [
+            21,
+            15
+          ],
+          [
+            21,
+            9
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-24"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-240",
+        "draw": "wd",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "wd-243"
+          },
+          {
+            "winner": "wd-244"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-24",
+        "result_for": [
+          "wd-bwf-55481-94567",
+          "wd-bwf-70692-79558"
+        ],
+        "games": [
+          [
+            12,
+            21
+          ],
+          [
+            21,
+            19
+          ],
+          [
+            13,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-24"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "wd-238",
+        "draw": "wd",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "wd-239"
+          },
+          {
+            "winner": "wd-240"
+          }
+        ],
+        "rule": "badminton",
+        "status": "walkover",
+        "completed_date": "2026-01-25",
+        "result_for": [
+          "wd-bwf-68628-85551",
+          "wd-bwf-70692-79558"
+        ],
+        "games": [],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-8",
+            "bwf-day-25",
+            "pbsi"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        },
+        "winner": "wd-bwf-68628-85551",
+        "reason": "BWF 官方赛果标注赛前弃权。"
+      },
+      {
+        "id": "xd-301",
+        "draw": "xd",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "xd-bwf-62542-73223"
+          },
+          {
+            "entry": "xd-bwf-64944-65212"
+          }
+        ],
+        "rule": "badminton",
+        "status": "walkover",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "xd-bwf-62542-73223",
+          "xd-bwf-64944-65212"
+        ],
+        "games": [],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-9",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        },
+        "winner": "xd-bwf-62542-73223",
+        "reason": "BWF 官方赛果标注赛前弃权。"
+      },
+      {
+        "id": "xd-302",
+        "draw": "xd",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "xd-bwf-82167-82367"
+          },
+          {
+            "entry": "xd-bwf-92404-94156"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "xd-bwf-82167-82367",
+          "xd-bwf-92404-94156"
+        ],
+        "games": [
+          [
+            21,
+            14
+          ],
+          [
+            21,
+            19
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-9",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-303",
+        "draw": "xd",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "xd-bwf-92576-96990"
+          },
+          {
+            "entry": "xd-bwf-67290-68337"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "xd-bwf-92576-96990",
+          "xd-bwf-67290-68337"
+        ],
+        "games": [
+          [
+            17,
+            21
+          ],
+          [
+            18,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-9",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-304",
+        "draw": "xd",
+        "round": "资格赛",
+        "slots": [
+          {
+            "entry": "xd-bwf-58240-60335"
+          },
+          {
+            "entry": "xd-bwf-61882-62618"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-20",
+        "result_for": [
+          "xd-bwf-58240-60335",
+          "xd-bwf-61882-62618"
+        ],
+        "games": [
+          [
+            21,
+            11
+          ],
+          [
+            21,
+            14
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-9",
+            "bwf-day-20"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-328",
+        "draw": "xd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "xd-bwf-68544-70762"
+          },
+          {
+            "entry": "xd-bwf-60980-69619"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "xd-bwf-68544-70762",
+          "xd-bwf-60980-69619"
+        ],
+        "games": [
+          [
+            21,
+            9
+          ],
+          [
+            22,
+            20
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-329",
+        "draw": "xd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "xd-bwf-57372-94165"
+          },
+          {
+            "entry": "xd-bwf-73323-98329"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "xd-bwf-57372-94165",
+          "xd-bwf-73323-98329"
+        ],
+        "games": [
+          [
+            23,
+            21
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            6,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-330",
+        "draw": "xd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "xd-bwf-65854-69193"
+          },
+          {
+            "winner": "xd-303"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "xd-bwf-65854-69193",
+          "xd-bwf-67290-68337"
+        ],
+        "games": [
+          [
+            21,
+            14
+          ],
+          [
+            21,
+            19
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-331",
+        "draw": "xd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "xd-bwf-72213-81458"
+          },
+          {
+            "entry": "xd-bwf-47007-84340"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "xd-bwf-72213-81458",
+          "xd-bwf-47007-84340"
+        ],
+        "games": [
+          [
+            21,
+            10
+          ],
+          [
+            21,
+            17
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-332",
+        "draw": "xd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "xd-bwf-50469-81844"
+          },
+          {
+            "entry": "xd-bwf-59609-82732"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "xd-bwf-50469-81844",
+          "xd-bwf-59609-82732"
+        ],
+        "games": [
+          [
+            22,
+            20
+          ],
+          [
+            21,
+            16
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-333",
+        "draw": "xd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "xd-bwf-80871-86368"
+          },
+          {
+            "entry": "xd-bwf-72675-80605"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "xd-bwf-80871-86368",
+          "xd-bwf-72675-80605"
+        ],
+        "games": [
+          [
+            21,
+            13
+          ],
+          [
+            6,
+            21
+          ],
+          [
+            17,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-334",
+        "draw": "xd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "xd-bwf-88779-99521"
+          },
+          {
+            "winner": "xd-301"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "xd-bwf-88779-99521",
+          "xd-bwf-62542-73223"
+        ],
+        "games": [
+          [
+            21,
+            8
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            21,
+            12
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-335",
+        "draw": "xd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "xd-bwf-63739-83074"
+          },
+          {
+            "winner": "xd-304"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "xd-bwf-63739-83074",
+          "xd-bwf-58240-60335"
+        ],
+        "games": [
+          [
+            15,
+            21
+          ],
+          [
+            9,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-336",
+        "draw": "xd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "xd-bwf-58931-88450"
+          },
+          {
+            "entry": "xd-bwf-81702-99181"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "xd-bwf-58931-88450",
+          "xd-bwf-81702-99181"
+        ],
+        "games": [
+          [
+            13,
+            21
+          ],
+          [
+            22,
+            20
+          ],
+          [
+            13,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-337",
+        "draw": "xd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "xd-bwf-80886-82061"
+          },
+          {
+            "entry": "xd-bwf-81705-95643"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "xd-bwf-80886-82061",
+          "xd-bwf-81705-95643"
+        ],
+        "games": [
+          [
+            19,
+            21
+          ],
+          [
+            15,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-338",
+        "draw": "xd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "xd-bwf-65674-67158"
+          },
+          {
+            "entry": "xd-bwf-60838-76281"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "xd-bwf-65674-67158",
+          "xd-bwf-60838-76281"
+        ],
+        "games": [
+          [
+            21,
+            12
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            21,
+            10
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-339",
+        "draw": "xd",
+        "round": "32进16",
+        "slots": [
+          {
+            "winner": "xd-302"
+          },
+          {
+            "entry": "xd-bwf-59621-91090"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "xd-bwf-82167-82367",
+          "xd-bwf-59621-91090"
+        ],
+        "games": [
+          [
+            19,
+            21
+          ],
+          [
+            22,
+            20
+          ],
+          [
+            10,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-340",
+        "draw": "xd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "xd-bwf-62804-66115"
+          },
+          {
+            "entry": "xd-bwf-58324-60507"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "xd-bwf-62804-66115",
+          "xd-bwf-58324-60507"
+        ],
+        "games": [
+          [
+            15,
+            21
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            21,
+            14
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-341",
+        "draw": "xd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "xd-bwf-63571-83699"
+          },
+          {
+            "entry": "xd-bwf-56352-92593"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "xd-bwf-63571-83699",
+          "xd-bwf-56352-92593"
+        ],
+        "games": [
+          [
+            18,
+            21
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            22,
+            20
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-342",
+        "draw": "xd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "xd-bwf-76717-99841"
+          },
+          {
+            "entry": "xd-bwf-64394-96973"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "xd-bwf-76717-99841",
+          "xd-bwf-64394-96973"
+        ],
+        "games": [
+          [
+            18,
+            21
+          ],
+          [
+            11,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-343",
+        "draw": "xd",
+        "round": "32进16",
+        "slots": [
+          {
+            "entry": "xd-bwf-68532-91167"
+          },
+          {
+            "entry": "xd-bwf-57246-63029"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-21",
+        "result_for": [
+          "xd-bwf-68532-91167",
+          "xd-bwf-57246-63029"
+        ],
+        "games": [
+          [
+            14,
+            21
+          ],
+          [
+            9,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-21"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-320",
+        "draw": "xd",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "xd-328"
+          },
+          {
+            "winner": "xd-329"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "xd-bwf-68544-70762",
+          "xd-bwf-73323-98329"
+        ],
+        "games": [
+          [
+            21,
+            12
+          ],
+          [
+            21,
+            8
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-321",
+        "draw": "xd",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "xd-330"
+          },
+          {
+            "winner": "xd-331"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "xd-bwf-65854-69193",
+          "xd-bwf-72213-81458"
+        ],
+        "games": [
+          [
+            10,
+            21
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            21,
+            10
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-322",
+        "draw": "xd",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "xd-332"
+          },
+          {
+            "winner": "xd-333"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "xd-bwf-50469-81844",
+          "xd-bwf-72675-80605"
+        ],
+        "games": [
+          [
+            21,
+            13
+          ],
+          [
+            21,
+            19
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-323",
+        "draw": "xd",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "xd-334"
+          },
+          {
+            "winner": "xd-335"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "xd-bwf-88779-99521",
+          "xd-bwf-58240-60335"
+        ],
+        "games": [
+          [
+            21,
+            13
+          ],
+          [
+            21,
+            17
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-324",
+        "draw": "xd",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "xd-336"
+          },
+          {
+            "winner": "xd-337"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "xd-bwf-81702-99181",
+          "xd-bwf-81705-95643"
+        ],
+        "games": [
+          [
+            21,
+            12
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            21,
+            14
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-325",
+        "draw": "xd",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "xd-338"
+          },
+          {
+            "winner": "xd-339"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "xd-bwf-65674-67158",
+          "xd-bwf-59621-91090"
+        ],
+        "games": [
+          [
+            12,
+            21
+          ],
+          [
+            18,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-326",
+        "draw": "xd",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "xd-340"
+          },
+          {
+            "winner": "xd-341"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "xd-bwf-62804-66115",
+          "xd-bwf-63571-83699"
+        ],
+        "games": [
+          [
+            13,
+            21
+          ],
+          [
+            22,
+            20
+          ],
+          [
+            19,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-327",
+        "draw": "xd",
+        "round": "16进8",
+        "slots": [
+          {
+            "winner": "xd-342"
+          },
+          {
+            "winner": "xd-343"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-22",
+        "result_for": [
+          "xd-bwf-64394-96973",
+          "xd-bwf-57246-63029"
+        ],
+        "games": [
+          [
+            20,
+            22
+          ],
+          [
+            11,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-22"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-316",
+        "draw": "xd",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "xd-320"
+          },
+          {
+            "winner": "xd-321"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "xd-bwf-68544-70762",
+          "xd-bwf-65854-69193"
+        ],
+        "games": [
+          [
+            21,
+            13
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            16,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-317",
+        "draw": "xd",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "xd-322"
+          },
+          {
+            "winner": "xd-323"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "xd-bwf-50469-81844",
+          "xd-bwf-88779-99521"
+        ],
+        "games": [
+          [
+            18,
+            21
+          ],
+          [
+            14,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-318",
+        "draw": "xd",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "xd-324"
+          },
+          {
+            "winner": "xd-325"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "xd-bwf-81702-99181",
+          "xd-bwf-59621-91090"
+        ],
+        "games": [
+          [
+            16,
+            21
+          ],
+          [
+            19,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-319",
+        "draw": "xd",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "xd-326"
+          },
+          {
+            "winner": "xd-327"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-23",
+        "result_for": [
+          "xd-bwf-63571-83699",
+          "xd-bwf-57246-63029"
+        ],
+        "games": [
+          [
+            20,
+            22
+          ],
+          [
+            21,
+            14
+          ],
+          [
+            19,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-23"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-314",
+        "draw": "xd",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "xd-316"
+          },
+          {
+            "winner": "xd-317"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-24",
+        "result_for": [
+          "xd-bwf-65854-69193",
+          "xd-bwf-88779-99521"
+        ],
+        "games": [
+          [
+            22,
+            20
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            17,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-24"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-315",
+        "draw": "xd",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "xd-318"
+          },
+          {
+            "winner": "xd-319"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-24",
+        "result_for": [
+          "xd-bwf-59621-91090",
+          "xd-bwf-57246-63029"
+        ],
+        "games": [
+          [
+            21,
+            17
+          ],
+          [
+            21,
+            12
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-24"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      },
+      {
+        "id": "xd-313",
+        "draw": "xd",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "xd-314"
+          },
+          {
+            "winner": "xd-315"
+          }
+        ],
+        "rule": "badminton",
+        "status": "completed",
+        "completed_date": "2026-01-25",
+        "result_for": [
+          "xd-bwf-88779-99521",
+          "xd-bwf-59621-91090"
+        ],
+        "games": [
+          [
+            21,
+            15
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            11,
+            21
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "bwf-draw-10",
+            "bwf-day-25"
+          ],
+          "verified_at": "2026-12-01T08:03:47+08:00"
+        }
+      }
+    ]
+  }
+}
