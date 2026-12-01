@@ -1,0 +1,8236 @@
+{
+  "schema_version": 1,
+  "kind": "bracket-v1",
+  "id": "world-youth-championships-istanbul-2026-singles",
+  "output": "docs/2026/11/world-youth-championships-istanbul-2026-singles/index.html",
+  "event_dates": {
+    "start": "2026-11-25",
+    "end": "2026-11-28"
+  },
+  "page_series": {
+    "id": "world-youth-championships-istanbul-2026",
+    "label": "单打",
+    "order": 2
+  },
+  "redirects": {
+    "docs/2026/11/world-youth-championships-istanbul-2026-u19-singles/index.html": "u19-boys",
+    "docs/2026/11/world-youth-championships-istanbul-2026-u15-singles/index.html": "u15-boys"
+  },
+  "notices": [
+    "本页汇总 U19 男单、女单和 U15 男单、女单。四项各 32 个签位，从三十二强到决赛，共 124 场完赛。",
+    "切换上方项目查看不同年龄组。计划开球时间以北京时间显示；逐局比分与签边及晋级线按各场核验来源为准。"
+  ],
+  "data": {
+    "schema_version": 1,
+    "event": {
+      "name": "2026 伊斯坦布尔乒乓球世青赛 · 单打签表",
+      "snapshot_at": "2026-11-28T16:31:55Z",
+      "timezone": "Asia/Shanghai",
+      "venue_timezone": "Europe/Istanbul"
+    },
+    "draws": [
+      {
+        "id": "u19-boys",
+        "name": "U19男子单打"
+      },
+      {
+        "id": "u19-girls",
+        "name": "U19女子单打"
+      },
+      {
+        "id": "u15-boys",
+        "name": "U15男子单打"
+      },
+      {
+        "id": "u15-girls",
+        "name": "U15女子单打"
+      }
+    ],
+    "entries": [
+      {
+        "id": "u19-boys-wen",
+        "name": "温瑞博",
+        "team": "CHN"
+      },
+      {
+        "id": "u19-boys-faso",
+        "name": "Danilo Faso",
+        "team": "ITA"
+      },
+      {
+        "id": "u19-boys-vila",
+        "name": "Ramon Vila",
+        "team": "DOM"
+      },
+      {
+        "id": "u19-boys-moreno",
+        "name": "Steven Moreno",
+        "team": "PUR"
+      },
+      {
+        "id": "u19-boys-hung",
+        "name": "洪哲砚",
+        "team": "TPE"
+      },
+      {
+        "id": "u19-boys-zyworonek",
+        "name": "Patryk Zyworonek",
+        "team": "POL"
+      },
+      {
+        "id": "u19-boys-kahraman",
+        "name": "Kenan Kahraman",
+        "team": "TUR"
+      },
+      {
+        "id": "u19-boys-faraji",
+        "name": "Benyamin Faraji",
+        "team": "IRI"
+      },
+      {
+        "id": "u19-boys-pradhivadhi",
+        "name": "Abhinandh Pradhivadhi",
+        "team": "IND"
+      },
+      {
+        "id": "u19-boys-pilard",
+        "name": "Nathan Pilard",
+        "team": "FRA"
+      },
+      {
+        "id": "u19-boys-kim",
+        "name": "金垈奂",
+        "team": "KOR"
+      },
+      {
+        "id": "u19-boys-iwaida",
+        "name": "Shunto Iwaida",
+        "team": "JPN"
+      },
+      {
+        "id": "u19-boys-kahn",
+        "name": "Ivan Kahn",
+        "team": "NED"
+      },
+      {
+        "id": "u19-boys-essid",
+        "name": "Wassim Essid",
+        "team": "TUN"
+      },
+      {
+        "id": "u19-boys-nie",
+        "name": "Chulong Nie",
+        "team": "AUS"
+      },
+      {
+        "id": "u19-boys-kurmangaliyev",
+        "name": "Alan Kurmangaliyev",
+        "team": "KAZ"
+      },
+      {
+        "id": "u19-boys-li-ki-ho",
+        "name": "黎骐豪",
+        "team": "HKG"
+      },
+      {
+        "id": "u19-boys-oztoprak",
+        "name": "Berk Oztoprak",
+        "team": "TUR"
+      },
+      {
+        "id": "u19-boys-noirault",
+        "name": "Antoine Noirault",
+        "team": "FRA"
+      },
+      {
+        "id": "u19-boys-arpas",
+        "name": "Samuel Arpas",
+        "team": "SVK"
+      },
+      {
+        "id": "u19-boys-michna",
+        "name": "Samuel Michna",
+        "team": "POL"
+      },
+      {
+        "id": "u19-boys-lee",
+        "name": "李泫澔",
+        "team": "KOR"
+      },
+      {
+        "id": "u19-boys-sareen",
+        "name": "Aditya Sareen",
+        "team": "AUS"
+      },
+      {
+        "id": "u19-boys-lin",
+        "name": "Lin Chin-Ting",
+        "team": "TPE"
+      },
+      {
+        "id": "u19-boys-li",
+        "name": "李和宸",
+        "team": "CHN"
+      },
+      {
+        "id": "u19-boys-gaber",
+        "name": "Yassin Gaber",
+        "team": "EGY"
+      },
+      {
+        "id": "u19-boys-istrate",
+        "name": "Robert Istrate",
+        "team": "ROU"
+      },
+      {
+        "id": "u19-boys-trevisan",
+        "name": "Francesco Trevisan",
+        "team": "ITA"
+      },
+      {
+        "id": "u19-boys-priyanuj",
+        "name": "Priyanuj Bhattacharyya",
+        "team": "IND"
+      },
+      {
+        "id": "u19-boys-rios",
+        "name": "Enrique Rios",
+        "team": "PUR"
+      },
+      {
+        "id": "u19-boys-nakano",
+        "name": "Kohaku Nakano",
+        "team": "JPN"
+      },
+      {
+        "id": "u19-boys-otalvaro",
+        "name": "Emanuel Otalvaro",
+        "team": "COL"
+      },
+      {
+        "id": "u19-girls-jiang",
+        "name": "姜依依",
+        "team": "CHN"
+      },
+      {
+        "id": "u19-girls-ma",
+        "name": "Lilian Ma",
+        "team": "USA"
+      },
+      {
+        "id": "u19-girls-simsek",
+        "name": "Aybuke Simsek",
+        "team": "TUR"
+      },
+      {
+        "id": "u19-girls-nodin",
+        "name": "Alexia Nodin",
+        "team": "FRA"
+      },
+      {
+        "id": "u19-girls-mei-rosu",
+        "name": "Bianca Mei-Rosu",
+        "team": "ROU"
+      },
+      {
+        "id": "u19-girls-morice",
+        "name": "Tania Morice",
+        "team": "ALG"
+      },
+      {
+        "id": "u19-girls-hsia",
+        "name": "Tracey Hsia",
+        "team": "NZL"
+      },
+      {
+        "id": "u19-girls-wu-ying",
+        "name": "吳映萱",
+        "team": "TPE"
+      },
+      {
+        "id": "u19-girls-bhowmick",
+        "name": "Divyanshi Bhowmick",
+        "team": "IND"
+      },
+      {
+        "id": "u19-girls-terekhova",
+        "name": "Zlata Terekhova",
+        "team": "RUS"
+      },
+      {
+        "id": "u19-girls-bogdanowicz",
+        "name": "Natalia Bogdanowicz",
+        "team": "POL"
+      },
+      {
+        "id": "u19-girls-itagaki",
+        "name": "Koharu Itagaki",
+        "team": "GER"
+      },
+      {
+        "id": "u19-girls-takahashi",
+        "name": "Aoba Takahashi",
+        "team": "JPN"
+      },
+      {
+        "id": "u19-girls-heo",
+        "name": "许玴玪",
+        "team": "KOR"
+      },
+      {
+        "id": "u19-girls-mak",
+        "name": "麦明芯",
+        "team": "HKG"
+      },
+      {
+        "id": "u19-girls-goda",
+        "name": "Hana Goda",
+        "team": "EGY"
+      },
+      {
+        "id": "u19-girls-su",
+        "name": "苏籽童",
+        "team": "HKG"
+      },
+      {
+        "id": "u19-girls-leal",
+        "name": "Julia Leal",
+        "team": "POR"
+      },
+      {
+        "id": "u19-girls-berzosa",
+        "name": "Maria Berzosa",
+        "team": "ESP"
+      },
+      {
+        "id": "u19-girls-hochart",
+        "name": "Leana Hochart",
+        "team": "FRA"
+      },
+      {
+        "id": "u19-girls-jeong",
+        "name": "郑艺仁",
+        "team": "KOR"
+      },
+      {
+        "id": "u19-girls-shirokova",
+        "name": "Eseniia Shirokova",
+        "team": "RUS"
+      },
+      {
+        "id": "u19-girls-skerbinz",
+        "name": "Nina Skerbinz",
+        "team": "AUT"
+      },
+      {
+        "id": "u19-girls-yao",
+        "name": "姚睿轩",
+        "team": "CHN"
+      },
+      {
+        "id": "u19-girls-moyland",
+        "name": "Sally Moyland",
+        "team": "USA"
+      },
+      {
+        "id": "u19-girls-das",
+        "name": "Syndrela Das",
+        "team": "IND"
+      },
+      {
+        "id": "u19-girls-demir",
+        "name": "Busra Demir",
+        "team": "TUR"
+      },
+      {
+        "id": "u19-girls-wu-jia",
+        "name": "Wu Jia-En",
+        "team": "TPE"
+      },
+      {
+        "id": "u19-girls-psihogios",
+        "name": "Constantina Psihogios",
+        "team": "AUS"
+      },
+      {
+        "id": "u19-girls-sonday",
+        "name": "Rochica Sonday",
+        "team": "RSA"
+      },
+      {
+        "id": "u19-girls-holda",
+        "name": "Karolina Holda",
+        "team": "POL"
+      },
+      {
+        "id": "u19-girls-takamori",
+        "name": "Mao Takamori",
+        "team": "JPN"
+      },
+      {
+        "id": "u15-boys-202444",
+        "name": "大野颯真",
+        "team": "JPN"
+      },
+      {
+        "id": "u15-boys-201054",
+        "name": "Lukas Wang",
+        "team": "GER"
+      },
+      {
+        "id": "u15-boys-202627",
+        "name": "Matthew Kuti",
+        "team": "NGR"
+      },
+      {
+        "id": "u15-boys-202683",
+        "name": "August Xiao",
+        "team": "NZL"
+      },
+      {
+        "id": "u15-boys-209397",
+        "name": "Sheung Man Lam",
+        "team": "HKG"
+      },
+      {
+        "id": "u15-boys-202751",
+        "name": "Aditya Das",
+        "team": "IND"
+      },
+      {
+        "id": "u15-boys-201315",
+        "name": "Asser Sameh",
+        "team": "EGY"
+      },
+      {
+        "id": "u15-boys-202895",
+        "name": "赖勇仁",
+        "team": "MAS"
+      },
+      {
+        "id": "u15-boys-212894",
+        "name": "刘子航",
+        "team": "CHN"
+      },
+      {
+        "id": "u15-boys-201122",
+        "name": "Kuzey Gundogdu",
+        "team": "TUR"
+      },
+      {
+        "id": "u15-boys-205960",
+        "name": "吳沅鍇",
+        "team": "TPE"
+      },
+      {
+        "id": "u15-boys-200669",
+        "name": "Lucca Lobo",
+        "team": "CRC"
+      },
+      {
+        "id": "u15-boys-205880",
+        "name": "金吕原",
+        "team": "KOR"
+      },
+      {
+        "id": "u15-boys-200266",
+        "name": "Abdulrahman Al Taher",
+        "team": "KSA"
+      },
+      {
+        "id": "u15-boys-221587",
+        "name": "Shangyu Jiang",
+        "team": "CAN"
+      },
+      {
+        "id": "u15-boys-201839",
+        "name": "Ladimir Mayorov",
+        "team": "ESP"
+      },
+      {
+        "id": "u15-boys-203201",
+        "name": "陳凱程",
+        "team": "TPE"
+      },
+      {
+        "id": "u15-boys-201053",
+        "name": "Volodymyr Nevizhyn",
+        "team": "UKR"
+      },
+      {
+        "id": "u15-boys-209398",
+        "name": "Lunxi Ji",
+        "team": "HKG"
+      },
+      {
+        "id": "u15-boys-200231",
+        "name": "Eli Ho",
+        "team": "NZL"
+      },
+      {
+        "id": "u15-boys-205514",
+        "name": "小林右京",
+        "team": "JPN"
+      },
+      {
+        "id": "u15-boys-201299",
+        "name": "Faraz Shakiba",
+        "team": "IRI"
+      },
+      {
+        "id": "u15-boys-201442",
+        "name": "Tien Nghia Phong",
+        "team": "GER"
+      },
+      {
+        "id": "u15-boys-201423",
+        "name": "Louis Fegerl",
+        "team": "AUT"
+      },
+      {
+        "id": "u15-boys-213438",
+        "name": "崔梓俊",
+        "team": "CHN"
+      },
+      {
+        "id": "u15-boys-206088",
+        "name": "Kanggeon Choi",
+        "team": "KOR"
+      },
+      {
+        "id": "u15-boys-202129",
+        "name": "Vatsal Duklan",
+        "team": "IND"
+      },
+      {
+        "id": "u15-boys-204850",
+        "name": "Vitor Thiofilo",
+        "team": "BRA"
+      },
+      {
+        "id": "u15-boys-201107",
+        "name": "亚历山大·马洛夫",
+        "team": "ESP"
+      },
+      {
+        "id": "u15-boys-202954",
+        "name": "Matthew Cao",
+        "team": "PUR"
+      },
+      {
+        "id": "u15-boys-202476",
+        "name": "Emil Ellermann",
+        "team": "SWE"
+      },
+      {
+        "id": "u15-boys-201124",
+        "name": "Gorkem Ocal",
+        "team": "TUR"
+      },
+      {
+        "id": "u15-girls-205512",
+        "name": "松島美空",
+        "team": "JPN"
+      },
+      {
+        "id": "u15-girls-211628",
+        "name": "Bianca Borges",
+        "team": "BRA"
+      },
+      {
+        "id": "u15-girls-205709",
+        "name": "Gyurin Kim",
+        "team": "KOR"
+      },
+      {
+        "id": "u15-girls-203956",
+        "name": "阿尔巴内·罗丘特",
+        "team": "FRA"
+      },
+      {
+        "id": "u15-girls-201145",
+        "name": "Ankolika Chakraborty",
+        "team": "IND"
+      },
+      {
+        "id": "u15-girls-207556",
+        "name": "Barbora Guassardo",
+        "team": "SVK"
+      },
+      {
+        "id": "u15-girls-204111",
+        "name": "Ela Yonter",
+        "team": "TUR"
+      },
+      {
+        "id": "u15-girls-200564",
+        "name": "Abigail Yu",
+        "team": "USA"
+      },
+      {
+        "id": "u15-girls-203509",
+        "name": "陳芷妍",
+        "team": "TPE"
+      },
+      {
+        "id": "u15-girls-221618",
+        "name": "Varvara Tolmacheva",
+        "team": "RUS"
+      },
+      {
+        "id": "u15-girls-201476",
+        "name": "Anna Walter",
+        "team": "GER"
+      },
+      {
+        "id": "u15-girls-202817",
+        "name": "Dania Mohd",
+        "team": "MAS"
+      },
+      {
+        "id": "u15-girls-201265",
+        "name": "张嘉钰",
+        "team": "HKG"
+      },
+      {
+        "id": "u15-girls-203270",
+        "name": "Malak Zaki",
+        "team": "EGY"
+      },
+      {
+        "id": "u15-girls-203188",
+        "name": "Kavyaa Madaan",
+        "team": "AUS"
+      },
+      {
+        "id": "u15-girls-212898",
+        "name": "刘子菱",
+        "team": "CHN"
+      },
+      {
+        "id": "u15-girls-209670",
+        "name": "村松心菜",
+        "team": "JPN"
+      },
+      {
+        "id": "u15-girls-202452",
+        "name": "伊娃·拉姆",
+        "team": "FRA"
+      },
+      {
+        "id": "u15-girls-201477",
+        "name": "Amelie Jia",
+        "team": "GER"
+      },
+      {
+        "id": "u15-girls-222004",
+        "name": "陈心柔",
+        "team": "HKG"
+      },
+      {
+        "id": "u15-girls-201097",
+        "name": "Siri Benjegard",
+        "team": "SWE"
+      },
+      {
+        "id": "u15-girls-201791",
+        "name": "Adela Brhelova",
+        "team": "CZE"
+      },
+      {
+        "id": "u15-girls-203030",
+        "name": "Qinle Xia",
+        "team": "AUS"
+      },
+      {
+        "id": "u15-girls-204010",
+        "name": "Haelin Lee",
+        "team": "KOR"
+      },
+      {
+        "id": "u15-girls-210320",
+        "name": "祝启慧",
+        "team": "CHN"
+      },
+      {
+        "id": "u15-girls-201420",
+        "name": "Sophia Pichler",
+        "team": "AUT"
+      },
+      {
+        "id": "u15-girls-221624",
+        "name": "Amina Ilimbetova",
+        "team": "RUS"
+      },
+      {
+        "id": "u15-girls-201137",
+        "name": "廖頤暄",
+        "team": "TPE"
+      },
+      {
+        "id": "u15-girls-202752",
+        "name": "Naisha Rewaskar",
+        "team": "IND"
+      },
+      {
+        "id": "u15-girls-201117",
+        "name": "Elvin Kale",
+        "team": "TUR"
+      },
+      {
+        "id": "u15-girls-146272",
+        "name": "Anzhuo Han",
+        "team": "NZL"
+      },
+      {
+        "id": "u15-girls-200606",
+        "name": "Irene Yeoh",
+        "team": "USA"
+      }
+    ],
+    "sources": [
+      {
+        "id": "u19-xinhua-doubles-finalist-names",
+        "label": "新华社：世青赛双打决赛选手中文名",
+        "url": "https://www3.xinhuanet.com/20261128/d4900d30e25645ee9d48a78544f65bac/c.html",
+        "kind": "independent",
+        "family": "xinhuanet.com"
+      },
+      {
+        "id": "u19-ittf-event",
+        "url": "https://www.ittf.com/tournament/3377/ittf-world-youth-championships-istanbul-2026/",
+        "label": "ITTF event page",
+        "kind": "official",
+        "family": "ittf.com"
+      },
+      {
+        "id": "u19-wtt-schedule",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/websitecacheddata/3377/schedule/schedule.json",
+        "label": "WTT official schedule cache",
+        "kind": "official",
+        "family": "wtt.com"
+      },
+      {
+        "id": "u19-eleven-event",
+        "url": "https://www.eleventabletennis.com/events/world-youth-championships-2026",
+        "label": "Eleven World Youth Championships event page",
+        "kind": "independent",
+        "family": "eleventabletennis.com"
+      },
+      {
+        "id": "u19-singles-format",
+        "url": "https://www.tabletennisdaily.com/forum/topics/ittf-world-youth-championships-2026-nov-21-26-istanbul-turkey.40119/page-2",
+        "label": "TableTennisDaily：单打竞赛规程摘要",
+        "kind": "independent",
+        "family": "tabletennisdaily.com"
+      },
+      {
+        "id": "u19-gsa-results",
+        "url": "https://globalsportsarchive.com/sport_ajax_tennis.php?d=2026-11-25&sp=table_tennis&widget_client_id=1",
+        "label": "Global Sports Archive：11 月 25 日逐局比分",
+        "kind": "independent",
+        "family": "globalsportsarchive.com"
+      },
+      {
+        "id": "u19-gugu-results",
+        "url": "https://www.sportzorg24.tv/wtt-world-youth-championships-istanbul-2026/",
+        "label": "ぐぐスポ：世青赛 U19 逐局比分",
+        "kind": "independent",
+        "family": "sportzorg24.tv"
+      },
+      {
+        "id": "u19-fftt-event-schedule",
+        "url": "https://www.fftt.com/actualites/france-jeunes/championnats-du-monde-jeunes-2026-programme-et-resultats/",
+        "label": "法国乒协：世青赛赛程与赛果（法国时间）",
+        "kind": "official",
+        "family": "fftt.com"
+      },
+      {
+        "id": "u19-r16-japanese-schedule",
+        "url": "https://www.sportzorg24.tv/wtt-world-youth-championships-istanbul-2026/",
+        "label": "ぐぐスポ：十六强对阵与开赛时间（日本时间）",
+        "kind": "independent",
+        "family": "sportzorg24.tv"
+      },
+      {
+        "id": "u19-gsa-results-nov26",
+        "label": "Global Sports Archive：11 月 26 日逐局比分",
+        "url": "https://globalsportsarchive.com/sport_ajax_tennis.php?d=2026-11-26&sp=table_tennis&widget_client_id=1",
+        "kind": "independent",
+        "family": "globalsportsarchive.com"
+      },
+      {
+        "id": "u19-gugu-results-nov26",
+        "label": "ぐぐスポ：11 月 26 日逐局比分",
+        "url": "https://www.sportzorg24.tv/wtt-world-youth-championships-istanbul-2026/",
+        "kind": "independent",
+        "family": "sportzorg24.tv"
+      },
+      {
+        "id": "u19-sport-cn-youth-teams",
+        "label": "中华全国体育总会：洪哲砚中文名及男团决赛战报",
+        "url": "https://www.sport.org.cn/shouye/jjty/2026/1125/716951.html",
+        "kind": "official",
+        "family": "sport.org.cn"
+      },
+      {
+        "id": "u19-cttta-wu-ying-syuan",
+        "label": "中国台北桌球协会：吳映萱中文原名",
+        "url": "https://www.cttta.org.tw/news_detail.asp?nid=3989",
+        "kind": "official",
+        "family": "cttta.org.tw"
+      },
+      {
+        "id": "u19-hktta-u19-chinese-names",
+        "url": "https://hktta.org.hk/hkteam/youth_player/index.html",
+        "label": "中国香港乒乓总会：青少年队员中文名",
+        "kind": "official",
+        "family": "hktta.org.hk"
+      },
+      {
+        "id": "u19-gsa-results-nov27",
+        "label": "Global Sports Archive：11 月 27 日逐局比分",
+        "url": "https://globalsportsarchive.com/sport_ajax_tennis.php?d=2026-11-27&sp=table_tennis&widget_client_id=1",
+        "kind": "independent",
+        "family": "globalsportsarchive.com"
+      },
+      {
+        "id": "u19-gugu-results-nov27",
+        "label": "ぐぐスポ：11 月 27 日逐局比分",
+        "url": "https://www.sportzorg24.tv/wtt-world-youth-championships-istanbul-2026/",
+        "kind": "independent",
+        "family": "sportzorg24.tv"
+      },
+      {
+        "id": "u19-gsa-results-nov28",
+        "label": "Global Sports Archive：11 月 28 日逐局比分",
+        "url": "https://globalsportsarchive.com/sport_ajax_tennis.php?d=2026-11-28&sp=table_tennis&widget_client_id=1",
+        "kind": "independent",
+        "family": "globalsportsarchive.com"
+      },
+      {
+        "id": "u19-gugu-results-nov28",
+        "label": "ぐぐスポ：11 月 28 日逐局比分",
+        "url": "https://www.sportzorg24.tv/wtt-world-youth-championships-istanbul-2026/",
+        "kind": "independent",
+        "family": "sportzorg24.tv"
+      },
+      {
+        "id": "u19-eleven-day5",
+        "label": "Eleven：世青赛第 5 日完整赛果",
+        "url": "https://eleventabletennis.com/news/world-youth-championships-2026-day-five-review-results-highlights",
+        "kind": "independent",
+        "family": "eleventabletennis.com"
+      },
+      {
+        "id": "u19-eleven-day6",
+        "label": "Eleven：世青赛第 6 日完整赛果",
+        "url": "https://eleventabletennis.com/news/world-youth-championships-2026-day-six-review-results-highlights",
+        "kind": "independent",
+        "family": "eleventabletennis.com"
+      },
+      {
+        "id": "u15-xinhua-doubles-finalist-names",
+        "label": "新华社：世青赛双打决赛选手中文名",
+        "url": "https://www3.xinhuanet.com/20261128/d4900d30e25645ee9d48a78544f65bac/c.html",
+        "kind": "independent",
+        "family": "xinhuanet.com"
+      },
+      {
+        "id": "u15-wtt-schedule",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/websitecacheddata/3377/schedule/schedule.json",
+        "label": "WTT 官方首轮签表、协会及赛程",
+        "kind": "official",
+        "family": "wtt.com"
+      },
+      {
+        "id": "u15-cttta-roster",
+        "url": "https://www.cttta.org.tw/news_detail.asp?nid=4099",
+        "label": "中国台北桌球协会参赛名单与原名",
+        "kind": "official",
+        "family": "cttta.org.tw"
+      },
+      {
+        "id": "u15-jtta",
+        "url": "https://jtta.or.jp/tour/35455",
+        "label": "日本乒协赛事及选手资料",
+        "kind": "official",
+        "family": "jtta.or.jp"
+      },
+      {
+        "id": "u15-gsa-results",
+        "url": "https://globalsportsarchive.com/sport_ajax_tennis.php?d=2026-11-25&sp=table_tennis&widget_client_id=1",
+        "label": "Global Sports Archive：11 月 25 日逐局比分",
+        "kind": "independent",
+        "family": "globalsportsarchive.com"
+      },
+      {
+        "id": "u15-gugu-results",
+        "url": "https://www.sportzorg24.tv/wtt-world-youth-championships-istanbul-2026/",
+        "label": "ぐぐスポ：世青赛 U15 逐局比分",
+        "kind": "independent",
+        "family": "sportzorg24.tv"
+      },
+      {
+        "id": "u15-r16-japanese-schedule",
+        "url": "https://www.sportzorg24.tv/wtt-world-youth-championships-istanbul-2026/",
+        "label": "ぐぐスポ：十六强对阵与开赛时间（日本时间）",
+        "kind": "independent",
+        "family": "sportzorg24.tv"
+      },
+      {
+        "id": "u15-gsa-results-nov26",
+        "label": "Global Sports Archive：11 月 26 日逐局比分",
+        "url": "https://globalsportsarchive.com/sport_ajax_tennis.php?d=2026-11-26&sp=table_tennis&widget_client_id=1",
+        "kind": "independent",
+        "family": "globalsportsarchive.com"
+      },
+      {
+        "id": "u15-gugu-results-nov26",
+        "label": "ぐぐスポ：11 月 26 日逐局比分",
+        "url": "https://www.sportzorg24.tv/wtt-world-youth-championships-istanbul-2026/",
+        "kind": "independent",
+        "family": "sportzorg24.tv"
+      },
+      {
+        "id": "u15-hktta-2026-youth-names",
+        "url": "https://web.hktta.org.hk/hkteam/youth_player/PDF/YouthSelectionPh1_20260123.pdf",
+        "label": "中国香港乒乓总会：青少年队员中文原名",
+        "kind": "official",
+        "family": "hktta.org.hk"
+      },
+      {
+        "id": "u15-migu-kim-ryeowon",
+        "url": "https://kandian.sina.cn/article_6320391439_178b9850f04001d7pn.html",
+        "label": "咪咕体育：韩国选手金吕原中文名",
+        "kind": "independent",
+        "family": "migu.cn"
+      },
+      {
+        "id": "u15-gsa-results-nov27",
+        "label": "Global Sports Archive：11 月 27 日逐局比分",
+        "url": "https://globalsportsarchive.com/sport_ajax_tennis.php?d=2026-11-27&sp=table_tennis&widget_client_id=1",
+        "kind": "independent",
+        "family": "globalsportsarchive.com"
+      },
+      {
+        "id": "u15-gugu-results-nov27",
+        "label": "ぐぐスポ：11 月 27 日逐局比分",
+        "url": "https://www.sportzorg24.tv/wtt-world-youth-championships-istanbul-2026/",
+        "kind": "independent",
+        "family": "sportzorg24.tv"
+      },
+      {
+        "id": "u15-gsa-results-nov28",
+        "label": "Global Sports Archive：11 月 28 日逐局比分",
+        "url": "https://globalsportsarchive.com/sport_ajax_tennis.php?d=2026-11-28&sp=table_tennis&widget_client_id=1",
+        "kind": "independent",
+        "family": "globalsportsarchive.com"
+      },
+      {
+        "id": "u15-gugu-results-nov28",
+        "label": "ぐぐスポ：11 月 28 日逐局比分",
+        "url": "https://www.sportzorg24.tv/wtt-world-youth-championships-istanbul-2026/",
+        "kind": "independent",
+        "family": "sportzorg24.tv"
+      }
+    ],
+    "rules": {
+      "u19-early": {
+        "best_of": 7,
+        "points": 11,
+        "win_by": 2,
+        "cap": null
+      },
+      "u19-late": {
+        "best_of": 7,
+        "points": 11,
+        "win_by": 2,
+        "cap": null
+      },
+      "u15-bo7": {
+        "best_of": 7,
+        "points": 11,
+        "win_by": 2,
+        "cap": null
+      }
+    },
+    "matches": [
+      {
+        "id": "u19-boys-r32-1",
+        "draw": "u19-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-boys-wen"
+          },
+          {
+            "entry": "u19-boys-faso"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T20:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-boys-wen",
+          "u19-boys-faso"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            2
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T12:29:36+00:00"
+        }
+      },
+      {
+        "id": "u19-boys-r32-2",
+        "draw": "u19-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-boys-vila"
+          },
+          {
+            "entry": "u19-boys-moreno"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T20:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-boys-vila",
+          "u19-boys-moreno"
+        ],
+        "games": [
+          [
+            5,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            1,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T13:30:57+00:00"
+        }
+      },
+      {
+        "id": "u19-boys-r32-3",
+        "draw": "u19-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-boys-hung"
+          },
+          {
+            "entry": "u19-boys-zyworonek"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T20:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-boys-hung",
+          "u19-boys-zyworonek"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T13:30:57+00:00"
+        }
+      },
+      {
+        "id": "u19-boys-r32-4",
+        "draw": "u19-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-boys-kahraman"
+          },
+          {
+            "entry": "u19-boys-faraji"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T20:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-boys-kahraman",
+          "u19-boys-faraji"
+        ],
+        "games": [
+          [
+            13,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T13:59:34+00:00"
+        }
+      },
+      {
+        "id": "u19-boys-r32-5",
+        "draw": "u19-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-boys-pradhivadhi"
+          },
+          {
+            "entry": "u19-boys-pilard"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T21:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-boys-pradhivadhi",
+          "u19-boys-pilard"
+        ],
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            10
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T13:59:34+00:00"
+        }
+      },
+      {
+        "id": "u19-boys-r32-6",
+        "draw": "u19-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-boys-kim"
+          },
+          {
+            "entry": "u19-boys-iwaida"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T21:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-boys-kim",
+          "u19-boys-iwaida"
+        ],
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T14:29:57+00:00"
+        }
+      },
+      {
+        "id": "u19-boys-r32-7",
+        "draw": "u19-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-boys-kahn"
+          },
+          {
+            "entry": "u19-boys-essid"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T22:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "games": [
+          [
+            15,
+            13
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "result_for": [
+          "u19-boys-kahn",
+          "u19-boys-essid"
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-eleven-day5"
+          ],
+          "verified_at": "2026-11-28T09:45:52Z"
+        }
+      },
+      {
+        "id": "u19-boys-r32-8",
+        "draw": "u19-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-boys-nie"
+          },
+          {
+            "entry": "u19-boys-kurmangaliyev"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T22:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-boys-nie",
+          "u19-boys-kurmangaliyev"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            3
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T15:00:25+00:00"
+        }
+      },
+      {
+        "id": "u19-boys-r32-9",
+        "draw": "u19-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-boys-li-ki-ho"
+          },
+          {
+            "entry": "u19-boys-oztoprak"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T23:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-boys-li-ki-ho",
+          "u19-boys-oztoprak"
+        ],
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T16:29:29+00:00"
+        }
+      },
+      {
+        "id": "u19-boys-r32-10",
+        "draw": "u19-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-boys-noirault"
+          },
+          {
+            "entry": "u19-boys-arpas"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T23:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-boys-noirault",
+          "u19-boys-arpas"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T16:29:29+00:00"
+        }
+      },
+      {
+        "id": "u19-boys-r32-11",
+        "draw": "u19-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-boys-michna"
+          },
+          {
+            "entry": "u19-boys-lee"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T23:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-boys-michna",
+          "u19-boys-lee"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T16:29:29+00:00"
+        }
+      },
+      {
+        "id": "u19-boys-r32-12",
+        "draw": "u19-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-boys-sareen"
+          },
+          {
+            "entry": "u19-boys-lin"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T23:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-boys-sareen",
+          "u19-boys-lin"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T17:00:05+00:00"
+        }
+      },
+      {
+        "id": "u19-boys-r32-13",
+        "draw": "u19-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-boys-li"
+          },
+          {
+            "entry": "u19-boys-gaber"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T00:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-boys-li",
+          "u19-boys-gaber"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T17:29:14+00:00"
+        }
+      },
+      {
+        "id": "u19-boys-r32-14",
+        "draw": "u19-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-boys-istrate"
+          },
+          {
+            "entry": "u19-boys-trevisan"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T00:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-boys-istrate",
+          "u19-boys-trevisan"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            8,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T17:29:14+00:00"
+        }
+      },
+      {
+        "id": "u19-boys-r32-15",
+        "draw": "u19-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-boys-priyanuj"
+          },
+          {
+            "entry": "u19-boys-rios"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T01:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-boys-priyanuj",
+          "u19-boys-rios"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T17:57:23+00:00"
+        }
+      },
+      {
+        "id": "u19-boys-r32-16",
+        "draw": "u19-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-boys-nakano"
+          },
+          {
+            "entry": "u19-boys-otalvaro"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T01:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-boys-nakano",
+          "u19-boys-otalvaro"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            4,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T17:57:23+00:00"
+        }
+      },
+      {
+        "id": "u19-boys-r16-1",
+        "draw": "u19-boys",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u19-boys-r32-1"
+          },
+          {
+            "winner": "u19-boys-r32-2"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-r16-japanese-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "result_for": [
+          "u19-boys-wen",
+          "u19-boys-moreno"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov26",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T09:59:15Z"
+        }
+      },
+      {
+        "id": "u19-boys-r16-2",
+        "draw": "u19-boys",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u19-boys-r32-3"
+          },
+          {
+            "winner": "u19-boys-r32-4"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-r16-japanese-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            12,
+            14
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "result_for": [
+          "u19-boys-hung",
+          "u19-boys-kahraman"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov26",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T10:31:54Z"
+        }
+      },
+      {
+        "id": "u19-boys-r16-3",
+        "draw": "u19-boys",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u19-boys-r32-5"
+          },
+          {
+            "winner": "u19-boys-r32-6"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T19:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-r16-japanese-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "result_for": [
+          "u19-boys-pradhivadhi",
+          "u19-boys-iwaida"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov26",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T11:31:18Z"
+        }
+      },
+      {
+        "id": "u19-boys-r16-4",
+        "draw": "u19-boys",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u19-boys-r32-7"
+          },
+          {
+            "winner": "u19-boys-r32-8"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T19:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-r16-japanese-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            12,
+            10
+          ]
+        ],
+        "result_for": [
+          "u19-boys-essid",
+          "u19-boys-nie"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov26",
+            "u19-eleven-day6"
+          ],
+          "verified_at": "2026-11-28T09:45:52Z"
+        }
+      },
+      {
+        "id": "u19-boys-r16-5",
+        "draw": "u19-boys",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u19-boys-r32-9"
+          },
+          {
+            "winner": "u19-boys-r32-10"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T18:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-r16-japanese-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            4,
+            11
+          ]
+        ],
+        "result_for": [
+          "u19-boys-li-ki-ho",
+          "u19-boys-noirault"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov26",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T11:31:02Z"
+        }
+      },
+      {
+        "id": "u19-boys-r16-6",
+        "draw": "u19-boys",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u19-boys-r32-11"
+          },
+          {
+            "winner": "u19-boys-r32-12"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T19:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-r16-japanese-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            14,
+            12
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "result_for": [
+          "u19-boys-michna",
+          "u19-boys-sareen"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov26",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T11:31:02Z"
+        }
+      },
+      {
+        "id": "u19-boys-r16-7",
+        "draw": "u19-boys",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u19-boys-r32-13"
+          },
+          {
+            "winner": "u19-boys-r32-14"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T18:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-r16-japanese-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            2
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "result_for": [
+          "u19-boys-li",
+          "u19-boys-trevisan"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov26",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T10:59:08Z"
+        }
+      },
+      {
+        "id": "u19-boys-r16-8",
+        "draw": "u19-boys",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u19-boys-r32-15"
+          },
+          {
+            "winner": "u19-boys-r32-16"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T19:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-r16-japanese-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "result_for": [
+          "u19-boys-priyanuj",
+          "u19-boys-otalvaro"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov26",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T12:32:02Z"
+        }
+      },
+      {
+        "id": "u19-boys-qf-1",
+        "draw": "u19-boys",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "u19-boys-r16-1"
+          },
+          {
+            "winner": "u19-boys-r16-2"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-27T19:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T12:32:02Z"
+        },
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "result_for": [
+          "u19-boys-wen",
+          "u19-boys-hung"
+        ],
+        "completed_date": "2026-11-27",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov27",
+            "u19-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T12:01:00Z"
+        }
+      },
+      {
+        "id": "u19-boys-qf-2",
+        "draw": "u19-boys",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "u19-boys-r16-3"
+          },
+          {
+            "winner": "u19-boys-r16-4"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-27T20:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T12:32:02Z"
+        },
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            3
+          ]
+        ],
+        "result_for": [
+          "u19-boys-iwaida",
+          "u19-boys-essid"
+        ],
+        "completed_date": "2026-11-27",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov27",
+            "u19-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-28T09:45:52Z"
+        }
+      },
+      {
+        "id": "u19-boys-qf-3",
+        "draw": "u19-boys",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "u19-boys-r16-5"
+          },
+          {
+            "winner": "u19-boys-r16-6"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-27T21:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T12:32:02Z"
+        },
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            1,
+            11
+          ]
+        ],
+        "result_for": [
+          "u19-boys-noirault",
+          "u19-boys-sareen"
+        ],
+        "completed_date": "2026-11-27",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov27",
+            "u19-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T14:30:00Z"
+        }
+      },
+      {
+        "id": "u19-boys-qf-4",
+        "draw": "u19-boys",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "u19-boys-r16-7"
+          },
+          {
+            "winner": "u19-boys-r16-8"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-27T19:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T12:32:02Z"
+        },
+        "games": [
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "result_for": [
+          "u19-boys-li",
+          "u19-boys-otalvaro"
+        ],
+        "completed_date": "2026-11-27",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov27",
+            "u19-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T12:30:00Z"
+        }
+      },
+      {
+        "id": "u19-boys-sf-1",
+        "draw": "u19-boys",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "u19-boys-qf-1"
+          },
+          {
+            "winner": "u19-boys-qf-2"
+          }
+        ],
+        "rule": "u19-late",
+        "status": "completed",
+        "scheduled_at": "2026-11-28T16:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T14:00:00Z"
+        },
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "result_for": [
+          "u19-boys-wen",
+          "u19-boys-iwaida"
+        ],
+        "completed_date": "2026-11-28",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov28",
+            "u19-gugu-results-nov28"
+          ],
+          "verified_at": "2026-11-28T09:45:52Z"
+        }
+      },
+      {
+        "id": "u19-boys-sf-2",
+        "draw": "u19-boys",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "u19-boys-qf-3"
+          },
+          {
+            "winner": "u19-boys-qf-4"
+          }
+        ],
+        "rule": "u19-late",
+        "status": "completed",
+        "scheduled_at": "2026-11-28T16:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T14:30:00Z"
+        },
+        "games": [
+          [
+            3,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            6,
+            11
+          ]
+        ],
+        "result_for": [
+          "u19-boys-sareen",
+          "u19-boys-li"
+        ],
+        "completed_date": "2026-11-28",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov28",
+            "u19-gugu-results-nov28"
+          ],
+          "verified_at": "2026-11-28T09:30:14Z"
+        }
+      },
+      {
+        "id": "u19-boys-final-1",
+        "draw": "u19-boys",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "u19-boys-sf-1"
+          },
+          {
+            "winner": "u19-boys-sf-2"
+          }
+        ],
+        "rule": "u19-late",
+        "status": "completed",
+        "scheduled_at": "2026-11-28T22:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule"
+          ],
+          "verified_at": "2026-11-28T00:00:00Z"
+        },
+        "games": [
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            14,
+            12
+          ]
+        ],
+        "result_for": [
+          "u19-boys-wen",
+          "u19-boys-li"
+        ],
+        "completed_date": "2026-11-28",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov28",
+            "u19-gugu-results-nov28"
+          ],
+          "verified_at": "2026-11-28T15:30:00Z"
+        }
+      },
+      {
+        "id": "u19-girls-r32-1",
+        "draw": "u19-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-girls-jiang"
+          },
+          {
+            "entry": "u19-girls-ma"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T20:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-girls-jiang",
+          "u19-girls-ma"
+        ],
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            10
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T13:00:24+00:00"
+        }
+      },
+      {
+        "id": "u19-girls-r32-2",
+        "draw": "u19-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-girls-simsek"
+          },
+          {
+            "entry": "u19-girls-nodin"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T20:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-girls-simsek",
+          "u19-girls-nodin"
+        ],
+        "games": [
+          [
+            3,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T13:00:24+00:00"
+        }
+      },
+      {
+        "id": "u19-girls-r32-3",
+        "draw": "u19-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-girls-mei-rosu"
+          },
+          {
+            "entry": "u19-girls-morice"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T20:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-girls-mei-rosu",
+          "u19-girls-morice"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            10
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T13:00:24+00:00"
+        }
+      },
+      {
+        "id": "u19-girls-r32-4",
+        "draw": "u19-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-girls-hsia"
+          },
+          {
+            "entry": "u19-girls-wu-ying"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T20:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-girls-hsia",
+          "u19-girls-wu-ying"
+        ],
+        "games": [
+          [
+            4,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            4,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T13:00:24+00:00"
+        }
+      },
+      {
+        "id": "u19-girls-r32-5",
+        "draw": "u19-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-girls-bhowmick"
+          },
+          {
+            "entry": "u19-girls-terekhova"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T21:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-girls-bhowmick",
+          "u19-girls-terekhova"
+        ],
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            2
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T13:30:57+00:00"
+        }
+      },
+      {
+        "id": "u19-girls-r32-6",
+        "draw": "u19-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-girls-bogdanowicz"
+          },
+          {
+            "entry": "u19-girls-itagaki"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T21:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-girls-bogdanowicz",
+          "u19-girls-itagaki"
+        ],
+        "games": [
+          [
+            11,
+            13
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T13:59:34+00:00"
+        }
+      },
+      {
+        "id": "u19-girls-r32-7",
+        "draw": "u19-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-girls-takahashi"
+          },
+          {
+            "entry": "u19-girls-heo"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T22:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-girls-takahashi",
+          "u19-girls-heo"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            6,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T15:00:25+00:00"
+        }
+      },
+      {
+        "id": "u19-girls-r32-8",
+        "draw": "u19-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-girls-mak"
+          },
+          {
+            "entry": "u19-girls-goda"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T22:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-girls-mak",
+          "u19-girls-goda"
+        ],
+        "games": [
+          [
+            2,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T15:00:25+00:00"
+        }
+      },
+      {
+        "id": "u19-girls-r32-9",
+        "draw": "u19-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-girls-su"
+          },
+          {
+            "entry": "u19-girls-leal"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T23:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-girls-su",
+          "u19-girls-leal"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T15:31:29+00:00"
+        }
+      },
+      {
+        "id": "u19-girls-r32-10",
+        "draw": "u19-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-girls-berzosa"
+          },
+          {
+            "entry": "u19-girls-hochart"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T23:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-girls-berzosa",
+          "u19-girls-hochart"
+        ],
+        "games": [
+          [
+            4,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            3,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T16:29:29+00:00"
+        }
+      },
+      {
+        "id": "u19-girls-r32-11",
+        "draw": "u19-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-girls-jeong"
+          },
+          {
+            "entry": "u19-girls-shirokova"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T23:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-girls-jeong",
+          "u19-girls-shirokova"
+        ],
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T17:00:05+00:00"
+        }
+      },
+      {
+        "id": "u19-girls-r32-12",
+        "draw": "u19-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-girls-skerbinz"
+          },
+          {
+            "entry": "u19-girls-yao"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T23:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-girls-skerbinz",
+          "u19-girls-yao"
+        ],
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            13
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T16:29:29+00:00"
+        }
+      },
+      {
+        "id": "u19-girls-r32-13",
+        "draw": "u19-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-girls-moyland"
+          },
+          {
+            "entry": "u19-girls-das"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T00:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-girls-moyland",
+          "u19-girls-das"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T17:29:14+00:00"
+        }
+      },
+      {
+        "id": "u19-girls-r32-14",
+        "draw": "u19-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-girls-demir"
+          },
+          {
+            "entry": "u19-girls-wu-jia"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T00:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-girls-demir",
+          "u19-girls-wu-jia"
+        ],
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            4,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T17:00:05+00:00"
+        }
+      },
+      {
+        "id": "u19-girls-r32-15",
+        "draw": "u19-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-girls-psihogios"
+          },
+          {
+            "entry": "u19-girls-sonday"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T01:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-girls-psihogios",
+          "u19-girls-sonday"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T17:57:23+00:00"
+        }
+      },
+      {
+        "id": "u19-girls-r32-16",
+        "draw": "u19-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u19-girls-holda"
+          },
+          {
+            "entry": "u19-girls-takamori"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T01:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-24T22:00:00+00:00"
+        },
+        "result_for": [
+          "u19-girls-holda",
+          "u19-girls-takamori"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            2,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results",
+            "u19-gugu-results"
+          ],
+          "verified_at": "2026-11-25T17:29:14+00:00"
+        }
+      },
+      {
+        "id": "u19-girls-r16-1",
+        "draw": "u19-girls",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u19-girls-r32-1"
+          },
+          {
+            "winner": "u19-girls-r32-2"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-r16-japanese-schedule",
+            "u19-eleven-event",
+            "u19-fftt-event-schedule"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "result_for": [
+          "u19-girls-jiang",
+          "u19-girls-nodin"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov26",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T10:31:54Z"
+        }
+      },
+      {
+        "id": "u19-girls-r16-2",
+        "draw": "u19-girls",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u19-girls-r32-3"
+          },
+          {
+            "winner": "u19-girls-r32-4"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T19:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-r16-japanese-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            4,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "result_for": [
+          "u19-girls-mei-rosu",
+          "u19-girls-wu-ying"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov26",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T12:00:58Z"
+        }
+      },
+      {
+        "id": "u19-girls-r16-3",
+        "draw": "u19-girls",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u19-girls-r32-5"
+          },
+          {
+            "winner": "u19-girls-r32-6"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T19:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-r16-japanese-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "result_for": [
+          "u19-girls-bhowmick",
+          "u19-girls-bogdanowicz"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov26",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T12:32:02Z"
+        }
+      },
+      {
+        "id": "u19-girls-r16-4",
+        "draw": "u19-girls",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u19-girls-r32-7"
+          },
+          {
+            "winner": "u19-girls-r32-8"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T19:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-r16-japanese-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            2,
+            11
+          ]
+        ],
+        "result_for": [
+          "u19-girls-heo",
+          "u19-girls-goda"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov26",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T11:31:02Z"
+        }
+      },
+      {
+        "id": "u19-girls-r16-5",
+        "draw": "u19-girls",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u19-girls-r32-9"
+          },
+          {
+            "winner": "u19-girls-r32-10"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T19:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-r16-japanese-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "result_for": [
+          "u19-girls-su",
+          "u19-girls-hochart"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov26",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T12:32:02Z"
+        }
+      },
+      {
+        "id": "u19-girls-r16-6",
+        "draw": "u19-girls",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u19-girls-r32-11"
+          },
+          {
+            "winner": "u19-girls-r32-12"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T18:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-r16-japanese-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            8,
+            11
+          ]
+        ],
+        "result_for": [
+          "u19-girls-shirokova",
+          "u19-girls-yao"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov26",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T10:59:08Z"
+        }
+      },
+      {
+        "id": "u19-girls-r16-7",
+        "draw": "u19-girls",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u19-girls-r32-13"
+          },
+          {
+            "winner": "u19-girls-r32-14"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-r16-japanese-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "result_for": [
+          "u19-girls-das",
+          "u19-girls-wu-jia"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov26",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T10:59:08Z"
+        }
+      },
+      {
+        "id": "u19-girls-r16-8",
+        "draw": "u19-girls",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u19-girls-r32-15"
+          },
+          {
+            "winner": "u19-girls-r32-16"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T18:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-r16-japanese-schedule",
+            "u19-eleven-event"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            12,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            3,
+            11
+          ]
+        ],
+        "result_for": [
+          "u19-girls-psihogios",
+          "u19-girls-takamori"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov26",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T10:59:08Z"
+        }
+      },
+      {
+        "id": "u19-girls-qf-1",
+        "draw": "u19-girls",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "u19-girls-r16-1"
+          },
+          {
+            "winner": "u19-girls-r16-2"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-27T20:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T12:32:02Z"
+        },
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "result_for": [
+          "u19-girls-jiang",
+          "u19-girls-wu-ying"
+        ],
+        "completed_date": "2026-11-27",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov27",
+            "u19-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T13:30:00Z"
+        }
+      },
+      {
+        "id": "u19-girls-qf-2",
+        "draw": "u19-girls",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "u19-girls-r16-3"
+          },
+          {
+            "winner": "u19-girls-r16-4"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-27T21:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T12:32:02Z"
+        },
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            10,
+            12
+          ]
+        ],
+        "result_for": [
+          "u19-girls-bhowmick",
+          "u19-girls-goda"
+        ],
+        "completed_date": "2026-11-27",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov27",
+            "u19-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T14:00:00Z"
+        }
+      },
+      {
+        "id": "u19-girls-qf-3",
+        "draw": "u19-girls",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "u19-girls-r16-5"
+          },
+          {
+            "winner": "u19-girls-r16-6"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-27T19:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T12:32:02Z"
+        },
+        "games": [
+          [
+            4,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "result_for": [
+          "u19-girls-hochart",
+          "u19-girls-yao"
+        ],
+        "completed_date": "2026-11-27",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov27",
+            "u19-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T12:30:00Z"
+        }
+      },
+      {
+        "id": "u19-girls-qf-4",
+        "draw": "u19-girls",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "u19-girls-r16-7"
+          },
+          {
+            "winner": "u19-girls-r16-8"
+          }
+        ],
+        "rule": "u19-early",
+        "status": "completed",
+        "scheduled_at": "2026-11-27T19:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T12:32:02Z"
+        },
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            10,
+            12
+          ]
+        ],
+        "result_for": [
+          "u19-girls-das",
+          "u19-girls-takamori"
+        ],
+        "completed_date": "2026-11-27",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov27",
+            "u19-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T12:01:00Z"
+        }
+      },
+      {
+        "id": "u19-girls-sf-1",
+        "draw": "u19-girls",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "u19-girls-qf-1"
+          },
+          {
+            "winner": "u19-girls-qf-2"
+          }
+        ],
+        "rule": "u19-late",
+        "status": "completed",
+        "scheduled_at": "2026-11-28T17:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T14:00:00Z"
+        },
+        "games": [
+          [
+            5,
+            11
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "result_for": [
+          "u19-girls-jiang",
+          "u19-girls-goda"
+        ],
+        "completed_date": "2026-11-28",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov28",
+            "u19-gugu-results-nov28"
+          ],
+          "verified_at": "2026-11-28T10:31:41Z"
+        }
+      },
+      {
+        "id": "u19-girls-sf-2",
+        "draw": "u19-girls",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "u19-girls-qf-3"
+          },
+          {
+            "winner": "u19-girls-qf-4"
+          }
+        ],
+        "rule": "u19-late",
+        "status": "completed",
+        "scheduled_at": "2026-11-28T17:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule",
+            "u19-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T14:00:00Z"
+        },
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "result_for": [
+          "u19-girls-hochart",
+          "u19-girls-takamori"
+        ],
+        "completed_date": "2026-11-28",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov28",
+            "u19-gugu-results-nov28"
+          ],
+          "verified_at": "2026-11-28T10:31:41Z"
+        }
+      },
+      {
+        "id": "u19-girls-final-1",
+        "draw": "u19-girls",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "u19-girls-sf-1"
+          },
+          {
+            "winner": "u19-girls-sf-2"
+          }
+        ],
+        "rule": "u19-late",
+        "status": "completed",
+        "scheduled_at": "2026-11-28T22:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u19-wtt-schedule"
+          ],
+          "verified_at": "2026-11-28T00:00:00Z"
+        },
+        "games": [
+          [
+            19,
+            17
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            11,
+            3
+          ]
+        ],
+        "result_for": [
+          "u19-girls-goda",
+          "u19-girls-hochart"
+        ],
+        "completed_date": "2026-11-28",
+        "verification": {
+          "source_ids": [
+            "u19-gsa-results-nov28",
+            "u19-gugu-results-nov28"
+          ],
+          "verified_at": "2026-11-28T16:31:55Z"
+        }
+      },
+      {
+        "id": "u15-boys-r32-1",
+        "draw": "u15-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-boys-202444"
+          },
+          {
+            "entry": "u15-boys-201054"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T14:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-boys-202444",
+          "u15-boys-201054"
+        ],
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T08:30:25+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r32-2",
+        "draw": "u15-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-boys-202627"
+          },
+          {
+            "entry": "u15-boys-202683"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T14:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-boys-202627",
+          "u15-boys-202683"
+        ],
+        "games": [
+          [
+            21,
+            23
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T08:30:25+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r32-3",
+        "draw": "u15-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-boys-209397"
+          },
+          {
+            "entry": "u15-boys-202751"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T14:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-boys-209397",
+          "u15-boys-202751"
+        ],
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T08:59:30+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r32-4",
+        "draw": "u15-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-boys-201315"
+          },
+          {
+            "entry": "u15-boys-202895"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T14:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-boys-201315",
+          "u15-boys-202895"
+        ],
+        "games": [
+          [
+            11,
+            13
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T08:30:25+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r32-5",
+        "draw": "u15-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-boys-212894"
+          },
+          {
+            "entry": "u15-boys-201122"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T15:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-boys-212894",
+          "u15-boys-201122"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            3
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T08:30:25+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r32-6",
+        "draw": "u15-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-boys-205960"
+          },
+          {
+            "entry": "u15-boys-200669"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T15:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-boys-205960",
+          "u15-boys-200669"
+        ],
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            3
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T08:30:25+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r32-7",
+        "draw": "u15-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-boys-205880"
+          },
+          {
+            "entry": "u15-boys-200266"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T16:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-boys-205880",
+          "u15-boys-200266"
+        ],
+        "games": [
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T08:59:30+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r32-8",
+        "draw": "u15-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-boys-221587"
+          },
+          {
+            "entry": "u15-boys-201839"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T16:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-boys-221587",
+          "u15-boys-201839"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T08:30:25+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r32-9",
+        "draw": "u15-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-boys-203201"
+          },
+          {
+            "entry": "u15-boys-201053"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T16:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-boys-203201",
+          "u15-boys-201053"
+        ],
+        "games": [
+          [
+            12,
+            14
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T09:59:14+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r32-10",
+        "draw": "u15-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-boys-209398"
+          },
+          {
+            "entry": "u15-boys-200231"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T16:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-boys-209398",
+          "u15-boys-200231"
+        ],
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T09:59:14+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r32-11",
+        "draw": "u15-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-boys-205514"
+          },
+          {
+            "entry": "u15-boys-201299"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T17:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-boys-205514",
+          "u15-boys-201299"
+        ],
+        "games": [
+          [
+            13,
+            15
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            13,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T10:31:25+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r32-12",
+        "draw": "u15-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-boys-201442"
+          },
+          {
+            "entry": "u15-boys-201423"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T17:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-boys-201442",
+          "u15-boys-201423"
+        ],
+        "games": [
+          [
+            17,
+            15
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T10:31:25+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r32-13",
+        "draw": "u15-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-boys-213438"
+          },
+          {
+            "entry": "u15-boys-206088"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-boys-213438",
+          "u15-boys-206088"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T10:59:22+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r32-14",
+        "draw": "u15-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-boys-202129"
+          },
+          {
+            "entry": "u15-boys-204850"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-boys-202129",
+          "u15-boys-204850"
+        ],
+        "games": [
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            6,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T11:31:35+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r32-15",
+        "draw": "u15-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-boys-201107"
+          },
+          {
+            "entry": "u15-boys-202954"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T18:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-boys-201107",
+          "u15-boys-202954"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T11:31:35+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r32-16",
+        "draw": "u15-boys",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-boys-202476"
+          },
+          {
+            "entry": "u15-boys-201124"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T18:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-boys-202476",
+          "u15-boys-201124"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            8,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T11:31:35+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r16-1",
+        "draw": "u15-boys",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u15-boys-r32-1"
+          },
+          {
+            "winner": "u15-boys-r32-2"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T14:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-r16-japanese-schedule"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "result_for": [
+          "u15-boys-202444",
+          "u15-boys-202683"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov26",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T07:30:30+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r16-2",
+        "draw": "u15-boys",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u15-boys-r32-3"
+          },
+          {
+            "winner": "u15-boys-r32-4"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T16:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-r16-japanese-schedule"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            6,
+            11
+          ]
+        ],
+        "result_for": [
+          "u15-boys-209397",
+          "u15-boys-202895"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov26",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T09:00:30+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r16-3",
+        "draw": "u15-boys",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u15-boys-r32-5"
+          },
+          {
+            "winner": "u15-boys-r32-6"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T16:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-r16-japanese-schedule"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            10
+          ]
+        ],
+        "result_for": [
+          "u15-boys-212894",
+          "u15-boys-205960"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov26",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T08:30:30+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r16-4",
+        "draw": "u15-boys",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u15-boys-r32-7"
+          },
+          {
+            "winner": "u15-boys-r32-8"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T15:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-r16-japanese-schedule"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "result_for": [
+          "u15-boys-205880",
+          "u15-boys-201839"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov26",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T08:00:30+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r16-5",
+        "draw": "u15-boys",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u15-boys-r32-9"
+          },
+          {
+            "winner": "u15-boys-r32-10"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T15:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-r16-japanese-schedule"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "result_for": [
+          "u15-boys-203201",
+          "u15-boys-200231"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov26",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T08:00:30+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r16-6",
+        "draw": "u15-boys",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u15-boys-r32-11"
+          },
+          {
+            "winner": "u15-boys-r32-12"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T14:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-r16-japanese-schedule"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "result_for": [
+          "u15-boys-205514",
+          "u15-boys-201442"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov26",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T07:30:30+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r16-7",
+        "draw": "u15-boys",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u15-boys-r32-13"
+          },
+          {
+            "winner": "u15-boys-r32-14"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T16:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-r16-japanese-schedule"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "result_for": [
+          "u15-boys-213438",
+          "u15-boys-204850"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov26",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T09:00:30+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-r16-8",
+        "draw": "u15-boys",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u15-boys-r32-15"
+          },
+          {
+            "winner": "u15-boys-r32-16"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T16:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-r16-japanese-schedule"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            6,
+            11
+          ]
+        ],
+        "result_for": [
+          "u15-boys-201107",
+          "u15-boys-201124"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov26",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T09:29:30Z"
+        }
+      },
+      {
+        "id": "u15-boys-qf-1",
+        "draw": "u15-boys",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "u15-boys-r16-1"
+          },
+          {
+            "winner": "u15-boys-r16-2"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-27T17:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T09:30:00Z"
+        },
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "result_for": [
+          "u15-boys-202444",
+          "u15-boys-202895"
+        ],
+        "completed_date": "2026-11-27",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov27",
+            "u15-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T10:00:08+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-qf-2",
+        "draw": "u15-boys",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "u15-boys-r16-3"
+          },
+          {
+            "winner": "u15-boys-r16-4"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-27T15:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T09:30:00Z"
+        },
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            3
+          ]
+        ],
+        "result_for": [
+          "u15-boys-212894",
+          "u15-boys-205880"
+        ],
+        "completed_date": "2026-11-27",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov27",
+            "u15-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T08:00:55+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-qf-3",
+        "draw": "u15-boys",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "u15-boys-r16-5"
+          },
+          {
+            "winner": "u15-boys-r16-6"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-27T16:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T09:30:00Z"
+        },
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            12,
+            10
+          ]
+        ],
+        "result_for": [
+          "u15-boys-203201",
+          "u15-boys-205514"
+        ],
+        "completed_date": "2026-11-27",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov27",
+            "u15-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T09:31:28+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-qf-4",
+        "draw": "u15-boys",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "u15-boys-r16-7"
+          },
+          {
+            "winner": "u15-boys-r16-8"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-27T15:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T09:30:00Z"
+        },
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "result_for": [
+          "u15-boys-213438",
+          "u15-boys-201124"
+        ],
+        "completed_date": "2026-11-27",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov27",
+            "u15-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T09:01:37+00:00"
+        }
+      },
+      {
+        "id": "u15-boys-sf-1",
+        "draw": "u15-boys",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "u15-boys-qf-1"
+          },
+          {
+            "winner": "u15-boys-qf-2"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-28T15:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T10:00:08+00:00"
+        },
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "result_for": [
+          "u15-boys-202444",
+          "u15-boys-212894"
+        ],
+        "completed_date": "2026-11-28",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov28",
+            "u15-gugu-results-nov28"
+          ],
+          "verified_at": "2026-11-28T08:00:28Z"
+        }
+      },
+      {
+        "id": "u15-boys-sf-2",
+        "draw": "u15-boys",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "u15-boys-qf-3"
+          },
+          {
+            "winner": "u15-boys-qf-4"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-28T15:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T10:00:08+00:00"
+        },
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "result_for": [
+          "u15-boys-203201",
+          "u15-boys-213438"
+        ],
+        "completed_date": "2026-11-28",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov28",
+            "u15-gugu-results-nov28"
+          ],
+          "verified_at": "2026-11-28T08:00:28Z"
+        }
+      },
+      {
+        "id": "u15-boys-final-1",
+        "draw": "u15-boys",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "u15-boys-sf-1"
+          },
+          {
+            "winner": "u15-boys-sf-2"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-28T20:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-28T00:00:00Z"
+        },
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "result_for": [
+          "u15-boys-202444",
+          "u15-boys-203201"
+        ],
+        "completed_date": "2026-11-28",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov28",
+            "u15-gugu-results-nov28"
+          ],
+          "verified_at": "2026-11-28T13:29:56Z"
+        }
+      },
+      {
+        "id": "u15-girls-r32-1",
+        "draw": "u15-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-girls-205512"
+          },
+          {
+            "entry": "u15-girls-211628"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T14:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-girls-205512",
+          "u15-girls-211628"
+        ],
+        "games": [
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T08:30:25+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r32-2",
+        "draw": "u15-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-girls-205709"
+          },
+          {
+            "entry": "u15-girls-203956"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T14:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-girls-205709",
+          "u15-girls-203956"
+        ],
+        "games": [
+          [
+            13,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T08:30:25+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r32-3",
+        "draw": "u15-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-girls-201145"
+          },
+          {
+            "entry": "u15-girls-207556"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T14:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-girls-201145",
+          "u15-girls-207556"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T08:30:25+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r32-4",
+        "draw": "u15-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-girls-204111"
+          },
+          {
+            "entry": "u15-girls-200564"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T14:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-girls-204111",
+          "u15-girls-200564"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T08:30:25+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r32-5",
+        "draw": "u15-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-girls-203509"
+          },
+          {
+            "entry": "u15-girls-221618"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T15:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-girls-203509",
+          "u15-girls-221618"
+        ],
+        "games": [
+          [
+            5,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T08:30:25+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r32-6",
+        "draw": "u15-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-girls-201476"
+          },
+          {
+            "entry": "u15-girls-202817"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T15:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-girls-201476",
+          "u15-girls-202817"
+        ],
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T08:30:25+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r32-7",
+        "draw": "u15-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-girls-201265"
+          },
+          {
+            "entry": "u15-girls-203270"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T16:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-girls-201265",
+          "u15-girls-203270"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T08:30:25+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r32-8",
+        "draw": "u15-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-girls-203188"
+          },
+          {
+            "entry": "u15-girls-212898"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T16:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-girls-203188",
+          "u15-girls-212898"
+        ],
+        "games": [
+          [
+            4,
+            11
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            6,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T08:30:25+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r32-9",
+        "draw": "u15-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-girls-209670"
+          },
+          {
+            "entry": "u15-girls-202452"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T16:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-girls-209670",
+          "u15-girls-202452"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T09:31:32+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r32-10",
+        "draw": "u15-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-girls-201477"
+          },
+          {
+            "entry": "u15-girls-222004"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T16:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-girls-201477",
+          "u15-girls-222004"
+        ],
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            12,
+            10
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T09:31:32+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r32-11",
+        "draw": "u15-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-girls-201097"
+          },
+          {
+            "entry": "u15-girls-201791"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T17:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-girls-201097",
+          "u15-girls-201791"
+        ],
+        "games": [
+          [
+            13,
+            11
+          ],
+          [
+            17,
+            15
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            12,
+            10
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T10:31:25+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r32-12",
+        "draw": "u15-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-girls-203030"
+          },
+          {
+            "entry": "u15-girls-204010"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T17:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-girls-203030",
+          "u15-girls-204010"
+        ],
+        "games": [
+          [
+            12,
+            10
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            4,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T10:31:25+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r32-13",
+        "draw": "u15-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-girls-210320"
+          },
+          {
+            "entry": "u15-girls-201420"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-girls-210320",
+          "u15-girls-201420"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T10:59:22+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r32-14",
+        "draw": "u15-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-girls-221624"
+          },
+          {
+            "entry": "u15-girls-201137"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-girls-221624",
+          "u15-girls-201137"
+        ],
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T10:59:22+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r32-15",
+        "draw": "u15-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-girls-202752"
+          },
+          {
+            "entry": "u15-girls-201117"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T18:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-girls-202752",
+          "u15-girls-201117"
+        ],
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T11:31:35+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r32-16",
+        "draw": "u15-girls",
+        "round": "三十二强",
+        "slots": [
+          {
+            "entry": "u15-girls-146272"
+          },
+          {
+            "entry": "u15-girls-200606"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-25T18:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-25T08:23:27+00:00"
+        },
+        "result_for": [
+          "u15-girls-146272",
+          "u15-girls-200606"
+        ],
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "completed_date": "2026-11-25",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results",
+            "u15-gugu-results"
+          ],
+          "verified_at": "2026-11-25T12:00:15+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r16-1",
+        "draw": "u15-girls",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u15-girls-r32-1"
+          },
+          {
+            "winner": "u15-girls-r32-2"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T14:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-r16-japanese-schedule"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "result_for": [
+          "u15-girls-205512",
+          "u15-girls-203956"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov26",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T07:03:00+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r16-2",
+        "draw": "u15-girls",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u15-girls-r32-3"
+          },
+          {
+            "winner": "u15-girls-r32-4"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T15:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-r16-japanese-schedule"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "result_for": [
+          "u15-girls-201145",
+          "u15-girls-204111"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov26",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T08:00:30+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r16-3",
+        "draw": "u15-girls",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u15-girls-r32-5"
+          },
+          {
+            "winner": "u15-girls-r32-6"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T16:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-r16-japanese-schedule"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "result_for": [
+          "u15-girls-203509",
+          "u15-girls-202817"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov26",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T09:29:30Z"
+        }
+      },
+      {
+        "id": "u15-girls-r16-4",
+        "draw": "u15-girls",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u15-girls-r32-7"
+          },
+          {
+            "winner": "u15-girls-r32-8"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T15:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-r16-japanese-schedule"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            10,
+            12
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            11,
+            13
+          ]
+        ],
+        "result_for": [
+          "u15-girls-201265",
+          "u15-girls-212898"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov26",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T08:00:30+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r16-5",
+        "draw": "u15-girls",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u15-girls-r32-9"
+          },
+          {
+            "winner": "u15-girls-r32-10"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T16:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-r16-japanese-schedule"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "result_for": [
+          "u15-girls-209670",
+          "u15-girls-201477"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov26",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T08:30:30+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r16-6",
+        "draw": "u15-girls",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u15-girls-r32-11"
+          },
+          {
+            "winner": "u15-girls-r32-12"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T14:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-r16-japanese-schedule"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            12,
+            14
+          ]
+        ],
+        "result_for": [
+          "u15-girls-201097",
+          "u15-girls-204010"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov26",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T07:30:30+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r16-7",
+        "draw": "u15-girls",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u15-girls-r32-13"
+          },
+          {
+            "winner": "u15-girls-r32-14"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T16:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-r16-japanese-schedule"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "result_for": [
+          "u15-girls-210320",
+          "u15-girls-221624"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov26",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T09:00:30+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-r16-8",
+        "draw": "u15-girls",
+        "round": "十六强",
+        "slots": [
+          {
+            "winner": "u15-girls-r32-15"
+          },
+          {
+            "winner": "u15-girls-r32-16"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-26T16:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-r16-japanese-schedule"
+          ],
+          "verified_at": "2026-11-25T19:06:30+00:00"
+        },
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "result_for": [
+          "u15-girls-202752",
+          "u15-girls-200606"
+        ],
+        "completed_date": "2026-11-26",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov26",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T09:59:15Z"
+        }
+      },
+      {
+        "id": "u15-girls-qf-1",
+        "draw": "u15-girls",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "u15-girls-r16-1"
+          },
+          {
+            "winner": "u15-girls-r16-2"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-27T15:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T09:30:00Z"
+        },
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "result_for": [
+          "u15-girls-205512",
+          "u15-girls-201145"
+        ],
+        "completed_date": "2026-11-27",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov27",
+            "u15-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T08:00:55+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-qf-2",
+        "draw": "u15-girls",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "u15-girls-r16-3"
+          },
+          {
+            "winner": "u15-girls-r16-4"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-27T16:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T09:30:00Z"
+        },
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            6,
+            11
+          ]
+        ],
+        "result_for": [
+          "u15-girls-203509",
+          "u15-girls-212898"
+        ],
+        "completed_date": "2026-11-27",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov27",
+            "u15-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T09:31:28+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-qf-3",
+        "draw": "u15-girls",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "u15-girls-r16-5"
+          },
+          {
+            "winner": "u15-girls-r16-6"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-27T15:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T09:30:00Z"
+        },
+        "games": [
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            13
+          ]
+        ],
+        "result_for": [
+          "u15-girls-209670",
+          "u15-girls-204010"
+        ],
+        "completed_date": "2026-11-27",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov27",
+            "u15-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T09:01:37+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-qf-4",
+        "draw": "u15-girls",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "u15-girls-r16-7"
+          },
+          {
+            "winner": "u15-girls-r16-8"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-27T17:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-gugu-results-nov26"
+          ],
+          "verified_at": "2026-11-26T09:59:15Z"
+        },
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "result_for": [
+          "u15-girls-210320",
+          "u15-girls-202752"
+        ],
+        "completed_date": "2026-11-27",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov27",
+            "u15-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T10:00:08+00:00"
+        }
+      },
+      {
+        "id": "u15-girls-sf-1",
+        "draw": "u15-girls",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "u15-girls-qf-1"
+          },
+          {
+            "winner": "u15-girls-qf-2"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-28T15:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T10:00:08+00:00"
+        },
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            6,
+            11
+          ]
+        ],
+        "result_for": [
+          "u15-girls-205512",
+          "u15-girls-212898"
+        ],
+        "completed_date": "2026-11-28",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov28",
+            "u15-gugu-results-nov28"
+          ],
+          "verified_at": "2026-11-28T09:02:05Z"
+        }
+      },
+      {
+        "id": "u15-girls-sf-2",
+        "draw": "u15-girls",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "u15-girls-qf-3"
+          },
+          {
+            "winner": "u15-girls-qf-4"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-28T15:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule",
+            "u15-gugu-results-nov27"
+          ],
+          "verified_at": "2026-11-27T10:00:08+00:00"
+        },
+        "games": [
+          [
+            11,
+            13
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            6,
+            11
+          ]
+        ],
+        "result_for": [
+          "u15-girls-204010",
+          "u15-girls-210320"
+        ],
+        "completed_date": "2026-11-28",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov28",
+            "u15-gugu-results-nov28"
+          ],
+          "verified_at": "2026-11-28T08:29:59Z"
+        }
+      },
+      {
+        "id": "u15-girls-final-1",
+        "draw": "u15-girls",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "u15-girls-sf-1"
+          },
+          {
+            "winner": "u15-girls-sf-2"
+          }
+        ],
+        "rule": "u15-bo7",
+        "status": "completed",
+        "scheduled_at": "2026-11-28T21:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "u15-wtt-schedule"
+          ],
+          "verified_at": "2026-11-28T00:00:00Z"
+        },
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            8,
+            11
+          ]
+        ],
+        "result_for": [
+          "u15-girls-212898",
+          "u15-girls-210320"
+        ],
+        "completed_date": "2026-11-28",
+        "verification": {
+          "source_ids": [
+            "u15-gsa-results-nov28",
+            "u15-gugu-results-nov28"
+          ],
+          "verified_at": "2026-11-28T14:29:51Z"
+        }
+      }
+    ],
+    "layout": {
+      "u19-boys": {
+        "rounds": {
+          "main": [
+            [
+              "u19-boys-r32-1",
+              "u19-boys-r32-2",
+              "u19-boys-r32-3",
+              "u19-boys-r32-4",
+              "u19-boys-r32-5",
+              "u19-boys-r32-6",
+              "u19-boys-r32-7",
+              "u19-boys-r32-8",
+              "u19-boys-r32-9",
+              "u19-boys-r32-10",
+              "u19-boys-r32-11",
+              "u19-boys-r32-12",
+              "u19-boys-r32-13",
+              "u19-boys-r32-14",
+              "u19-boys-r32-15",
+              "u19-boys-r32-16"
+            ],
+            [
+              "u19-boys-r16-1",
+              "u19-boys-r16-2",
+              "u19-boys-r16-3",
+              "u19-boys-r16-4",
+              "u19-boys-r16-5",
+              "u19-boys-r16-6",
+              "u19-boys-r16-7",
+              "u19-boys-r16-8"
+            ],
+            [
+              "u19-boys-qf-1",
+              "u19-boys-qf-2",
+              "u19-boys-qf-3",
+              "u19-boys-qf-4"
+            ],
+            [
+              "u19-boys-sf-1",
+              "u19-boys-sf-2"
+            ],
+            [
+              "u19-boys-final-1"
+            ]
+          ]
+        }
+      },
+      "u19-girls": {
+        "rounds": {
+          "main": [
+            [
+              "u19-girls-r32-1",
+              "u19-girls-r32-2",
+              "u19-girls-r32-3",
+              "u19-girls-r32-4",
+              "u19-girls-r32-5",
+              "u19-girls-r32-6",
+              "u19-girls-r32-7",
+              "u19-girls-r32-8",
+              "u19-girls-r32-9",
+              "u19-girls-r32-10",
+              "u19-girls-r32-11",
+              "u19-girls-r32-12",
+              "u19-girls-r32-13",
+              "u19-girls-r32-14",
+              "u19-girls-r32-15",
+              "u19-girls-r32-16"
+            ],
+            [
+              "u19-girls-r16-1",
+              "u19-girls-r16-2",
+              "u19-girls-r16-3",
+              "u19-girls-r16-4",
+              "u19-girls-r16-5",
+              "u19-girls-r16-6",
+              "u19-girls-r16-7",
+              "u19-girls-r16-8"
+            ],
+            [
+              "u19-girls-qf-1",
+              "u19-girls-qf-2",
+              "u19-girls-qf-3",
+              "u19-girls-qf-4"
+            ],
+            [
+              "u19-girls-sf-1",
+              "u19-girls-sf-2"
+            ],
+            [
+              "u19-girls-final-1"
+            ]
+          ]
+        }
+      },
+      "u15-boys": {
+        "rounds": {
+          "main": [
+            [
+              "u15-boys-r32-1",
+              "u15-boys-r32-2",
+              "u15-boys-r32-3",
+              "u15-boys-r32-4",
+              "u15-boys-r32-5",
+              "u15-boys-r32-6",
+              "u15-boys-r32-7",
+              "u15-boys-r32-8",
+              "u15-boys-r32-9",
+              "u15-boys-r32-10",
+              "u15-boys-r32-11",
+              "u15-boys-r32-12",
+              "u15-boys-r32-13",
+              "u15-boys-r32-14",
+              "u15-boys-r32-15",
+              "u15-boys-r32-16"
+            ],
+            [
+              "u15-boys-r16-1",
+              "u15-boys-r16-2",
+              "u15-boys-r16-3",
+              "u15-boys-r16-4",
+              "u15-boys-r16-5",
+              "u15-boys-r16-6",
+              "u15-boys-r16-7",
+              "u15-boys-r16-8"
+            ],
+            [
+              "u15-boys-qf-1",
+              "u15-boys-qf-2",
+              "u15-boys-qf-3",
+              "u15-boys-qf-4"
+            ],
+            [
+              "u15-boys-sf-1",
+              "u15-boys-sf-2"
+            ],
+            [
+              "u15-boys-final-1"
+            ]
+          ]
+        }
+      },
+      "u15-girls": {
+        "rounds": {
+          "main": [
+            [
+              "u15-girls-r32-1",
+              "u15-girls-r32-2",
+              "u15-girls-r32-3",
+              "u15-girls-r32-4",
+              "u15-girls-r32-5",
+              "u15-girls-r32-6",
+              "u15-girls-r32-7",
+              "u15-girls-r32-8",
+              "u15-girls-r32-9",
+              "u15-girls-r32-10",
+              "u15-girls-r32-11",
+              "u15-girls-r32-12",
+              "u15-girls-r32-13",
+              "u15-girls-r32-14",
+              "u15-girls-r32-15",
+              "u15-girls-r32-16"
+            ],
+            [
+              "u15-girls-r16-1",
+              "u15-girls-r16-2",
+              "u15-girls-r16-3",
+              "u15-girls-r16-4",
+              "u15-girls-r16-5",
+              "u15-girls-r16-6",
+              "u15-girls-r16-7",
+              "u15-girls-r16-8"
+            ],
+            [
+              "u15-girls-qf-1",
+              "u15-girls-qf-2",
+              "u15-girls-qf-3",
+              "u15-girls-qf-4"
+            ],
+            [
+              "u15-girls-sf-1",
+              "u15-girls-sf-2"
+            ],
+            [
+              "u15-girls-final-1"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

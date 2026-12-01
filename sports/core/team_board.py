@@ -6,7 +6,7 @@ from html import escape
 from zoneinfo import ZoneInfo
 import re
 
-from .board import TEMPLATES, source_link
+from .board import TEMPLATES, page_navigation, source_link
 from .board_layout import plan_board, section_for
 from .teams import flag_license, team_assets, team_codes
 
@@ -359,6 +359,7 @@ def render_team(model):
     values = {
         'title': escape(event['name']),
         'back_link': escape(event.get('back_link', 'index.html')),
+        'page_navigation': page_navigation(model),
         'snapshot': f'赛况快照 · {escape(time_label)} {stamp}',
         'tabs': ''.join(tabs),
         'panels': ''.join(panels),

@@ -87,6 +87,43 @@ class OutputTests(unittest.TestCase):
    self.assertIn('快照 <time datetime="2026-07-18">2026年7月18日</time>', index)
    self.assertIn('data-match-id=', (root/target).read_text())
    build(check=True, root=root)
+ def test_related_bracket_pages_and_old_links(self):
+  with tempfile.TemporaryDirectory() as directory:
+   root = Path(directory)
+   (root/'sports/data').mkdir(parents=True)
+   (root/'sports/templates').mkdir()
+   shutil.copy(ROOT.parent/'templates/index.html', root/'sports/templates/index.html')
+   data = load(ROOT/'examples/knockout.json')
+   data['event'].pop('back_link')
+   groups = [('singles', '单打', 2), ('doubles', '双打', 3)]
+   for key, label, order in groups:
+    record = dict(id=key, kind='bracket-v1', output=f'docs/{key}/index.html', data=data,
+                  page_series={'id': 'championship', 'label': label, 'order': order})
+    if key == 'doubles':
+     record['redirects'] = {'docs/old-doubles/index.html': 'main'}
+    (root/'sports/data'/f'{key}.json').write_text(json.dumps(record), encoding='utf-8')
+   build(root=root)
+   singles = (root/'docs/singles/index.html').read_text()
+   old = (root/'docs/old-doubles/index.html').read_text()
+   index = (root/INDEX).read_text()
+   self.assertIn('<span aria-current="page">单打</span><a href="../doubles/index.html">双打</a>', singles)
+   self.assertIn('content="0; url=../doubles/index.html#draw-main"', old)
+   self.assertIn('href="../doubles/index.html#draw-main"', old)
+   self.assertNotIn('old-doubles', index)
+   build(check=True, root=root)
+   path = root/'sports/data/doubles.json'
+   bad = json.loads(path.read_text())
+   for key, draw, error in [
+      ('docs/old-doubles/index.html', 'absent', 'target a draw'),
+      ('docs/../outside.html', 'main', 'unsafe output'),
+      ('docs/singles/index.html', 'main', 'duplicate output'),
+   ]:
+    with self.subTest(key=key, draw=draw):
+     bad['redirects'] = {key: draw}
+     path.write_text(json.dumps(bad))
+     with self.assertRaisesRegex(ValueError, error):
+      build(root=root)
+
  def test_team_metadata_renders_aliases_mixed_pairs_and_neutral_entries(self):
   data = load(ROOT/'examples/knockout.json')
   data['entries'][0].update(name='示例组合甲／乙', team='GB-ENG/CHN')

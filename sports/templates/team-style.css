@@ -76,3 +76,7 @@ dialog p { margin: 7px 0; }
 @media (max-width: 340px) {
   .board-width { zoom: .75; }
 }
+
+.edition-nav{display:inline-flex;gap:10px;align-items:center;margin-inline-start:12px;font-size:inherit}
+.edition-nav a{color:#146552;text-decoration:underline;text-underline-offset:3px}
+.edition-nav [aria-current=page]{font-weight:700;color:#203832}

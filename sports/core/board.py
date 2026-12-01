@@ -19,6 +19,18 @@ STATUS = {'scheduled': '待赛', 'live': '进行中', 'completed': '已完赛', 
           'walkover': '弃权', 'bye': '轮空', 'cancelled': '取消'}
 
 
+def page_navigation(model):
+    links = []
+    for item in model.get('page_navigation', []):
+        label = escape(item['label'])
+        if item['current']:
+            links.append(f'<span aria-current="page">{label}</span>')
+        else:
+            links.append(f'<a href="{escape(item["href"])}">{label}</a>')
+    return (' <span class="edition-nav" role="navigation" aria-label="本届赛事">'
+            + ''.join(links) + '</span>') if links else ''
+
+
 def script_json(value):
     return json.dumps(value, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
 
@@ -301,7 +313,7 @@ def render(model):
             'timezone': event['timezone'], 'venueTimezone': event['venue_timezone']}
     values = {
         'title': escape(event['name']), 'heading': escape(event['name']), 'eyebrow': '赛事签表 · 赛果快照',
-        'back_link': escape(event.get('back_link', 'index.html')), 'snapshot': escape(f'赛况快照 · {time_label} {checked}'),
+        'back_link': escape(event.get('back_link', 'index.html')), 'page_navigation': page_navigation(model), 'snapshot': escape(f'赛况快照 · {time_label} {checked}'),
         'summary': f'{len(model["matches"])} 场比赛', 'tabs': ''.join(tabs), 'panels': ''.join(panels),
         'sources': notices + f'<p>{source_html}</p>',
         'data': script_json(view), 'assets': script_json(assets),

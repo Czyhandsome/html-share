@@ -407,6 +407,58 @@ async function checkTeamBracket(page, fixture = false) {
     }
 }
 
+async function checkIstanbulNavigation(page, links) {
+    const stem = 'world-youth-championships-istanbul-2026-';
+    const found = links.filter(link => link.includes(stem));
+    const parts = ['teams', 'singles', 'doubles'];
+    const canonical = Object.fromEntries(parts.map(part => [part,
+        pathToFileURL(path.join(root, 'docs/2026/11', stem + part, 'index.html')).href]));
+    assert.deepEqual(found.sort(), Object.values(canonical).sort(), 'Istanbul has exactly three catalog entries');
+    const tabs = page.getByRole('tab');
+    const nav = page.getByRole('navigation', {name: '本届赛事'});
+    const titles = ['团体', '单打', '双打'];
+    for (const [part, title, count] of parts.map((key, i) => [key, titles[i], i === 2 ? 6 : 4])) {
+        await page.goto(canonical[part]);
+        assert.equal(await tabs.count(), count, part);
+        if (part !== 'teams') {
+            const {draws} = JSON.parse(await page.locator('#wtt-data').textContent());
+            const expected = part === 'singles' ? [16, 8, 4, 2, 1] : [8, 4, 2, 1];
+            for (const [draw, matches] of Object.entries(draws)) {
+                await page.locator('#tab-' + draw).click();
+                const rounds = matches.reduce((counts, {round}) => {
+                    counts.set(round, (counts.get(round) ?? 0) + 1);
+                    return counts;
+                }, new Map());
+                const sizes = [...rounds.values()].sort((a, b) => b - a);
+                assert.deepEqual(sizes, draw.endsWith('-mixed') ? [16, 8, 4, 2, 1] : expected, draw);
+            }
+        }
+        assert.equal(await nav.locator('[aria-current=page]').textContent(), title);
+        assert.deepEqual(await nav.locator('a').evaluateAll(items => items.map(a => a.href).sort()),
+            Object.values(canonical).filter(link => link !== canonical[part]).sort());
+        assert.ok(await nav.evaluate(node => {
+            const box = node.getBoundingClientRect();
+            return box.left >= 0 && box.right <= innerWidth + 1;
+        }), part + ' navigation is reachable on mobile');
+    }
+    await nav.getByRole('link', {name: '团体', exact: true}).click();
+    assert.equal(page.url(), canonical.teams);
+    const old = {
+        'u19-singles': ['singles', 'u19-boys'],
+        'u15-singles': ['singles', 'u15-boys'],
+        'u19-doubles': ['doubles', 'u19-boys'],
+        'u15-doubles': ['doubles', 'u15-boys'],
+        'mixed-doubles': ['doubles', 'u19-mixed'],
+        'u15-mixed-doubles': ['doubles', 'u15-mixed'],
+    };
+    for (const [part, [destination, draw]] of Object.entries(old)) {
+        const route = pathToFileURL(path.join(root, 'docs/2026/11', stem + part, 'index.html')).href;
+        await page.goto(route);
+        await page.waitForURL(canonical[destination] + '#draw-' + draw);
+        assert.equal(await page.locator('#tab-' + draw).getAttribute('aria-selected'), 'true', part);
+    }
+}
+
 async function main() {
     const browser = await chromium.launch({headless: true, executablePath: process.env.CHROMIUM_PATH || undefined});
     const scratch = fs.mkdtempSync(path.join(os.tmpdir(), 'sports-browser-'));
@@ -440,6 +492,8 @@ async function main() {
             await backLink.click();
             assert.equal(page.url(), connected || (!hasBracket && !hasTeamBracket) ? index : back);
         }
+        await page.setViewportSize({width: 390, height: 844});
+        await checkIstanbulNavigation(page, links);
         const example = path.join(scratch, 'groups-knockout.html');
         execFileSync(process.env.PYTHON || 'python3', ['sports/core/bracketkit.py',
             'sports/core/examples/groups-knockout.json', '-o', example], {cwd: root});

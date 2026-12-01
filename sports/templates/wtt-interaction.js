@@ -284,5 +284,19 @@ function fit() {
 window.addEventListener('resize', fit);
 window.addEventListener('scroll', () => { if (!pinned) closeTip(); });
 shell.addEventListener('scroll', () => { if (!pinned) closeTip(); });
-if (active) show(active);
+function linkedDraw() {
+    if (!window.location.hash.startsWith('#draw-')) return undefined;
+    try {
+        const candidate = decodeURIComponent(window.location.hash.slice(6));
+        return tabs.find(item => item.dataset.sex === candidate)?.dataset.sex;
+    } catch {
+        return undefined;
+    }
+}
+
+window.addEventListener('hashchange', () => {
+    const draw = linkedDraw();
+    if (draw) show(draw);
+});
+if (active) show(linkedDraw() ?? active);
 else fit();

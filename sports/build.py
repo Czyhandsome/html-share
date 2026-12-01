@@ -63,11 +63,44 @@ def catalog_item(target, title, start, end, snapshot, parent):
     return f'<li><a href="{quote(relpath(target, parent))}">{title}{dates}</a></li>'
 
 
+def output_path(root, value):
+    if not isinstance(value, str):
+        raise ValueError('unsafe output')
+    target = (root / value).resolve()
+    docs = root / 'docs'
+    if (not target.is_relative_to(docs) or target.suffix != '.html'
+            or target in {root / INDEX, docs / 'index.html'}):
+        raise ValueError('unsafe output')
+    return target
+
+
+def series_meta(value):
+    if (not isinstance(value, dict) or value.keys() != {'id', 'label', 'order'}
+            or not isinstance(value['id'], str) or not value['id'].strip()
+            or not isinstance(value['label'], str) or not value['label'].strip()
+            or type(value['order']) is not int or value['order'] < 1):
+        raise ValueError('page_series needs an id, label and positive order')
+    return value
+
+
+def redirect_page(url):
+    safe = html.escape(url, quote=True)
+    return ('<!doctype html>\n<html lang="zh-CN"><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">'
+            f'<meta http-equiv="refresh" content="0; url={safe}">'
+            f'<link rel="canonical" href="{html.escape(url.split("#", 1)[0], quote=True)}">'
+            '<title>赛事签表已合并</title>'
+            f'<p>本页已合并。<a href="{safe}">打开合并后的签表</a></p></html>\n')
+
+
 def build(check=False, root=ROOT):
     root = root.resolve()
     docs = root / 'docs'
     index = root / INDEX
     pending = {}
+    pages = {}
+    aliases = {}
+    series = {}
     record_ids = set()
     links = []
     backlinks = []
@@ -77,12 +110,13 @@ def build(check=False, root=ROOT):
         try:
             record = load(source)
             start, end, snapshot = parse_event_dates(record)
-            target = (root / record['output']).resolve()
-            if not target.is_relative_to(docs) or target.suffix != '.html' or target in {index, docs / 'index.html'}:
-                raise ValueError('unsafe output')
-            if target in pending or record['id'] in record_ids:
+            target = output_path(root, record['output'])
+            if target in pages or target in aliases or record['id'] in record_ids:
                 raise ValueError('duplicate output or record ID')
             record_ids.add(record['id'])
+            group = series_meta(record.pop('page_series')) if 'page_series' in record else None
+            old_paths = record.pop('redirects', {})
+            model, renderer, page = None, None, None
             if record['kind'] in ('bracket-v1', 'team-bracket-v1'):
                 if record['kind'] == 'bracket-v1':
                     model = compile_record(record, root)
@@ -93,19 +127,45 @@ def build(check=False, root=ROOT):
                     renderer = render_team
                 backlink = model['event'].setdefault('back_link', relpath(index, target.parent))
                 backlinks.append((target, (target.parent / backlink).resolve()))
-                page = renderer(model)
             elif record['kind'] in KINDS:
+                if group or old_paths:
+                    raise ValueError('page_series and redirects require a bracket')
                 page = render_record(record, root)
             else:
                 raise ValueError('unknown adapter')
-            title = re.search(r'<title>(.*?)</title>', page, re.DOTALL)
-            if not title:
-                raise ValueError('generated page needs a title')
-            links.append((target, html.escape(html.unescape(title[1].strip())), start, end, snapshot))
-            pending[target] = page
+            if group:
+                siblings = series.setdefault(group['id'], {})
+                if group['order'] in siblings or any(label == group['label'] for _, label in siblings.values()):
+                    raise ValueError('duplicate page_series order or label')
+                siblings[group['order']] = (target, group['label'])
+            if not isinstance(old_paths, dict):
+                raise ValueError('redirects must map old HTML paths to draw IDs')
+            for value, draw in old_paths.items():
+                old_target = output_path(root, value)
+                if old_target in pages or old_target in aliases or old_target == target:
+                    raise ValueError('duplicate output or redirect')
+                if record['kind'] != 'bracket-v1' or not isinstance(draw, str) or not any(
+                        row['id'] == draw for row in model['draws']):
+                    raise ValueError('redirect must target a draw in the new bracket')
+                aliases[old_target] = quote(relpath(target, old_target.parent)) + '#draw-' + quote(draw)
+            pages[target] = (model, renderer, page, group, start, end, snapshot)
         except (ValueError, KeyError, TypeError) as exc:
             raise ValueError(f'{source.name}: {exc}') from exc
 
+    for target, (model, renderer, page, group, start, end, snapshot) in pages.items():
+        if group:
+            model['page_navigation'] = [
+                {'label': label, 'href': quote(relpath(sibling, target.parent)), 'current': sibling == target}
+                for _, (sibling, label) in sorted(series[group['id']].items())
+            ]
+        if renderer:
+            page = renderer(model)
+        title = re.search(r'<title>(.*?)</title>', page, re.DOTALL)
+        if not title:
+            raise ValueError(f'{target.relative_to(root)}: generated page needs a title')
+        links.append((target, html.escape(html.unescape(title[1].strip())), start, end, snapshot))
+        pending[target] = page
+    pending.update({target: redirect_page(url) for target, url in aliases.items()})
     for target, backlink in backlinks:
         if (not backlink.is_relative_to(docs) or backlink == target or
                 (backlink not in pending and backlink != index and not backlink.is_file())):

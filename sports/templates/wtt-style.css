@@ -172,3 +172,7 @@ h1{max-width:calc(100% - 280px);overflow:hidden;text-overflow:ellipsis;white-spa
 
 .tooltip .advancement-links{display:grid;gap:4px;margin:8px 0 0}
 .tooltip .advancement-links a{color:var(--green)}
+
+.edition-nav{display:inline-flex;gap:10px;align-items:center;margin-inline-start:12px;font-size:inherit}
+.edition-nav a{color:#146552;text-decoration:underline;text-underline-offset:3px}
+.edition-nav [aria-current=page]{font-weight:700;color:#203832}
