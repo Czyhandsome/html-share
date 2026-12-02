@@ -40,6 +40,10 @@
       "name": "巴西",
       "flag": "4x3/br.svg"
     },
+    "BRN": {
+      "name": "巴林",
+      "flag": "4x3/bh.svg"
+    },
     "BUL": {
       "name": "保加利亚",
       "flag": "4x3/bg.svg"
@@ -152,6 +156,10 @@
       "name": "爱尔兰",
       "flag": "4x3/ie.svg"
     },
+    "IRQ": {
+      "name": "伊拉克",
+      "flag": "4x3/iq.svg"
+    },
     "ISR": {
       "name": "以色列",
       "flag": "4x3/il.svg"
@@ -159,6 +167,10 @@
     "ITA": {
       "name": "意大利",
       "flag": "4x3/it.svg"
+    },
+    "JOR": {
+      "name": "约旦",
+      "flag": "4x3/jo.svg"
     },
     "JPN": {
       "name": "日本",
@@ -168,6 +180,10 @@
       "name": "哈萨克斯坦",
       "flag": "4x3/kz.svg"
     },
+    "KGZ": {
+      "name": "吉尔吉斯斯坦",
+      "flag": "4x3/kg.svg"
+    },
     "KOR": {
       "name": "韩国",
       "flag": "4x3/kr.svg"
@@ -175,6 +191,10 @@
     "KSA": {
       "name": "沙特阿拉伯",
       "flag": "4x3/sa.svg"
+    },
+    "KUW": {
+      "name": "科威特",
+      "flag": "4x3/kw.svg"
     },
     "LTU": {
       "name": "立陶宛",
@@ -195,6 +215,10 @@
     "MDA": {
       "name": "摩尔多瓦",
       "flag": "4x3/md.svg"
+    },
+    "MDV": {
+      "name": "马尔代夫",
+      "flag": "4x3/mv.svg"
     },
     "MEX": {
       "name": "墨西哥",
@@ -227,6 +251,10 @@
     "NZL": {
       "name": "新西兰",
       "flag": "4x3/nz.svg"
+    },
+    "OMA": {
+      "name": "阿曼",
+      "flag": "4x3/om.svg"
     },
     "PAK": {
       "name": "巴基斯坦",
@@ -308,6 +336,14 @@
       "name": "泰国",
       "flag": "4x3/th.svg"
     },
+    "TJK": {
+      "name": "塔吉克斯坦",
+      "flag": "4x3/tj.svg"
+    },
+    "TKM": {
+      "name": "土库曼斯坦",
+      "flag": "4x3/tm.svg"
+    },
     "TPE": {
       "name": "中国台北",
       "flag": "4x3/tpe.svg"
@@ -336,6 +372,10 @@
       "name": "美国",
       "flag": "4x3/us.svg"
     },
+    "UZB": {
+      "name": "乌兹别克斯坦",
+      "flag": "4x3/uz.svg"
+    },
     "VEN": {
       "name": "委内瑞拉",
       "flag": "4x3/ve.svg"
@@ -347,6 +387,10 @@
     "WAL": {
       "name": "威尔士",
       "flag": "4x3/gb-wls.svg"
+    },
+    "YEM": {
+      "name": "也门",
+      "flag": "4x3/ye.svg"
     }
   },
   "aliases": {
