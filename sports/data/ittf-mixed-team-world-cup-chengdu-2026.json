@@ -14,7 +14,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 成都国际乒联混合团体世界杯",
-      "snapshot_at": "2026-12-03T18:59:37+08:00",
+      "snapshot_at": "2026-12-03T19:33:12+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -262,6 +262,14 @@
           {
             "id": "ittf-118762",
             "name": "Ying HAN"
+          },
+          {
+            "id": "ittf-114726",
+            "name": "Nina MITTELHAM"
+          },
+          {
+            "id": "ittf-102832",
+            "name": "Patrick FRANZISKA"
           }
         ]
       },
@@ -476,7 +484,7 @@
           },
           {
             "id": "ittf-131912",
-            "name": "PANG Koen"
+            "name": "冯耀恩"
           },
           {
             "id": "ittf-131342",
@@ -484,7 +492,7 @@
           },
           {
             "id": "ittf-133713",
-            "name": "QUEK Izaac"
+            "name": "郭勇"
           }
         ]
       },
@@ -557,23 +565,23 @@
         "players": [
           {
             "id": "ittf-145033",
-            "name": "PENG Yu-Han"
+            "name": "彭郁涵"
           },
           {
             "id": "ittf-122727",
-            "name": "FENG Yi-Hsin"
+            "name": "冯翊新"
           },
           {
             "id": "ittf-136987",
-            "name": "YEH Yi-Tian"
+            "name": "叶伊恬"
           },
           {
             "id": "ittf-200044",
-            "name": "KUO Guan-Hong"
+            "name": "郭冠宏"
           },
           {
             "id": "ittf-124584",
-            "name": "HUANG Yu-Jie"
+            "name": "黄愉偼"
           }
         ]
       },
@@ -637,6 +645,20 @@
         "kind": "official",
         "label": "WTT 官方逐局赛果",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/websitestaticapifiles/3378/3378_take_10_official_results.json"
+      },
+      {
+        "id": "tpe-chengdu-roster-cna",
+        "family": "cna",
+        "kind": "independent",
+        "label": "中央社：成都混团世界杯中国台北名单",
+        "url": "https://www.cna.com.tw/news/aspt/202612010343.aspx"
+      },
+      {
+        "id": "sgp-stta-national-players",
+        "family": "stta",
+        "kind": "official",
+        "label": "新加坡乒协：国家队选手",
+        "url": "https://www.stta.org.sg/national-team/national-players/"
       }
     ],
     "rules": {
@@ -5616,7 +5638,163 @@
           "verified_at": "2026-12-03T15:12:02+08:00"
         },
         "court": 1,
-        "blocker": "计划开赛时间已过，国际乒联尚无可核验的正式赛果。"
+        "official_result": {
+          "result_for": [
+            "fra",
+            "hkg"
+          ],
+          "score": [
+            8,
+            4
+          ],
+          "verification": {
+            "source_ids": [
+              "wtt-chengdu-official-cards"
+            ],
+            "verified_at": "2026-12-03T19:33:12+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-135501",
+                "ittf-132992"
+              ],
+              [
+                "ittf-132318",
+                "ittf-112620"
+              ]
+            ],
+            "games": [
+              [
+                6,
+                11
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-03T19:33:12+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-135977"
+              ],
+              [
+                "ittf-133867"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                8,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-03T19:33:12+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-131100"
+              ],
+              [
+                "ittf-115543"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                7
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-03T19:33:12+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-112062",
+                "ittf-132992"
+              ],
+              [
+                "ittf-115546",
+                "ittf-133867"
+              ]
+            ],
+            "games": [
+              [
+                18,
+                20
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-03T19:33:12+08:00"
+            }
+          }
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          5,
+          4
+        ]
       },
       {
         "id": "gp02-40",
@@ -5639,7 +5817,163 @@
           "verified_at": "2026-12-03T15:12:02+08:00"
         },
         "court": 2,
-        "blocker": "计划开赛时间已过，国际乒联尚无可核验的正式赛果。"
+        "official_result": {
+          "result_for": [
+            "ger",
+            "rus"
+          ],
+          "score": [
+            8,
+            4
+          ],
+          "verification": {
+            "source_ids": [
+              "wtt-chengdu-official-cards"
+            ],
+            "verified_at": "2026-12-03T19:33:12+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-114726",
+                "ittf-116620"
+              ],
+              [
+                "ittf-121706",
+                "ittf-119199"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                10,
+                12
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-03T19:33:12+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-102832"
+              ],
+              [
+                "ittf-124576"
+              ]
+            ],
+            "games": [
+              [
+                3,
+                11
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                12,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-03T19:33:12+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-111066"
+              ],
+              [
+                "ittf-131231"
+              ]
+            ],
+            "games": [
+              [
+                7,
+                11
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-03T19:33:12+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-114715",
+                "ittf-116620"
+              ],
+              [
+                "ittf-124576",
+                "ittf-133251"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                13,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-03T19:33:12+08:00"
+            }
+          }
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          5,
+          4
+        ]
       },
       {
         "id": "gp01-37",
@@ -5848,7 +6182,8 @@
           ],
           "verified_at": "2026-12-03T15:12:02+08:00"
         },
-        "court": 1
+        "court": 1,
+        "blocker": "计划开赛时间已过，国际乒联尚无可核验的正式赛果。"
       },
       {
         "id": "gp02-38",
@@ -5870,7 +6205,8 @@
           ],
           "verified_at": "2026-12-03T15:12:02+08:00"
         },
-        "court": 2
+        "court": 2,
+        "blocker": "计划开赛时间已过，国际乒联尚无可核验的正式赛果。"
       },
       {
         "id": "gp01-39",
@@ -5892,7 +6228,8 @@
           ],
           "verified_at": "2026-12-03T15:12:02+08:00"
         },
-        "court": 3
+        "court": 3,
+        "blocker": "计划开赛时间已过，国际乒联尚无可核验的正式赛果。"
       },
       {
         "id": "gp01-40",
@@ -5914,7 +6251,8 @@
           ],
           "verified_at": "2026-12-03T15:12:02+08:00"
         },
-        "court": 4
+        "court": 4,
+        "blocker": "计划开赛时间已过，国际乒联尚无可核验的正式赛果。"
       },
       {
         "id": "gp01-41",
