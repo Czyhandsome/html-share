@@ -50,7 +50,11 @@ function filterGroup(teamButton) {
     cards.toggleAttribute('data-filtered', selected);
     let visible = 0;
     for (const card of cards.querySelectorAll('.tie-card')) {
-        card.hidden = selected && card.dataset.teamA !== team && card.dataset.teamB !== team;
+        const selectedSide = selected ? [card.dataset.teamA, card.dataset.teamB].indexOf(team) : -1;
+        card.hidden = selected && selectedSide === -1;
+        for (const [index, row] of card.querySelectorAll('.player').entries()) {
+            row.classList.toggle('selected-team', index === selectedSide);
+        }
         visible += Number(!card.hidden);
     }
     const name = teamButton.querySelector('.name').textContent;

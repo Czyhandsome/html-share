@@ -312,6 +312,7 @@ async function checkChengduTeamFilter(page) {
     const china = group.getByRole('button', {name: '筛选中国的比赛', exact: true});
     const singapore = group.getByRole('button', {name: '筛选新加坡的比赛'});
     const visible = group.locator('.tie-card:visible');
+    const selectedNames = group.locator('.player.selected-team .name');
     await group.locator('summary').click();
     await otherGroup.locator('summary').click();
     assert.equal(await visible.count(), 45);
@@ -328,6 +329,9 @@ async function checkChengduTeamFilter(page) {
     assert.equal(await china.getAttribute('aria-pressed'), 'true');
     assert.equal(await visible.count(), 9);
     assert.equal(await group.locator('.tie-card:is([data-team-a=chn], [data-team-b=chn]):visible').count(), 9);
+    assert.deepEqual(await selectedNames.allTextContents(), Array(9).fill('中国'));
+    assert.equal(await winner.locator('.name').evaluate(name => getComputedStyle(name).backgroundColor), 'rgb(247, 236, 209)');
+    assert.equal(await winner.evaluate(row => getComputedStyle(row).backgroundColor), 'rgb(226, 240, 230)');
     assert.ok(await visible.filter({hasText: '新加坡'}).isVisible());
     assert.equal(await otherGroup.locator('.tie-card:visible').count(), 45);
     await singapore.press('Enter');
@@ -335,10 +339,15 @@ async function checkChengduTeamFilter(page) {
     assert.equal(await singapore.getAttribute('aria-pressed'), 'true');
     assert.equal(await visible.count(), 9);
     assert.equal(await group.locator('.tie-card:is([data-team-a=sgp], [data-team-b=sgp]):visible').count(), 9);
+    assert.deepEqual(await selectedNames.allTextContents(), Array(9).fill('新加坡'));
+    const selectedLoser = group.locator('.player.selected-team:not(.winner)').first();
+    assert.equal(await selectedLoser.locator('.name').evaluate(name => getComputedStyle(name).backgroundColor), 'rgb(247, 236, 209)');
+    assert.equal(await selectedLoser.evaluate(row => getComputedStyle(row).backgroundColor), 'rgba(0, 0, 0, 0)');
     assert.match(await group.locator('.group-filter-status').innerText(), /仅显示新加坡 · 9 场/);
     await singapore.click();
     assert.equal(await singapore.getAttribute('aria-pressed'), 'false');
     assert.equal(await visible.count(), 45);
+    assert.equal(await selectedNames.count(), 0);
     assert.equal(await group.locator('tbody tr').count(), 10);
     await otherGroup.locator('summary').click();
     await group.locator('summary').click();
