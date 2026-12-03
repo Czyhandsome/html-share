@@ -213,10 +213,14 @@ def _tie_card(tie, teams, ties, groups, assets, zone):
     if 'box' in tie:
         x, y, width, _ = tie['box']
         position = f' style="left:{x:g}px;top:{y:g}px;width:{width:g}px"'
+    group_teams = ''
+    if 'group' in tie:
+        first, second = tie['teams']
+        group_teams = f' data-team-a="{escape(first)}" data-team-b="{escape(second)}"'
     card = (f'<button type="button" class="tie-card{marker}" data-team-tie="{escape(tie["id"])}"'
             f' id="{tie["dom"]}" data-detail="{tie["dom"]}-detail" aria-haspopup="dialog"'
             f' aria-label="{escape(tie["round"] + " · " + pairing + " · " + _score(tie["score"]) + " · " + label)}"'
-            f'{position}>{rows}<span class="tie-meta"><span>{time_text}</span><span>{label}</span></span></button>')
+            f'{group_teams}{position}>{rows}<span class="tie-meta"><span>{time_text}</span><span>{label}</span></span></button>')
     return card, pairing
 
 
@@ -291,9 +295,12 @@ def _group(group, ties, cards, teams, sources, assets):
         positions = [('—', ident) for ident in group['teams']]
         label = '暂无已确认赛果'
 
+    cards_id = f'{group["dom"]}-ties'
     rows = ''.join(
         f'<tr id="{group["dom"]}-rank-{index}" tabindex="-1"><td>{rank}</td>'
-        f'<td>{_team_row(teams[ident], assets, show_score=False)}</td>'
+        f'<td><button type="button" class="group-team-filter" data-filter-team="{escape(ident)}"'
+        f' aria-label="筛选{escape(teams[ident]["name"])}的比赛" aria-pressed="false" aria-controls="{cards_id}">'
+        f'{_team_row(teams[ident], assets, show_score=False)}</button></td>'
         f'<td class="group-record">{wins[ident]} 胜 {losses[ident]} 负</td></tr>'
         for index, (rank, ident) in enumerate(positions, 1)
     )
@@ -305,7 +312,8 @@ def _group(group, ties, cards, teams, sources, assets):
             f'<table aria-label="{escape(group["name"] + "排名")}"><thead><tr><th scope="col">{heading}</th>'
             f'<th scope="col">代表队</th><th scope="col" class="group-record">战绩</th>'
             f'</tr></thead><tbody>{rows}</tbody></table>'
-            f'<p class="evidence">{ranking}</p><div class="group-ties">{cards(ties)}</div></details>')
+            f'<p class="evidence">{ranking}</p><p class="group-filter-status" aria-live="polite"></p>'
+            f'<div class="group-ties" id="{cards_id}">{cards(ties)}</div></details>')
 
 
 def _qualification_list(items, teams, sources):

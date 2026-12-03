@@ -38,7 +38,31 @@ focusButton.addEventListener('click', () => {
     board.classList.toggle('focus-china', pressed);
 });
 
+function filterGroup(teamButton) {
+    const group = teamButton.closest('.group');
+    const cards = document.getElementById(teamButton.getAttribute('aria-controls'));
+    const selected = teamButton.getAttribute('aria-pressed') !== 'true';
+    const team = teamButton.dataset.filterTeam;
+
+    for (const button of group.querySelectorAll('button[data-filter-team]')) {
+        button.setAttribute('aria-pressed', selected && button === teamButton);
+    }
+    cards.toggleAttribute('data-filtered', selected);
+    let visible = 0;
+    for (const card of cards.querySelectorAll('.tie-card')) {
+        card.hidden = selected && card.dataset.teamA !== team && card.dataset.teamB !== team;
+        visible += Number(!card.hidden);
+    }
+    const name = teamButton.querySelector('.name').textContent;
+    group.querySelector('.group-filter-status').textContent = selected ? '仅显示' + name + ' · ' + visible + ' 场' : '';
+}
+
 board.addEventListener('click', event => {
+    const teamButton = event.target.closest('button[data-filter-team]');
+    if (teamButton) {
+        filterGroup(teamButton);
+        return;
+    }
     const card = event.target.closest('button[data-detail]');
     if (!card) return;
     const template = document.getElementById(card.dataset.detail);

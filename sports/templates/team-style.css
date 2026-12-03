@@ -37,6 +37,7 @@ h1 { font-size: clamp(28px, 5vw, 50px); margin: 12px 0 4px; overflow-wrap: anywh
 .advancement li + li { margin-top: 4px; }
 .tie-card:hover { border-color: #348670; }
 .focus-china .known-no-cn { opacity: .28; }
+.focus-china .group-ties[data-filtered] .known-no-cn { opacity: 1; }
 .player { display: flex; align-items: center; min-width: 0; gap: 6px; line-height: 24px; }
 .player.winner, .lineup-side.winner { color: #146552; font-weight: 750; }
 .player .name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -53,6 +54,11 @@ table { width: 100%; border-collapse: collapse; text-align: left; margin: 9px 0;
 th, td { border-bottom: 1px solid #dfe5dc; padding: 3px 6px; }
 th:first-child { width: 60px; }
 .group-record { width: 1%; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.group-team-filter { max-width: 100%; padding: 2px 6px; border: 1px solid #d6ddd0; border-radius: 6px; background: #fafbf7; }
+.group-team-filter:hover { border-color: #348670; }
+.group-team-filter[aria-pressed=true] { border-color: #348670; background: #dceee4; color: #164d3f; }
+.group-filter-status { margin: 0 0 6px; color: #54675a; font-size: 14px; }
+.group-filter-status:empty { margin: 0; }
 .group-ties { display: grid; gap: 7px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); }
 .evidence, .pending { color: #54675a; font-size: 14px; }
 .evidence:empty { display: none; }
