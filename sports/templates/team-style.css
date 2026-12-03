@@ -52,6 +52,7 @@ summary small { margin-left: 9px; color: #54675a; font-weight: 400; }
 table { width: 100%; border-collapse: collapse; text-align: left; margin: 9px 0; }
 th, td { border-bottom: 1px solid #dfe5dc; padding: 3px 6px; }
 th:first-child { width: 60px; }
+.group-record { width: 1%; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .group-ties { display: grid; gap: 7px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); }
 .evidence, .pending { color: #54675a; font-size: 14px; }
 .evidence:empty { display: none; }
