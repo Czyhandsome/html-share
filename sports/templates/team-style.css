@@ -60,6 +60,21 @@ th:first-child { width: 60px; }
 .group-filter-status { margin: 0 0 6px; color: #54675a; font-size: 14px; }
 .group-filter-status:empty { margin: 0; }
 .group-ties { display: grid; gap: 7px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); }
+.group-ties .player.winner {
+  position: relative;
+  margin-inline: -5px;
+  padding-inline: 5px;
+  border-radius: 4px;
+  background: #e2f0e6;
+}
+.group-ties .player.winner::before {
+  content: "";
+  position: absolute;
+  inset-block: 5px;
+  inset-inline-start: 0;
+  border-inline-start: 3px solid currentColor;
+  border-radius: 2px;
+}
 .evidence, .pending { color: #54675a; font-size: 14px; }
 .evidence:empty { display: none; }
 dialog { width: min(660px, calc(100% - 28px)); max-height: calc(100% - 28px); overflow: auto; padding: 17px 20px; background: #fbfcf8; color: inherit; border: 1px solid #cbd6c8; border-radius: 12px; }
