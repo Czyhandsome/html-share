@@ -14,7 +14,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 成都国际乒联混合团体世界杯",
-      "snapshot_at": "2026-12-03T21:29:46+08:00",
+      "snapshot_at": "2026-12-03T22:33:25+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -146,6 +146,14 @@
           {
             "id": "ittf-134345",
             "name": "Dora COSIC"
+          },
+          {
+            "id": "ittf-113944",
+            "name": "Lea RAKOVAC"
+          },
+          {
+            "id": "ittf-102891",
+            "name": "Andrej GACINA"
           }
         ]
       },
@@ -6742,7 +6750,190 @@
           "verified_at": "2026-12-03T15:12:02+08:00"
         },
         "court": 3,
-        "blocker": "计划开赛时间已过，国际乒联尚无可核验的正式赛果。"
+        "official_result": {
+          "result_for": [
+            "ind",
+            "cro"
+          ],
+          "score": [
+            7,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "wtt-chengdu-official-cards"
+            ],
+            "verified_at": "2026-12-03T22:33:25+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-131395",
+                "ittf-131879"
+              ],
+              [
+                "ittf-132756",
+                "ittf-122982"
+              ]
+            ],
+            "games": [
+              [
+                7,
+                11
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                6,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-03T22:33:25+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-137850"
+              ],
+              [
+                "ittf-113944"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-03T22:33:25+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-123682"
+              ],
+              [
+                "ittf-116532"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                13
+              ],
+              [
+                5,
+                11
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-03T22:33:25+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-137850",
+                "ittf-201368"
+              ],
+              [
+                "ittf-113944",
+                "ittf-134345"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                6,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-03T22:33:25+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-131917",
+                "ittf-123682"
+              ],
+              [
+                "ittf-102891",
+                "ittf-122982"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                13
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                8,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-03T22:33:25+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "gp01-40",
