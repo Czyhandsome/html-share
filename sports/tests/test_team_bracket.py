@@ -8,6 +8,7 @@ import unittest
 
 from sports.build import INDEX, build
 from sports.core.bracketkit import ValidationError, load
+from sports.core.team_board import render_team
 from sports.core.team_bracket import compile_team_record
 
 
@@ -60,6 +61,100 @@ class TeamBracketTests(unittest.TestCase):
         self.assertTrue(semifinal['summary_only'])
         self.assertEqual(semifinal['matches'][1]['score'], [2, 0])
         self.assertEqual(ties['asian-final']['teams'], ['asian-cn', 'asian-jp'])
+
+    def mixed_semifinal(self):
+        stage = by_id(self.data['stages'])['asian-knockout']
+        stage['mode'] = 'first_to_eight_games'
+        semifinal = self.ties['asian-sf-1']
+        semifinal['matches'] = []
+        return semifinal
+
+    def add_mixed_games(self, tie, *games_by_match):
+        teams = tie['official_result']['result_for']
+        verification = tie['official_result']['verification']
+        for position, sides in enumerate(games_by_match, 1):
+            players = [1, 2] if position % 2 == 0 else [1]
+            tie['matches'].append({
+                'position': position,
+                'lineup': [[f'{team}-{player}' for player in players] for team in teams],
+                'status': 'completed',
+                'games': [[21, 19] if side == 0 else [19, 21] for side in sides],
+                'verification': verification,
+            })
+
+    def test_mixed_team_uses_all_games_and_stops_at_eight(self):
+        tie = self.mixed_semifinal()
+        self.add_mixed_games(tie, (0, 0, 0), (0, 0, 0), (0, 0))
+        del tie['official_result']
+        result = self.compiled_ties()[tie['id']]
+        self.assertEqual(result['score'], [8, 0])
+        self.assertEqual([m['status'] for m in result['matches']], ['completed'] * 3 + ['not_played'] * 2)
+        tie['matches'][-1]['games'].append([19, 21])
+        with self.assertRaisesRegex(ValidationError, 'after tie clinched'):
+            self.compiled_ties()
+
+    def test_mixed_official_result_keeps_verified_short_tied_match(self):
+        tie = self.mixed_semifinal()
+        tie['official_result']['score'] = [8, 6]
+        score_only = self.compiled_ties()[tie['id']]
+        self.assertTrue(score_only['summary_only'])
+        self.add_mixed_games(tie, (0, 0, 0), (0, 1, 0), (1, 0, 1), (1, 1, 0), (1, 0))
+        result = self.compiled_ties()[tie['id']]
+        self.assertEqual(result['matches'][-1]['score'], [1, 1])
+        self.assertIsNone(result['matches'][-1]['winner'])
+        self.assertFalse(result['summary_only'])
+        self.assertEqual(result['matches'][-1]['status'], 'completed')
+        tie['matches'][-1]['games'].reverse()
+        with self.assertRaisesRegex(ValidationError, 'clinch order'):
+            self.compiled_ties()
+
+    def test_mixed_live_and_reverse_scores(self):
+        tie = self.mixed_semifinal()
+        self.add_mixed_games(tie, (1, 1, 1), (1, 1, 1), (1, 1))
+        del tie['official_result']
+        live = tie['matches'].pop()
+        live['status'] = 'live'
+        live['games'].pop()
+        tie['matches'].append(live)
+        result = self.compiled_ties()[tie['id']]
+        self.assertEqual((result['score'], result['status']), ([0, 7], 'live'))
+        live['games'].append([19, 21])
+        live['status'] = 'completed'
+        result = self.compiled_ties()[tie['id']]
+        self.assertEqual((result['score'], result['winner']), ([0, 8], 'asian-id'))
+
+    def test_mixed_eight_seven_resolves_a_full_fifth_match(self):
+        tie = self.mixed_semifinal()
+        tie['official_result']['score'] = [8, 7]
+        self.add_mixed_games(tie, (0, 0, 1), (1, 1, 0), (0, 0, 1), (1, 1, 0), (1, 0, 0))
+        result = self.compiled_ties()[tie['id']]
+        self.assertEqual((result['score'], result['matches'][-1]['status']), ([8, 7], 'completed'))
+        self.assertFalse(result['summary_only'])
+
+    def test_loser_slot_resolves_and_links_separately_from_winner(self):
+        self.data['teams'].append({'id': 'asian-fr', 'draw': 'asian', 'team': 'FRA', 'players': []})
+        self.ties['asian-final']['slots'][1] = {'winner': 'asian-sf-2'}
+        second = {
+            'id': 'asian-sf-2', 'stage': 'asian-knockout', 'round': '半决赛',
+            'slots': [{'team': 'asian-jp'}, {'team': 'asian-fr'}],
+            'official_result': {
+                'score': [3, 0], 'result_for': ['asian-jp', 'asian-fr'],
+                'verification': self.ties['asian-sf-1']['official_result']['verification'],
+            },
+        }
+        self.data['ties'].append(second)
+        self.data['ties'].append({
+            'id': 'asian-bronze', 'stage': 'asian-knockout', 'round': '三四名赛', 'court': 1,
+            'slots': [{'loser': 'asian-sf-1'}, {'loser': 'asian-sf-2'}],
+        })
+        model = compile_team_record(self.record)
+        self.assertEqual(by_id(model['ties'])['asian-bronze']['teams'], ['asian-id', 'asian-fr'])
+        html = render_team(model)
+        self.assertIn('data-origin-kind="loser"', html)
+        self.assertIn('负者进入', html)
+        self.assertIn('1 号台', html)
+        second.pop('official_result')
+        self.assertEqual(self.compiled_ties()['asian-bronze']['teams'], ['asian-id', None])
 
     def test_london_combines_direct_qualification_playoff_and_seed_group(self):
         ties = self.compiled_ties()

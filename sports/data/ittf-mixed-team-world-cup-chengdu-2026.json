@@ -1,0 +1,4807 @@
+{
+  "id": "ittf-mixed-team-world-cup-chengdu-2026",
+  "kind": "team-bracket-v1",
+  "output": "docs/2026/11/ittf-mixed-team-world-cup-chengdu-2026/index.html",
+  "event_dates": {
+    "start": "2026-11-29",
+    "end": "2026-12-06"
+  },
+  "notices": [
+    "每盘通常打满三局，一方先累计赢八局时团体赛结束。出场顺序以当场赛前确认和实际比赛为准。",
+    "排位赛开球时间按国际乒联总赛程。具体签位随官方对阵更新。"
+  ],
+  "data": {
+    "schema_version": 1,
+    "event": {
+      "name": "2026 成都国际乒联混合团体世界杯",
+      "snapshot_at": "2026-12-03T15:12:02+08:00",
+      "timezone": "Asia/Shanghai",
+      "venue_timezone": "Asia/Shanghai"
+    },
+    "draws": [
+      {
+        "id": "mixed",
+        "name": "混合团体"
+      }
+    ],
+    "teams": [
+      {
+        "id": "aus",
+        "draw": "mixed",
+        "team": "AUS",
+        "players": []
+      },
+      {
+        "id": "bra",
+        "draw": "mixed",
+        "team": "BRA",
+        "players": [
+          {
+            "id": "ittf-123031",
+            "name": "Guilherme TEODORO"
+          },
+          {
+            "id": "ittf-133478",
+            "name": "Giulia TAKAHASHI"
+          },
+          {
+            "id": "ittf-136420",
+            "name": "Laura WATANABE"
+          },
+          {
+            "id": "ittf-144891",
+            "name": "Leonardo IIZUKA"
+          }
+        ]
+      },
+      {
+        "id": "chn",
+        "draw": "mixed",
+        "team": "CHN",
+        "players": [
+          {
+            "id": "ittf-119533",
+            "name": "周启豪"
+          },
+          {
+            "id": "ittf-121411",
+            "name": "王曼昱"
+          },
+          {
+            "id": "ittf-121558",
+            "name": "王楚钦"
+          },
+          {
+            "id": "ittf-131163",
+            "name": "孙颖莎"
+          },
+          {
+            "id": "ittf-132132",
+            "name": "陈熠"
+          },
+          {
+            "id": "ittf-135049",
+            "name": "蒯曼"
+          },
+          {
+            "id": "ittf-137237",
+            "name": "林诗栋"
+          },
+          {
+            "id": "ittf-137238",
+            "name": "黄友政"
+          }
+        ]
+      },
+      {
+        "id": "cro",
+        "draw": "mixed",
+        "team": "CRO",
+        "players": [
+          {
+            "id": "ittf-116532",
+            "name": "Tomislav PUCAR"
+          },
+          {
+            "id": "ittf-122982",
+            "name": "Ivor BAN"
+          },
+          {
+            "id": "ittf-132756",
+            "name": "Hana ARAPOVIC"
+          },
+          {
+            "id": "ittf-134345",
+            "name": "Dora COSIC"
+          }
+        ]
+      },
+      {
+        "id": "egy",
+        "draw": "mixed",
+        "team": "EGY",
+        "players": []
+      },
+      {
+        "id": "fra",
+        "draw": "mixed",
+        "team": "FRA",
+        "players": [
+          {
+            "id": "ittf-131100",
+            "name": "普莉蒂卡·帕瓦德"
+          },
+          {
+            "id": "ittf-132992",
+            "name": "亚历克西斯·勒布伦"
+          },
+          {
+            "id": "ittf-135501",
+            "name": "夏洛特·卢茨"
+          },
+          {
+            "id": "ittf-135977",
+            "name": "费利克斯·勒布伦"
+          },
+          {
+            "id": "ittf-137894",
+            "name": "袁嘉楠"
+          }
+        ]
+      },
+      {
+        "id": "gbr",
+        "draw": "mixed",
+        "team": "GBR",
+        "players": [
+          {
+            "id": "ittf-113587",
+            "name": "Charlotte CAREY"
+          },
+          {
+            "id": "ittf-114718",
+            "name": "Samuel WALKER"
+          },
+          {
+            "id": "ittf-115430",
+            "name": "何天天"
+          },
+          {
+            "id": "ittf-121684",
+            "name": "汤姆·贾维斯"
+          }
+        ]
+      },
+      {
+        "id": "ger",
+        "draw": "mixed",
+        "team": "GER",
+        "players": []
+      },
+      {
+        "id": "hkg",
+        "draw": "mixed",
+        "team": "HKG",
+        "players": [
+          {
+            "id": "ittf-115543",
+            "name": "杜凯琹"
+          },
+          {
+            "id": "ittf-115545",
+            "name": "关文皓"
+          },
+          {
+            "id": "ittf-133867",
+            "name": "陈颢桦"
+          },
+          {
+            "id": "ittf-206252",
+            "name": "苏籽童"
+          }
+        ]
+      },
+      {
+        "id": "ind",
+        "draw": "mixed",
+        "team": "IND",
+        "players": [
+          {
+            "id": "ittf-123682",
+            "name": "Manav THAKKAR"
+          },
+          {
+            "id": "ittf-131395",
+            "name": "Diya CHITALE"
+          },
+          {
+            "id": "ittf-131879",
+            "name": "Manush SHAH"
+          },
+          {
+            "id": "ittf-137850",
+            "name": "Yashaswini GHORPADE"
+          }
+        ]
+      },
+      {
+        "id": "jpn",
+        "draw": "mixed",
+        "team": "JPN",
+        "players": []
+      },
+      {
+        "id": "kor",
+        "draw": "mixed",
+        "team": "KOR",
+        "players": [
+          {
+            "id": "ittf-116820",
+            "name": "朴康贤"
+          },
+          {
+            "id": "ittf-123977",
+            "name": "申裕斌"
+          },
+          {
+            "id": "ittf-133814",
+            "name": "金娜英"
+          },
+          {
+            "id": "ittf-135367",
+            "name": "吴晙诚"
+          }
+        ]
+      },
+      {
+        "id": "pol",
+        "draw": "mixed",
+        "team": "POL",
+        "players": []
+      },
+      {
+        "id": "rou",
+        "draw": "mixed",
+        "team": "ROU",
+        "players": []
+      },
+      {
+        "id": "rus",
+        "draw": "mixed",
+        "team": "RUS",
+        "players": []
+      },
+      {
+        "id": "sgp",
+        "draw": "mixed",
+        "team": "SGP",
+        "players": []
+      },
+      {
+        "id": "svk",
+        "draw": "mixed",
+        "team": "SVK",
+        "players": []
+      },
+      {
+        "id": "swe",
+        "draw": "mixed",
+        "team": "SWE",
+        "players": []
+      },
+      {
+        "id": "tpe",
+        "draw": "mixed",
+        "team": "TPE",
+        "players": []
+      },
+      {
+        "id": "usa",
+        "draw": "mixed",
+        "team": "USA",
+        "players": []
+      }
+    ],
+    "sources": [
+      {
+        "id": "ittf-results",
+        "family": "ittf",
+        "kind": "official",
+        "label": "国际乒联官方赛程、阵容与赛果",
+        "url": "https://xtresults.ittf.com/teamseventInfo?eventId=3378&selectedTab=Overview"
+      },
+      {
+        "id": "ittf-format",
+        "family": "ittf",
+        "kind": "official",
+        "label": "国际乒联赛制与分组",
+        "url": "https://www.ittf.com/2026/11/28/everything-you-need-to-know-ittf-mixed-team-world-cup-chengdu-2026/"
+      },
+      {
+        "id": "ittf-schedule",
+        "family": "ittf",
+        "kind": "official",
+        "label": "国际乒联总赛程",
+        "url": "https://www.ittf.com/wp-content/uploads/2026/10/2026_XTWC_Schedule_final_neutral.pdf"
+      }
+    ],
+    "rules": {
+      "table-tennis-three-games": {
+        "best_of": 3,
+        "points": 11,
+        "win_by": 2
+      }
+    },
+    "stages": [
+      {
+        "id": "groups",
+        "draw": "mixed",
+        "name": "小组赛",
+        "kind": "group",
+        "mode": "first_to_eight_games",
+        "order": [
+          {
+            "name": "混双",
+            "kind": "doubles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "女单",
+            "kind": "singles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "男单",
+            "kind": "singles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "女双",
+            "kind": "doubles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "男双",
+            "kind": "doubles",
+            "rule": "table-tennis-three-games"
+          }
+        ]
+      },
+      {
+        "id": "medals",
+        "draw": "mixed",
+        "name": "奖牌赛",
+        "kind": "knockout",
+        "mode": "first_to_eight_games",
+        "order": [
+          {
+            "name": "混双",
+            "kind": "doubles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "女单",
+            "kind": "singles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "男单",
+            "kind": "singles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "女双",
+            "kind": "doubles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "男双",
+            "kind": "doubles",
+            "rule": "table-tennis-three-games"
+          }
+        ]
+      },
+      {
+        "id": "place-5-8",
+        "draw": "mixed",
+        "name": "第 5–8 名排位赛",
+        "kind": "knockout",
+        "mode": "first_to_eight_games",
+        "order": [
+          {
+            "name": "混双",
+            "kind": "doubles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "女单",
+            "kind": "singles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "男单",
+            "kind": "singles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "女双",
+            "kind": "doubles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "男双",
+            "kind": "doubles",
+            "rule": "table-tennis-three-games"
+          }
+        ]
+      },
+      {
+        "id": "place-9-12",
+        "draw": "mixed",
+        "name": "第 9–12 名排位赛",
+        "kind": "knockout",
+        "mode": "first_to_eight_games",
+        "order": [
+          {
+            "name": "混双",
+            "kind": "doubles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "女单",
+            "kind": "singles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "男单",
+            "kind": "singles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "女双",
+            "kind": "doubles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "男双",
+            "kind": "doubles",
+            "rule": "table-tennis-three-games"
+          }
+        ]
+      },
+      {
+        "id": "place-13-16",
+        "draw": "mixed",
+        "name": "第 13–16 名排位赛",
+        "kind": "knockout",
+        "mode": "first_to_eight_games",
+        "order": [
+          {
+            "name": "混双",
+            "kind": "doubles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "女单",
+            "kind": "singles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "男单",
+            "kind": "singles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "女双",
+            "kind": "doubles",
+            "rule": "table-tennis-three-games"
+          },
+          {
+            "name": "男双",
+            "kind": "doubles",
+            "rule": "table-tennis-three-games"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "id": "gp01",
+        "stage": "groups",
+        "name": "第 1 组",
+        "teams": [
+          "bra",
+          "chn",
+          "cro",
+          "fra",
+          "gbr",
+          "hkg",
+          "ind",
+          "kor",
+          "sgp",
+          "swe"
+        ]
+      },
+      {
+        "id": "gp02",
+        "stage": "groups",
+        "name": "第 2 组",
+        "teams": [
+          "aus",
+          "egy",
+          "ger",
+          "jpn",
+          "pol",
+          "rou",
+          "rus",
+          "svk",
+          "tpe",
+          "usa"
+        ]
+      }
+    ],
+    "ties": [
+      {
+        "id": "gp01-01",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "chn"
+          },
+          {
+            "team": "bra"
+          }
+        ],
+        "scheduled_at": "2026-11-29T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "chn",
+            "bra"
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        },
+        "order": [
+          1,
+          3,
+          2,
+          5,
+          4
+        ],
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-135049",
+                "ittf-137237"
+              ],
+              [
+                "ittf-133478",
+                "ittf-123031"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                13
+              ],
+              [
+                11,
+                4
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-121558"
+              ],
+              [
+                "ittf-144891"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                4
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-131163"
+              ],
+              [
+                "ittf-136420"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                3
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                11,
+                4
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gp02-04",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "aus"
+          },
+          {
+            "team": "usa"
+          }
+        ],
+        "scheduled_at": "2026-11-29T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "aus",
+            "usa"
+          ],
+          "score": [
+            7,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-02",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "egy"
+          },
+          {
+            "team": "pol"
+          }
+        ],
+        "scheduled_at": "2026-11-29T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "egy",
+            "pol"
+          ],
+          "score": [
+            1,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-03",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "ger"
+          },
+          {
+            "team": "svk"
+          }
+        ],
+        "scheduled_at": "2026-11-29T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "ger",
+            "svk"
+          ],
+          "score": [
+            8,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-06",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "hkg"
+          },
+          {
+            "team": "swe"
+          }
+        ],
+        "scheduled_at": "2026-11-29T13:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "hkg",
+            "swe"
+          ],
+          "score": [
+            8,
+            6
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-01",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "jpn"
+          },
+          {
+            "team": "rus"
+          }
+        ],
+        "scheduled_at": "2026-11-29T13:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "jpn",
+            "rus"
+          ],
+          "score": [
+            8,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-07",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "fra"
+          },
+          {
+            "team": "sgp"
+          }
+        ],
+        "scheduled_at": "2026-11-29T13:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "fra",
+            "sgp"
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-08",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "kor"
+          },
+          {
+            "team": "cro"
+          }
+        ],
+        "scheduled_at": "2026-11-29T13:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "kor",
+            "cro"
+          ],
+          "score": [
+            8,
+            6
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-07",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "tpe"
+          },
+          {
+            "team": "usa"
+          }
+        ],
+        "scheduled_at": "2026-11-29T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "tpe",
+            "usa"
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-06",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "egy"
+          },
+          {
+            "team": "aus"
+          }
+        ],
+        "scheduled_at": "2026-11-29T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "egy",
+            "aus"
+          ],
+          "score": [
+            5,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-08",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "ger"
+          },
+          {
+            "team": "pol"
+          }
+        ],
+        "scheduled_at": "2026-11-29T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "ger",
+            "pol"
+          ],
+          "score": [
+            8,
+            5
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-09",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "bra"
+          },
+          {
+            "team": "gbr"
+          }
+        ],
+        "scheduled_at": "2026-11-29T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "bra",
+            "gbr"
+          ],
+          "score": [
+            4,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-10",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "chn"
+          },
+          {
+            "team": "ind"
+          }
+        ],
+        "scheduled_at": "2026-11-29T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "chn",
+            "ind"
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-131163",
+                "ittf-121558"
+              ],
+              [
+                "ittf-131395",
+                "ittf-131879"
+              ]
+            ],
+            "games": [
+              [
+                12,
+                10
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                10,
+                12
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-121411"
+              ],
+              [
+                "ittf-137850"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-137237"
+              ],
+              [
+                "ittf-123682"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                2
+              ],
+              [
+                11,
+                4
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gp02-10",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "jpn"
+          },
+          {
+            "team": "rou"
+          }
+        ],
+        "scheduled_at": "2026-11-29T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "jpn",
+            "rou"
+          ],
+          "score": [
+            8,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-09",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "rus"
+          },
+          {
+            "team": "svk"
+          }
+        ],
+        "scheduled_at": "2026-11-29T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "rus",
+            "svk"
+          ],
+          "score": [
+            8,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-02",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "hkg"
+          },
+          {
+            "team": "cro"
+          }
+        ],
+        "scheduled_at": "2026-11-29T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "hkg",
+            "cro"
+          ],
+          "score": [
+            8,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-03",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "kor"
+          },
+          {
+            "team": "gbr"
+          }
+        ],
+        "scheduled_at": "2026-11-30T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "kor",
+            "gbr"
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-04",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "swe"
+          },
+          {
+            "team": "sgp"
+          }
+        ],
+        "scheduled_at": "2026-11-30T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "swe",
+            "sgp"
+          ],
+          "score": [
+            8,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-13",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "ger"
+          },
+          {
+            "team": "aus"
+          }
+        ],
+        "scheduled_at": "2026-11-30T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "ger",
+            "aus"
+          ],
+          "score": [
+            8,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-24",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "tpe"
+          },
+          {
+            "team": "pol"
+          }
+        ],
+        "scheduled_at": "2026-11-30T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "tpe",
+            "pol"
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-05",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "fra"
+          },
+          {
+            "team": "ind"
+          }
+        ],
+        "scheduled_at": "2026-11-30T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "fra",
+            "ind"
+          ],
+          "score": [
+            8,
+            4
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-12",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "jpn"
+          },
+          {
+            "team": "egy"
+          }
+        ],
+        "scheduled_at": "2026-11-30T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "jpn",
+            "egy"
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-15",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "rou"
+          },
+          {
+            "team": "usa"
+          }
+        ],
+        "scheduled_at": "2026-11-30T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "rou",
+            "usa"
+          ],
+          "score": [
+            8,
+            4
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-11",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "bra"
+          },
+          {
+            "team": "cro"
+          }
+        ],
+        "scheduled_at": "2026-11-30T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "bra",
+            "cro"
+          ],
+          "score": [
+            1,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-12",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "chn"
+          },
+          {
+            "team": "hkg"
+          }
+        ],
+        "scheduled_at": "2026-11-30T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "chn",
+            "hkg"
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        },
+        "order": [
+          1,
+          3,
+          2,
+          5,
+          4
+        ],
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-135049",
+                "ittf-137237"
+              ],
+              [
+                "ittf-115543",
+                "ittf-133867"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                7
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-121558"
+              ],
+              [
+                "ittf-115545"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                2
+              ],
+              [
+                11,
+                4
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-131163"
+              ],
+              [
+                "ittf-206252"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                0
+              ],
+              [
+                11,
+                4
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gp02-14",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "tpe"
+          },
+          {
+            "team": "svk"
+          }
+        ],
+        "scheduled_at": "2026-11-30T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "tpe",
+            "svk"
+          ],
+          "score": [
+            8,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-13",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "kor"
+          },
+          {
+            "team": "swe"
+          }
+        ],
+        "scheduled_at": "2026-11-30T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "kor",
+            "swe"
+          ],
+          "score": [
+            8,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-11",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "rus"
+          },
+          {
+            "team": "pol"
+          }
+        ],
+        "scheduled_at": "2026-11-30T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "rus",
+            "pol"
+          ],
+          "score": [
+            8,
+            4
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-14",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "fra"
+          },
+          {
+            "team": "gbr"
+          }
+        ],
+        "scheduled_at": "2026-11-30T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "fra",
+            "gbr"
+          ],
+          "score": [
+            8,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-17",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "jpn"
+          },
+          {
+            "team": "ger"
+          }
+        ],
+        "scheduled_at": "2026-11-30T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "jpn",
+            "ger"
+          ],
+          "score": [
+            8,
+            4
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-15",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "ind"
+          },
+          {
+            "team": "sgp"
+          }
+        ],
+        "scheduled_at": "2026-11-30T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "ind",
+            "sgp"
+          ],
+          "score": [
+            8,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-18",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "egy"
+          },
+          {
+            "team": "rou"
+          }
+        ],
+        "scheduled_at": "2026-11-30T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "egy",
+            "rou"
+          ],
+          "score": [
+            5,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-20",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "tpe"
+          },
+          {
+            "team": "rus"
+          }
+        ],
+        "scheduled_at": "2026-12-01T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "tpe",
+            "rus"
+          ],
+          "score": [
+            7,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-16",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "aus"
+          },
+          {
+            "team": "pol"
+          }
+        ],
+        "scheduled_at": "2026-12-01T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "aus",
+            "pol"
+          ],
+          "score": [
+            4,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-16",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "swe"
+          },
+          {
+            "team": "cro"
+          }
+        ],
+        "scheduled_at": "2026-12-01T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "swe",
+            "cro"
+          ],
+          "score": [
+            3,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-19",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "usa"
+          },
+          {
+            "team": "svk"
+          }
+        ],
+        "scheduled_at": "2026-12-01T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "usa",
+            "svk"
+          ],
+          "score": [
+            3,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-17",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "chn"
+          },
+          {
+            "team": "kor"
+          }
+        ],
+        "scheduled_at": "2026-12-01T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "chn",
+            "kor"
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        },
+        "order": [
+          1,
+          3,
+          2,
+          5,
+          4
+        ],
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-131163",
+                "ittf-121558"
+              ],
+              [
+                "ittf-133814",
+                "ittf-116820"
+              ]
+            ],
+            "games": [
+              [
+                14,
+                12
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-137237"
+              ],
+              [
+                "ittf-135367"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                9,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-121411"
+              ],
+              [
+                "ittf-123977"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gp01-18",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "hkg"
+          },
+          {
+            "team": "ind"
+          }
+        ],
+        "scheduled_at": "2026-12-01T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "hkg",
+            "ind"
+          ],
+          "score": [
+            8,
+            4
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-19",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "sgp"
+          },
+          {
+            "team": "gbr"
+          }
+        ],
+        "scheduled_at": "2026-12-01T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "sgp",
+            "gbr"
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-23",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "ger"
+          },
+          {
+            "team": "rou"
+          }
+        ],
+        "scheduled_at": "2026-12-01T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "ger",
+            "rou"
+          ],
+          "score": [
+            8,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-20",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "fra"
+          },
+          {
+            "team": "bra"
+          }
+        ],
+        "scheduled_at": "2026-12-01T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "fra",
+            "bra"
+          ],
+          "score": [
+            8,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-21",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "jpn"
+          },
+          {
+            "team": "svk"
+          }
+        ],
+        "scheduled_at": "2026-12-01T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "jpn",
+            "svk"
+          ],
+          "score": [
+            8,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-25",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "rus"
+          },
+          {
+            "team": "aus"
+          }
+        ],
+        "scheduled_at": "2026-12-01T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "rus",
+            "aus"
+          ],
+          "score": [
+            8,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-22",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "egy"
+          },
+          {
+            "team": "usa"
+          }
+        ],
+        "scheduled_at": "2026-12-01T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "egy",
+            "usa"
+          ],
+          "score": [
+            1,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-21",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "chn"
+          },
+          {
+            "team": "gbr"
+          }
+        ],
+        "scheduled_at": "2026-12-01T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "chn",
+            "gbr"
+          ],
+          "score": [
+            8,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        },
+        "order": [
+          1,
+          3,
+          2,
+          5,
+          4
+        ],
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-132132",
+                "ittf-137238"
+              ],
+              [
+                "ittf-113587",
+                "ittf-114718"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                3
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-137237"
+              ],
+              [
+                "ittf-121684"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                2
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-135049"
+              ],
+              [
+                "ittf-115430"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                7
+              ],
+              [
+                12,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gp01-22",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "hkg"
+          },
+          {
+            "team": "sgp"
+          }
+        ],
+        "scheduled_at": "2026-12-01T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "hkg",
+            "sgp"
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-23",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "kor"
+          },
+          {
+            "team": "ind"
+          }
+        ],
+        "scheduled_at": "2026-12-01T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "kor",
+            "ind"
+          ],
+          "score": [
+            8,
+            5
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-05",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "tpe"
+          },
+          {
+            "team": "rou"
+          }
+        ],
+        "scheduled_at": "2026-12-01T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "tpe",
+            "rou"
+          ],
+          "score": [
+            8,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-24",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "fra"
+          },
+          {
+            "team": "cro"
+          }
+        ],
+        "scheduled_at": "2026-12-02T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "fra",
+            "cro"
+          ],
+          "score": [
+            8,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-30",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "pol"
+          },
+          {
+            "team": "svk"
+          }
+        ],
+        "scheduled_at": "2026-12-02T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "pol",
+            "svk"
+          ],
+          "score": [
+            6,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-25",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "bra"
+          },
+          {
+            "team": "swe"
+          }
+        ],
+        "scheduled_at": "2026-12-02T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "bra",
+            "swe"
+          ],
+          "score": [
+            1,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-26",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "ger"
+          },
+          {
+            "team": "usa"
+          }
+        ],
+        "scheduled_at": "2026-12-02T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "ger",
+            "usa"
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-26",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "kor"
+          },
+          {
+            "team": "sgp"
+          }
+        ],
+        "scheduled_at": "2026-12-02T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "kor",
+            "sgp"
+          ],
+          "score": [
+            8,
+            6
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-27",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "jpn"
+          },
+          {
+            "team": "tpe"
+          }
+        ],
+        "scheduled_at": "2026-12-02T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "jpn",
+            "tpe"
+          ],
+          "score": [
+            8,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-28",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "egy"
+          },
+          {
+            "team": "rus"
+          }
+        ],
+        "scheduled_at": "2026-12-02T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "egy",
+            "rus"
+          ],
+          "score": [
+            1,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-29",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "rou"
+          },
+          {
+            "team": "aus"
+          }
+        ],
+        "scheduled_at": "2026-12-02T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "rou",
+            "aus"
+          ],
+          "score": [
+            8,
+            4
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-27",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "chn"
+          },
+          {
+            "team": "fra"
+          }
+        ],
+        "scheduled_at": "2026-12-02T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "chn",
+            "fra"
+          ],
+          "score": [
+            8,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-135049",
+                "ittf-137237"
+              ],
+              [
+                "ittf-135501",
+                "ittf-132992"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                13,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-131163"
+              ],
+              [
+                "ittf-131100"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                1
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                3
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-121558"
+              ],
+              [
+                "ittf-135977"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                9,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-135049",
+                "ittf-121411"
+              ],
+              [
+                "ittf-137894",
+                "ittf-131100"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gp01-28",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "hkg"
+          },
+          {
+            "team": "bra"
+          }
+        ],
+        "scheduled_at": "2026-12-02T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "hkg",
+            "bra"
+          ],
+          "score": [
+            8,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-29",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "ind"
+          },
+          {
+            "team": "swe"
+          }
+        ],
+        "scheduled_at": "2026-12-02T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "ind",
+            "swe"
+          ],
+          "score": [
+            8,
+            5
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-30",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "cro"
+          },
+          {
+            "team": "gbr"
+          }
+        ],
+        "scheduled_at": "2026-12-02T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "cro",
+            "gbr"
+          ],
+          "score": [
+            6,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-32",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "tpe"
+          },
+          {
+            "team": "aus"
+          }
+        ],
+        "scheduled_at": "2026-12-02T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "tpe",
+            "aus"
+          ],
+          "score": [
+            8,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-34",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "jpn"
+          },
+          {
+            "team": "pol"
+          }
+        ],
+        "scheduled_at": "2026-12-02T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "jpn",
+            "pol"
+          ],
+          "score": [
+            8,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-33",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "rou"
+          },
+          {
+            "team": "svk"
+          }
+        ],
+        "scheduled_at": "2026-12-02T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "rou",
+            "svk"
+          ],
+          "score": [
+            8,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-35",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "rus"
+          },
+          {
+            "team": "usa"
+          }
+        ],
+        "scheduled_at": "2026-12-02T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "rus",
+            "usa"
+          ],
+          "score": [
+            8,
+            5
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-31",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "kor"
+          },
+          {
+            "team": "hkg"
+          }
+        ],
+        "scheduled_at": "2026-12-03T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "kor",
+            "hkg"
+          ],
+          "score": [
+            8,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-32",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "fra"
+          },
+          {
+            "team": "swe"
+          }
+        ],
+        "scheduled_at": "2026-12-03T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "fra",
+            "swe"
+          ],
+          "score": [
+            8,
+            7
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-31",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "ger"
+          },
+          {
+            "team": "egy"
+          }
+        ],
+        "scheduled_at": "2026-12-03T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "ger",
+            "egy"
+          ],
+          "score": [
+            8,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-33",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "ind"
+          },
+          {
+            "team": "gbr"
+          }
+        ],
+        "scheduled_at": "2026-12-03T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "ind",
+            "gbr"
+          ],
+          "score": [
+            3,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-34",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "chn"
+          },
+          {
+            "team": "cro"
+          }
+        ],
+        "scheduled_at": "2026-12-03T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "chn",
+            "cro"
+          ],
+          "score": [
+            8,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        },
+        "order": [
+          1,
+          3,
+          2,
+          5,
+          4
+        ],
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-135049",
+                "ittf-137237"
+              ],
+              [
+                "ittf-134345",
+                "ittf-116532"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                3
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-137238"
+              ],
+              [
+                "ittf-122982"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                12,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-121411"
+              ],
+              [
+                "ittf-132756"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                14,
+                12
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "ittf-results"
+              ],
+              "verified_at": "2026-12-03T15:12:02+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "gp02-37",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "aus"
+          },
+          {
+            "team": "svk"
+          }
+        ],
+        "scheduled_at": "2026-12-03T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "aus",
+            "svk"
+          ],
+          "score": [
+            5,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-35",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "bra"
+          },
+          {
+            "team": "sgp"
+          }
+        ],
+        "scheduled_at": "2026-12-03T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3,
+        "official_result": {
+          "result_for": [
+            "bra",
+            "sgp"
+          ],
+          "score": [
+            1,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp02-39",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "rou"
+          },
+          {
+            "team": "pol"
+          }
+        ],
+        "scheduled_at": "2026-12-03T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4,
+        "official_result": {
+          "result_for": [
+            "rou",
+            "pol"
+          ],
+          "score": [
+            8,
+            5
+          ],
+          "verification": {
+            "source_ids": [
+              "ittf-results"
+            ],
+            "verified_at": "2026-12-03T15:12:02+08:00"
+          }
+        }
+      },
+      {
+        "id": "gp01-36",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "fra"
+          },
+          {
+            "team": "hkg"
+          }
+        ],
+        "scheduled_at": "2026-12-03T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1
+      },
+      {
+        "id": "gp02-40",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "ger"
+          },
+          {
+            "team": "rus"
+          }
+        ],
+        "scheduled_at": "2026-12-03T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2
+      },
+      {
+        "id": "gp01-37",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "swe"
+          },
+          {
+            "team": "gbr"
+          }
+        ],
+        "scheduled_at": "2026-12-03T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3
+      },
+      {
+        "id": "gp02-36",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "tpe"
+          },
+          {
+            "team": "egy"
+          }
+        ],
+        "scheduled_at": "2026-12-03T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4
+      },
+      {
+        "id": "gp01-38",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "chn"
+          },
+          {
+            "team": "sgp"
+          }
+        ],
+        "scheduled_at": "2026-12-03T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 1
+      },
+      {
+        "id": "gp02-38",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "jpn"
+          },
+          {
+            "team": "usa"
+          }
+        ],
+        "scheduled_at": "2026-12-03T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 2
+      },
+      {
+        "id": "gp01-39",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "ind"
+          },
+          {
+            "team": "cro"
+          }
+        ],
+        "scheduled_at": "2026-12-03T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 3
+      },
+      {
+        "id": "gp01-40",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "kor"
+          },
+          {
+            "team": "bra"
+          }
+        ],
+        "scheduled_at": "2026-12-03T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        },
+        "court": 4
+      },
+      {
+        "id": "gp01-41",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "hkg"
+          },
+          {
+            "team": "gbr"
+          }
+        ],
+        "scheduled_at": "2026-12-04T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "gp02-41",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "egy"
+          },
+          {
+            "team": "svk"
+          }
+        ],
+        "scheduled_at": "2026-12-04T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "gp02-43",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "rou"
+          },
+          {
+            "team": "rus"
+          }
+        ],
+        "scheduled_at": "2026-12-04T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "gp01-42",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "chn"
+          },
+          {
+            "team": "swe"
+          }
+        ],
+        "scheduled_at": "2026-12-04T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "gp01-43",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "ind"
+          },
+          {
+            "team": "bra"
+          }
+        ],
+        "scheduled_at": "2026-12-04T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "gp02-44",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "usa"
+          },
+          {
+            "team": "pol"
+          }
+        ],
+        "scheduled_at": "2026-12-04T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "gp01-44",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "sgp"
+          },
+          {
+            "team": "cro"
+          }
+        ],
+        "scheduled_at": "2026-12-04T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "gp02-42",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "jpn"
+          },
+          {
+            "team": "aus"
+          }
+        ],
+        "scheduled_at": "2026-12-04T17:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "gp01-45",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp01",
+        "slots": [
+          {
+            "team": "kor"
+          },
+          {
+            "team": "fra"
+          }
+        ],
+        "scheduled_at": "2026-12-04T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "gp02-45",
+        "stage": "groups",
+        "round": "小组赛",
+        "group": "gp02",
+        "slots": [
+          {
+            "team": "ger"
+          },
+          {
+            "team": "tpe"
+          }
+        ],
+        "scheduled_at": "2026-12-04T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-results"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "medals-first",
+        "stage": "medals",
+        "round": "半决赛",
+        "slots": [
+          {
+            "tbd": "第1组第 1 或第 2 名"
+          },
+          {
+            "tbd": "第2组第 1 或第 2 名"
+          }
+        ],
+        "scheduled_at": "2026-12-05T11:30:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-schedule"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "medals-second",
+        "stage": "medals",
+        "round": "半决赛",
+        "slots": [
+          {
+            "tbd": "第1组第 1 或第 2 名"
+          },
+          {
+            "tbd": "第2组第 1 或第 2 名"
+          }
+        ],
+        "scheduled_at": "2026-12-05T18:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-schedule"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "medals-winners",
+        "stage": "medals",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "medals-first"
+          },
+          {
+            "winner": "medals-second"
+          }
+        ],
+        "scheduled_at": "2026-12-06T20:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-schedule"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "medals-losers",
+        "stage": "medals",
+        "round": "季军赛",
+        "slots": [
+          {
+            "loser": "medals-first"
+          },
+          {
+            "loser": "medals-second"
+          }
+        ],
+        "scheduled_at": "2026-12-06T13:30:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-schedule"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "place-5-8-first",
+        "stage": "place-5-8",
+        "round": "第 5–8 名排位赛首轮",
+        "slots": [
+          {
+            "tbd": "第1组第 3 或第 4 名"
+          },
+          {
+            "tbd": "第2组第 3 或第 4 名"
+          }
+        ],
+        "scheduled_at": "2026-12-05T09:30:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-schedule"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "place-5-8-second",
+        "stage": "place-5-8",
+        "round": "第 5–8 名排位赛首轮",
+        "slots": [
+          {
+            "tbd": "第1组第 3 或第 4 名"
+          },
+          {
+            "tbd": "第2组第 3 或第 4 名"
+          }
+        ],
+        "scheduled_at": "2026-12-05T14:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-schedule"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "place-5-8-winners",
+        "stage": "place-5-8",
+        "round": "第 5–6 名排位赛",
+        "slots": [
+          {
+            "winner": "place-5-8-first"
+          },
+          {
+            "winner": "place-5-8-second"
+          }
+        ],
+        "scheduled_at": "2026-12-06T11:30:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-schedule"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "place-5-8-losers",
+        "stage": "place-5-8",
+        "round": "第 7–8 名排位赛",
+        "slots": [
+          {
+            "loser": "place-5-8-first"
+          },
+          {
+            "loser": "place-5-8-second"
+          }
+        ],
+        "scheduled_at": "2026-12-06T18:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-schedule"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "place-9-12-first",
+        "stage": "place-9-12",
+        "round": "第 9–12 名排位赛首轮",
+        "slots": [
+          {
+            "tbd": "第1组第 5 或第 6 名"
+          },
+          {
+            "tbd": "第2组第 5 或第 6 名"
+          }
+        ],
+        "scheduled_at": "2026-12-05T12:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-schedule"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "place-9-12-second",
+        "stage": "place-9-12",
+        "round": "第 9–12 名排位赛首轮",
+        "slots": [
+          {
+            "tbd": "第1组第 5 或第 6 名"
+          },
+          {
+            "tbd": "第2组第 5 或第 6 名"
+          }
+        ],
+        "scheduled_at": "2026-12-05T12:00:00+08:00",
+        "court": 3,
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-schedule"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "place-9-12-winners",
+        "stage": "place-9-12",
+        "round": "第 9–10 名排位赛",
+        "slots": [
+          {
+            "winner": "place-9-12-first"
+          },
+          {
+            "winner": "place-9-12-second"
+          }
+        ],
+        "scheduled_at": "2026-12-06T09:30:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-schedule"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "place-9-12-losers",
+        "stage": "place-9-12",
+        "round": "第 11–12 名排位赛",
+        "slots": [
+          {
+            "loser": "place-9-12-first"
+          },
+          {
+            "loser": "place-9-12-second"
+          }
+        ],
+        "scheduled_at": "2026-12-05T20:30:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-schedule"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "place-13-16-first",
+        "stage": "place-13-16",
+        "round": "第 13–16 名排位赛首轮",
+        "slots": [
+          {
+            "tbd": "第1组第 7 或第 8 名"
+          },
+          {
+            "tbd": "第2组第 7 或第 8 名"
+          }
+        ],
+        "scheduled_at": "2026-12-05T09:30:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-schedule"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "place-13-16-second",
+        "stage": "place-13-16",
+        "round": "第 13–16 名排位赛首轮",
+        "slots": [
+          {
+            "tbd": "第1组第 7 或第 8 名"
+          },
+          {
+            "tbd": "第2组第 7 或第 8 名"
+          }
+        ],
+        "scheduled_at": "2026-12-05T09:30:00+08:00",
+        "court": 3,
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-schedule"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "place-13-16-winners",
+        "stage": "place-13-16",
+        "round": "第 13–14 名排位赛",
+        "slots": [
+          {
+            "winner": "place-13-16-first"
+          },
+          {
+            "winner": "place-13-16-second"
+          }
+        ],
+        "scheduled_at": "2026-12-05T20:30:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-schedule"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      },
+      {
+        "id": "place-13-16-losers",
+        "stage": "place-13-16",
+        "round": "第 15–16 名排位赛",
+        "slots": [
+          {
+            "loser": "place-13-16-first"
+          },
+          {
+            "loser": "place-13-16-second"
+          }
+        ],
+        "scheduled_at": "2026-12-05T18:30:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "ittf-schedule"
+          ],
+          "verified_at": "2026-12-03T15:12:02+08:00"
+        }
+      }
+    ],
+    "layout": {
+      "medals": {
+        "rounds": [
+          [
+            "medals-first",
+            "medals-second"
+          ],
+          [
+            "medals-winners",
+            "medals-losers"
+          ]
+        ]
+      },
+      "place-5-8": {
+        "rounds": [
+          [
+            "place-5-8-first",
+            "place-5-8-second"
+          ],
+          [
+            "place-5-8-winners",
+            "place-5-8-losers"
+          ]
+        ]
+      },
+      "place-9-12": {
+        "rounds": [
+          [
+            "place-9-12-first",
+            "place-9-12-second"
+          ],
+          [
+            "place-9-12-winners",
+            "place-9-12-losers"
+          ]
+        ]
+      },
+      "place-13-16": {
+        "rounds": [
+          [
+            "place-13-16-first",
+            "place-13-16-second"
+          ],
+          [
+            "place-13-16-winners",
+            "place-13-16-losers"
+          ]
+        ]
+      }
+    }
+  }
+}
