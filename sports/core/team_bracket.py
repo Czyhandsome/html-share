@@ -16,6 +16,8 @@ MATCH_WINS = {'completed', 'retired', 'walkover'}
 MATCH_STARTED = MATCH_WINS | {'live'}
 FINAL_TIES = {'completed', 'walkover', 'bye'}
 POSITIONS = set(range(1, 6))
+GAMES_PER_MATCH = 3
+GAME_WIN_TARGET = 8
 
 
 def text(value):
@@ -100,14 +102,17 @@ class TeamCompiler:
             reference(stage.get('draw'), self.shared.draws, f'{ident} draw')
             require(text(stage.get('name')), f'{ident}: stage name required')
             require(stage.get('kind') in ('group', 'knockout'), f'{ident}: invalid stage kind')
-            require(stage.get('mode') in ('play_all', 'first_to_three'), f'{ident}: invalid tie mode')
+            require(stage.get('mode') in ('play_all', 'first_to_three', 'first_to_eight_games'),
+                    f'{ident}: invalid tie mode')
             order = stage.get('order')
             require(isinstance(order, list) and len(order) == 5, f'{ident}: five match positions required')
             for position in order:
                 fields(position, 'name kind rule', f'{ident} match position')
                 require(text(position.get('name')), f'{ident}: match position name required')
                 require(position.get('kind') in ('singles', 'doubles'), f'{ident}: invalid match discipline')
-                reference(position.get('rule'), self.shared.rules, f'{ident} match rule')
+                rule = reference(position.get('rule'), self.shared.rules, f'{ident} match rule')
+                if stage['mode'] == 'first_to_eight_games':
+                    require(rule['best_of'] == GAMES_PER_MATCH, f'{ident}: expected a three-game rule')
         memberships = set()
         for ident, group in self.groups.items():
             fields(group, 'id stage name teams standings', ident)
@@ -135,7 +140,8 @@ class TeamCompiler:
         group_pairs = set()
         for ident, tie in self.ties.items():
             fields(tie, 'id stage round group slots matches order scheduled_at schedule_verification '
-                        'official_result bye_verification completed_date blocker', ident)
+                        'court official_result bye_verification completed_date blocker', ident)
+            require('court' not in tie or integer(tie['court'], 1), f'{ident}: invalid court number')
             stage = reference(tie.get('stage'), self.stages, f'{ident} stage')
             require(text(tie.get('round')), f'{ident}: round name required')
             slots = tie.get('slots')
@@ -167,12 +173,16 @@ class TeamCompiler:
         kind, value = next(iter(slot.items()))
         if kind == 'team':
             return self.team_in_draw(value, stage['draw'], where)
-        if kind == 'winner':
+        if kind in ('winner', 'loser'):
             feeder = reference(value, self.ties, f'{where} feeder')
             source = self.stages[feeder['stage']]
             require(source['kind'] == 'knockout', f'{where}: use group_rank for group advancement')
             self.earlier_stage(source, stage, where, same=True)
-            return self.tie(value)['winner']
+            result = self.tie(value)
+            winner = result['winner']
+            if kind == 'winner' or winner is None:
+                return winner
+            return result['teams'][1 - result['teams'].index(winner)]
         if kind == 'group_rank':
             require(isinstance(value, list) and len(value) == 2, f'{where}: group_rank needs [group_id, rank]')
             group = reference(value[0], self.groups, f'{where} group')
@@ -192,10 +202,12 @@ class TeamCompiler:
             raise ValidationError(f'{where}: unknown slot selector {kind}')
         return None
 
-    def match(self, raw, position, discipline, teams, where):
+    def match(self, raw, position, discipline, teams, where, *, count_games):
         fields(raw, 'position lineup status games in_progress_game winner verification reason', where)
         status = raw.get('status', 'scheduled')
         require(status in MATCH_STARTED | {'scheduled'}, f'{where}: invalid match status')
+        if count_games:
+            require(status not in ('walkover', 'retired'), f'{where}: exceptional result needs an official team result')
         lineup = raw.get('lineup')
         if 'lineup' in raw or status in MATCH_STARTED:
             require(all(teams) and isinstance(lineup, list) and len(lineup) == 2, f'{where}: match requires lineup for both teams')
@@ -211,7 +223,8 @@ class TeamCompiler:
         target = rule['best_of'] // 2 + 1
         score = [0, 0]
         for game in games:
-            require(max(score) < target, f'{where}: game after individual match clinched')
+            can_play = sum(score) < GAMES_PER_MATCH if count_games else max(score) < target
+            require(can_play, f'{where}: game after individual match clinched')
             try:
                 score[game_winner(game, rule)] += 1
             except ValidationError as exc:
@@ -220,11 +233,16 @@ class TeamCompiler:
         require('winner' not in raw or (integer(declared) and declared < 2), f'{where}: winner must be side 0 or 1')
         winner = None
         if status == 'completed':
-            require(max(score) == target, f'{where}: incomplete individual match score')
-            winner = score.index(target)
+            if count_games:
+                require(bool(games), f'{where}: completed individual match needs games')
+                winner = None if score[0] == score[1] else int(score[1] > score[0])
+            else:
+                require(max(score) == target, f'{where}: incomplete individual match score')
+                winner = score.index(target)
             require(declared is None or winner == declared, f'{where}: declared winner contradicts individual score')
         else:
-            require(max(score) < target, f'{where}: terminal score requires completed match')
+            unfinished = sum(score) < GAMES_PER_MATCH if count_games else max(score) < target
+            require(unfinished, f'{where}: terminal score requires completed match')
             if status in ('retired', 'walkover'):
                 require(declared is not None and text(raw.get('reason')), f'{where}: exceptional result requires winner and reason')
                 winner = declared
@@ -255,7 +273,9 @@ class TeamCompiler:
             require(integer(position, 1) and position in POSITIONS and position not in rows,
                     f'{ident}: invalid or duplicate match position')
             rows[position] = raw
-        return [self.match(rows.get(i, {}), i, stage['order'][entry - 1], teams, f'{ident} match {i}')
+        count_games = stage['mode'] == 'first_to_eight_games'
+        return [self.match(rows.get(i, {}), i, stage['order'][entry - 1], teams, f'{ident} match {i}',
+                           count_games=count_games)
                 for i, entry in enumerate(order, 1)]
 
     def official_score(self, result, teams, stage, matches, where):
@@ -265,19 +285,25 @@ class TeamCompiler:
         status = result.get('status', 'completed')
         require(status in ('completed', 'walkover'), f'{where}: invalid official result status')
         score = result.get('score')
+        count_games = stage['mode'] == 'first_to_eight_games'
+        max_score = GAME_WIN_TARGET if count_games else len(POSITIONS)
         if 'score' in result:
-            require(isinstance(score, list) and len(score) == 2 and all(integer(x) and x <= 5 for x in score)
+            require(isinstance(score, list) and len(score) == 2 and all(integer(x) and x <= max_score for x in score)
                     and score[0] != score[1], f'{where}: invalid official tie score')
         if status == 'walkover':
             winner = result.get('winner')
             require(integer(winner) and winner < 2 and text(result.get('reason')),
                     f'{where}: team walkover requires winner and reason')
             require(all(m['status'] == 'scheduled' for m in matches), f'{where}: team walkover cannot have played matches')
-            require(score is None or (sum(score) <= 5 and score[winner] >= 3 and score[1 - winner] == 0),
+            valid_score = score is None or (score[1 - winner] == 0 and
+                                           score[winner] >= (GAME_WIN_TARGET if count_games else 3))
+            require(valid_score,
                     f'{where}: official walkover score contradicts winner')
             return score, winner, status, 0
         require('winner' not in result and score is not None, f'{where}: completed official result requires a score')
         winner = int(score[1] > score[0])
+        if count_games:
+            return self.official_game_score(score, winner, matches, where)
         play_all = stage['mode'] == 'play_all'
         played = sum(score)
         require(played == 5 if play_all else score[winner] == 3 and score[1 - winner] < 3,
@@ -289,6 +315,54 @@ class TeamCompiler:
         require(any(sequence.count(0) == score[0] and (play_all or sequence[-1] == winner)
                     for sequence in product(*possibilities)), f'{where}: individual results contradict official tie score or clinch order')
         return score, winner, status, played
+
+    def official_game_score(self, score, winner, matches, where):
+        require(score[winner] == GAME_WIN_TARGET, f'{where}: official score contradicts stage rules')
+        played = (sum(score) + GAMES_PER_MATCH - 1) // GAMES_PER_MATCH
+        require(all(m['status'] == 'scheduled' for m in matches[played:]),
+                f'{where}: match recorded after tie clinched')
+        min_wins = max_wins = 0
+        for match in matches[:played]:
+            final = match['position'] == played
+            game_count = sum(score) - (played - 1) * GAMES_PER_MATCH if final else GAMES_PER_MATCH
+            require(match['status'] != 'live', f'{where}: official terminal tie cannot contain a live match')
+            if match['status'] == 'completed':
+                require(len(match['games']) == game_count, f'{where}: individual results contradict official tie score')
+                if final:
+                    last_game = match['games'][-1]
+                    require(last_game[winner] > last_game[1 - winner], f'{where}: invalid clinch order')
+                min_wins += match['score'][winner]
+                max_wins += match['score'][winner]
+            else:
+                min_wins += int(final)
+                max_wins += game_count
+        require(min_wins <= score[winner] <= max_wins,
+                f'{where}: individual results contradict official tie score or clinch order')
+        return score, winner, 'completed', played
+
+    def resolve_game_score(self, matches, where):
+        score = [0, 0]
+        unfinished = False
+        live = False
+        for match in matches:
+            if match['status'] == 'scheduled':
+                unfinished = True
+                continue
+            require(not unfinished, f'{where}: match recorded before the previous match finished')
+            live = True
+            for index, game in enumerate(match['games'], 1):
+                side = int(game[1] > game[0])
+                score[side] += 1
+                if score[side] == GAME_WIN_TARGET:
+                    require(index == len(match['games']) and match['status'] == 'completed' and
+                            all(m['status'] == 'scheduled' for m in matches[match['position']:]),
+                            f'{where}: play recorded after tie clinched or terminal match is not completed')
+                    return score, side, 'completed', match['position']
+            if match['status'] == 'completed':
+                require(len(match['games']) == GAMES_PER_MATCH, f'{where}: short match did not clinch the tie')
+            else:
+                unfinished = True
+        return (score if live else None), None, ('live' if live else 'scheduled'), None
 
     def resolve_score(self, tie, stage, teams, matches):
         ident = tie['id']
@@ -302,6 +376,8 @@ class TeamCompiler:
         require('bye_verification' not in tie, f'{ident}: bye verification needs a bye slot')
         if 'official_result' in tie:
             return self.official_score(tie['official_result'], teams, stage, matches, ident)
+        if stage['mode'] == 'first_to_eight_games':
+            return self.resolve_game_score(matches, ident)
         score = [0, 0]
         prefix = True
         for match in matches:
@@ -346,7 +422,7 @@ class TeamCompiler:
             for match in matches:
                 if match['position'] > played:
                     match['status'] = 'not_played'
-                elif match['winner'] is None:
+                elif match['status'] not in MATCH_WINS:
                     match['status'] = 'unverified'
                     summary_only = True
         result = {**raw, 'teams': teams, 'score': score, 'winner': teams[winner] if winner is not None else None,
@@ -367,7 +443,7 @@ class TeamCompiler:
         require(completed <= self.shared.snapshot.astimezone(zone).date(), f'{ident}: completion date is after snapshot')
         if status != 'bye':
             verified = ([raw['official_result']['verification']] if 'official_result' in raw else
-                        [match['verification'] for match in matches if match['winner'] is not None])
+                         [match['verification'] for match in matches if match['status'] in MATCH_WINS])
             latest = max(timestamp(item['verified_at']) for item in verified)
             require(completed <= latest.astimezone(zone).date(), f'{ident}: verified before completion date')
 
@@ -380,11 +456,11 @@ class TeamCompiler:
                 continue
             for slot, team in zip(tie['slots'], tie['teams']):
                 kind, value = next(iter(slot.items()))
-                if kind in ('winner', 'group_rank', 'qualified'):
+                if kind in ('winner', 'loser', 'group_rank', 'qualified'):
                     key = (kind, tuple(value) if kind == 'group_rank' else value)
                     require(key not in consumed, f'{tie["id"]}: duplicate advancement source {value!r}')
                     consumed.add(key)
-                if kind == 'winner' and self.ties[value]['stage'] == stage_id:
+                if kind in ('winner', 'loser') and self.ties[value]['stage'] == stage_id:
                     continue
                 if team is not None:
                     key = (stage_id, team)

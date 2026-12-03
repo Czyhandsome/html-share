@@ -45,9 +45,10 @@ def _team_row(team, assets, *, score=None, winner=False, show_score=True):
 
 
 def _slot_name(slot, ties, groups):
-    if 'winner' in slot:
-        feeder = ties[slot['winner']]
-        return f'{feeder["round"]}第 {feeder["number"]} 场胜者'
+    for kind, label in (('winner', '胜者'), ('loser', '负者')):
+        if kind in slot:
+            feeder = ties[slot[kind]]
+            return f'{feeder["round"]}第 {feeder["number"]} 场{label}'
     if 'group_rank' in slot:
         group, rank = slot['group_rank']
         return f'{groups[group]["name"]}第 {rank} 名'
@@ -97,12 +98,12 @@ def _link_to(target, label, **data):
     return f'<a href="#{target}"{attrs}>{escape(label)}</a>'
 
 
-def _winner_link(source, destination, slot, direction, target, stages):
+def _result_link(source, destination, slot, direction, target, stages, kind):
     stage = stages[target['stage']]['name']
     round_name = target['round']
     scope = stage if stage == round_name else f'{stage} · {round_name}'
     label = f'{scope} · 第 {target["number"]} 场'
-    return _link_to(target['dom'], label, origin_kind='winner', direction=direction,
+    return _link_to(target['dom'], label, origin_kind=kind, direction=direction,
                     advance_from=source, advance_to=destination, advance_slot=slot)
 
 
@@ -112,13 +113,16 @@ def _advancement(ties, stages, groups, qualifications, drawn):
         ident = tie['id']
         for index, slot in enumerate(tie['slots']):
             side = ('上方签位', '下方签位')[index]
-            if 'winner' in slot:
-                feeder = slot['winner']
+            kind, value = next(iter(slot.items()))
+            if kind in ('winner', 'loser'):
+                feeder = value
                 if (feeder, ident, index) not in drawn:
-                    source = _winner_link(feeder, ident, index, 'source', ties[feeder], stages)
-                    destination = _winner_link(feeder, ident, index, 'destination', tie, stages)
-                    links[ident].append(f'<li>{side}来源 · {source}</li>')
-                    links[feeder].append(f'<li>胜者进入{side} · {destination}</li>')
+                    source = _result_link(feeder, ident, index, 'source', ties[feeder], stages, kind)
+                    destination = _result_link(feeder, ident, index, 'destination', tie, stages, kind)
+                    label = '胜者' if kind == 'winner' else '负者'
+                    outcome = '负者 · ' if kind == 'loser' else ''
+                    links[ident].append(f'<li>{side}来源 · {outcome}{source}</li>')
+                    links[feeder].append(f'<li>{label}进入{side} · {destination}</li>')
             elif 'group_rank' in slot:
                 group_id, rank = slot['group_rank']
                 group = groups[group_id]
@@ -135,7 +139,8 @@ def _advancement(ties, stages, groups, qualifications, drawn):
 
 
 def _tie_details(tie, pairing, roster, groups, qualifications, sources, zone, venue_zone, advancement):
-    parts = [f'<p class="tie-result">{_tie_status(tie)} · <strong>{_score(tie["score"])}</strong></p>']
+    unit = ' 局' if tie.get('count_games') and tie['score'] is not None else ''
+    parts = [f'<p class="tie-result">{_tie_status(tie)} · <strong>{_score(tie["score"])}{unit}</strong></p>']
     if tie.get('blocker'):
         parts.append(f'<p class="partial">{escape(tie["blocker"])}</p>')
     if tie.get('completed_date'):
@@ -150,6 +155,8 @@ def _tie_details(tie, pairing, roster, groups, qualifications, sources, zone, ve
         display = instant.astimezone(zone).strftime('%m/%d %H:%M %Z')
         venue = instant.astimezone(venue_zone).strftime('%m/%d %H:%M %Z')
         parts.append(f'<p>计划开赛 <time datetime="{escape(tie["scheduled_at"])}">{display}</time> · 当地 {venue}</p>')
+    if 'court' in tie:
+        parts.append(f'<p>{tie["court"]} 号台</p>')
     official = tie.get('official_result') or {}
     if official.get('reason'):
         parts.append(f'<p>{escape(official["reason"])}</p>')
@@ -199,6 +206,8 @@ def _tie_card(tie, teams, ties, groups, assets, zone):
     time_text = tie.get('completed_date', '')[5:].replace('-', '/')
     if not time_text and time:
         time_text = datetime.fromisoformat(time).astimezone(zone).strftime('%m/%d %H:%M')
+    if 'court' in tie:
+        time_text = ' · '.join(filter(None, (time_text, f'{tie["court"]} 号台')))
     position = ''
     if 'box' in tie:
         x, y, width, _ = tie['box']
@@ -293,7 +302,8 @@ def render_team(model):
     by_stage, by_group = defaultdict(list), defaultdict(list)
     for index, raw in enumerate(model['ties']):
         batch = by_stage[raw['stage']]
-        tie = dict(raw, dom=f'tie-{index}', number=len(batch) + 1)
+        count_games = stages[raw['stage']]['mode'] == 'first_to_eight_games'
+        tie = dict(raw, dom=f'tie-{index}', number=len(batch) + 1, count_games=count_games)
         ties[tie['id']] = tie
         batch.append(tie)
         if tie.get('group'):

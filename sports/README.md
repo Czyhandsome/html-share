@@ -65,9 +65,10 @@ python -m sports.core.team_bracket sports/core/examples/team-bracket.json -o /tm
 给 Dot 的录入规则如下。
 
 - `draws` 分男团、女团等项目。`teams` 中的 `team` 填本届代表队的登记编码。`players` 用稳定 ID 记录已核实队员，中文名按上文规范核对。只知道团体赛果时，名单可先用空数组，待官方阵容可查时补录。
-- `stages` 按晋级依赖排列，分别填小组或淘汰阶段。`order` 声明五个出场位置的名称、单双打和计分规则。`play_all` 要打满五场，`first_to_three` 打到一方三胜。实际出场顺序和阶段默认不同的场次，用该场 `order` 填一个从 1 至 5 的排列，单场 `position` 仍是实际出场序号。
-- 小组对阵直接引用本组的 `team`。官方名次填 `groups[].standings`，包含完整队伍顺序和官方来源，供 `group_rank` 引用。`qualifications` 记录跨组直通、抽签分配等官方决定，`stage` 填目标阶段。下游签位分别用 `qualified`、`group_rank` 或淘汰赛 `winner` 引用，未核定的位置用 `tbd`。同一晋级名额只占一个签位。
+- `stages` 按晋级依赖排列，分别填小组或淘汰阶段。`order` 声明五个出场位置的名称、单双打和计分规则。`play_all` 要打满五盘，`first_to_three` 打到一方赢三盘。`first_to_eight_games` 用于混团世界杯，每盘通常打满三局，一方累计赢八局时立即结束。实际出场顺序和阶段默认不同的场次，用该场 `order` 填一个从 1 至 5 的排列，单场 `position` 仍是实际出场序号。
+- 小组对阵直接引用本组的 `team`。官方名次填 `groups[].standings`，包含完整队伍顺序和官方来源，供 `group_rank` 引用。`qualifications` 记录跨组直通、抽签分配等官方决定，`stage` 填目标阶段。下游签位用 `qualified`、`group_rank`，或用淘汰赛 `winner`、`loser` 引用上一场。没有确定来源的位置用 `tbd`。每个来源的胜者和负者各只占一个签位，轮空没有负者。
 - 每场团体对阵的 `slots` 先确定双方顺序。`matches` 逐场填 `position`、对应双方队员 ID 的 `lineup`、状态和逐局 `games`。比分方向和 `slots` 一致。已结束的单场用官方来源或两家独立来源核验。伤退保留已完局，未完局填 `in_progress_game`。单场弃权填 `walkover`，提供胜方索引和原因。
+- 台号已经公布时，在对阵上填写正整数 `court`。混团世界杯终结盘只打了一局或两局时，按实际逐局比分填 `completed`，其余盘次留空。官方仅发布正常完赛总比分时，按双方八局制比分填写 `official_result`，有明细后再补录。
 - 只有官方团体终局时填 `official_result`，包括按上下顺序绑定的 `result_for`、`score` 和官方 `verification`。程序据此确认团体胜者，未补的明细显示待核实。后补单场必须与总比分及出场顺序相容。整队弃权使用 `official_result.status: walkover`，记录官方确认的胜方索引与原因，有官方判定比分时才填 `score`。轮空使用 `bye: true` 和 `bye_verification`。超过计划时间仍缺结果的对阵，用 `blocker` 说明原因。
 - 汤尤杯小组阶段用 `play_all`，淘汰阶段用 `first_to_three`。亚运羽毛球团体可直接建淘汰阶段。伦敦世乒赛按官方资料录入资格小组、附加赛、种子小组和正赛，团体对阵用 `first_to_three`，五个位置都是五局三胜的单打。跨组资格以官方名单为准。
 

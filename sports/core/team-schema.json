@@ -136,7 +136,7 @@
         "draw": {"$ref": "#/$defs/text"},
         "name": {"$ref": "#/$defs/text"},
         "kind": {"enum": ["group", "knockout"]},
-        "mode": {"enum": ["play_all", "first_to_three"]},
+        "mode": {"enum": ["play_all", "first_to_three", "first_to_eight_games"]},
         "order": {"type": "array", "minItems": 5, "maxItems": 5, "items": {"$ref": "#/$defs/position"}}
       }
     },
@@ -180,6 +180,7 @@
       "properties": {
         "team": {"$ref": "#/$defs/text"},
         "winner": {"$ref": "#/$defs/text"},
+        "loser": {"$ref": "#/$defs/text"},
         "group_rank": {
           "type": "array",
           "minItems": 2,
@@ -243,6 +244,7 @@
         },
         "matches": {"type": "array", "maxItems": 5, "items": {"$ref": "#/$defs/match"}},
         "scheduled_at": {"$ref": "#/$defs/timestamp"},
+        "court": {"type": "integer", "minimum": 1},
         "schedule_verification": {"$ref": "#/$defs/verification"},
         "completed_date": {"type": "string", "format": "date"},
         "official_result": {"$ref": "#/$defs/official_result"},
