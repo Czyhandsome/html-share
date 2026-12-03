@@ -306,6 +306,35 @@ async function checkConnectedBracket(page, groupFixture = false) {
     }
 }
 
+async function checkChengduTeamFilter(page) {
+    const group = page.locator('details[data-group=gp01]');
+    const otherGroup = page.locator('details[data-group=gp02]');
+    const china = group.getByRole('button', {name: '筛选中国的比赛', exact: true});
+    const singapore = group.getByRole('button', {name: '筛选新加坡的比赛'});
+    const visible = group.locator('.tie-card:visible');
+    await group.locator('summary').click();
+    await otherGroup.locator('summary').click();
+    assert.equal(await visible.count(), 45);
+    await china.click();
+    assert.equal(await china.getAttribute('aria-pressed'), 'true');
+    assert.equal(await visible.count(), 9);
+    assert.equal(await group.locator('.tie-card:is([data-team-a=chn], [data-team-b=chn]):visible').count(), 9);
+    assert.ok(await visible.filter({hasText: '新加坡'}).isVisible());
+    assert.equal(await otherGroup.locator('.tie-card:visible').count(), 45);
+    await singapore.press('Enter');
+    assert.equal(await china.getAttribute('aria-pressed'), 'false');
+    assert.equal(await singapore.getAttribute('aria-pressed'), 'true');
+    assert.equal(await visible.count(), 9);
+    assert.equal(await group.locator('.tie-card:is([data-team-a=sgp], [data-team-b=sgp]):visible').count(), 9);
+    assert.match(await group.locator('.group-filter-status').innerText(), /仅显示新加坡 · 9 场/);
+    await singapore.click();
+    assert.equal(await singapore.getAttribute('aria-pressed'), 'false');
+    assert.equal(await visible.count(), 45);
+    assert.equal(await group.locator('tbody tr').count(), 10);
+    await otherGroup.locator('summary').click();
+    await group.locator('summary').click();
+}
+
 async function checkTeamBracket(page, fixture = false) {
     const board = page.locator('#team-bracket');
     const tabs = board.getByRole('tab');
@@ -483,6 +512,11 @@ async function main() {
             const hasBracket = await page.locator('#wtt-data').count();
             const hasTeamBracket = await page.locator('#team-bracket').count();
             if (hasTeamBracket) await checkTeamBracket(page);
+            if (link.endsWith('/ittf-mixed-team-world-cup-chengdu-2026/index.html')) {
+                await checkChengduTeamFilter(page);
+                await page.setViewportSize(desktopViewport);
+                await checkChengduTeamFilter(page);
+            }
             if (connected || hasBracket) {
                 await checkConnectedBracket(page);
                 brackets++;
