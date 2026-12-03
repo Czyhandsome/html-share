@@ -1,5 +1,6 @@
 """Coverage for individual scores, team results and official advancement."""
 
+from collections import Counter
 from copy import deepcopy
 from pathlib import Path
 import shutil
@@ -8,7 +9,7 @@ import unittest
 
 from sports.build import INDEX, build
 from sports.core.bracketkit import ValidationError, load
-from sports.core.team_board import render_team
+from sports.core.team_board import _provisional_ranks, render_team
 from sports.core.team_bracket import compile_team_record
 
 
@@ -53,6 +54,38 @@ class TeamBracketTests(unittest.TestCase):
         self.assertTrue(final['summary_only'])
         self.assertEqual([row['status'] for row in final['matches']], ['unverified'] * 4 + ['not_played'])
         self.assertTrue(all(row['games'] == [] for row in final['matches']))
+
+    def test_group_table_uses_confirmed_results_and_official_order(self):
+        model = compile_team_record(self.record)
+        group = by_id(model['groups'])['uber-a']
+        group['standings']['order'].reverse()
+        html = render_team(model)
+        table = html.split('data-group="uber-a"', 1)[1].split('</table>', 1)[0]
+        self.assertIn('官方排名', table)
+        self.assertIn('>战绩</th>', table)
+        self.assertLess(table.index('0 胜 1 负'), table.index('1 胜 0 负'))
+
+        del group['standings']
+        table = render_team(model).split('data-group="uber-a"', 1)[1].split('</table>', 1)[0]
+        self.assertIn('按已确认赛果暂排', table)
+        self.assertLess(table.index('1 胜 0 负'), table.index('0 胜 1 负'))
+
+    def test_provisional_ranks_compare_record_then_head_to_head(self):
+        teams = ['a', 'b', 'c', 'd']
+        wins = Counter(a=2, b=2, c=2, d=3)
+        losses = Counter(a=1, b=1, c=2, d=1)
+        meetings = {frozenset(('a', 'b')): 'b'}
+        self.assertEqual(_provisional_ranks(teams, wins, losses, meetings),
+                         [(1, 'd'), (2, 'b'), (3, 'a'), (4, 'c')])
+
+    def test_provisional_ranks_keep_a_circular_or_unfinished_tie(self):
+        teams = ['a', 'b', 'c']
+        results = Counter(a=1, b=1, c=1)
+        meetings = {frozenset(('a', 'b')): 'a', frozenset(('b', 'c')): 'b'}
+        for remaining_result in ({}, {frozenset(('c', 'a')): 'c'}):
+            with self.subTest(remaining_result=remaining_result):
+                self.assertEqual(_provisional_ranks(teams, results, results, meetings | remaining_result),
+                                 [(1, 'a'), (1, 'b'), (1, 'c')])
 
     def test_asian_team_final_resolves_from_verified_aggregate(self):
         ties = self.compiled_ties()

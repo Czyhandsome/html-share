@@ -1,8 +1,9 @@
 """Render the compiled team bracket as a single offline HTML document."""
 
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import datetime
 from html import escape
+from itertools import combinations, groupby
 from zoneinfo import ZoneInfo
 import re
 
@@ -249,21 +250,61 @@ def _knockout(ties, cards, plan):
             f'{cards(by_id[ident] for column in plan["columns"] for ident in column["ids"])}</div></div></div>')
 
 
+def _provisional_ranks(team_ids, wins, losses, meetings):
+    by_record = defaultdict(list)
+    for ident in team_ids:
+        by_record[-wins[ident], losses[ident]].append(ident)
+
+    ranked = []
+    for record in sorted(by_record):
+        tied = by_record[record]
+        head_to_head = Counter(meetings.get(frozenset(pair)) for pair in combinations(tied, 2))
+        # Compare the tied teams only if they have all played each other.
+        if None in head_to_head:
+            head_to_head.clear()
+        ordered = sorted(tied, key=head_to_head.__getitem__, reverse=True)
+        for _, equal in groupby(ordered, key=head_to_head.__getitem__):
+            rank = len(ranked) + 1
+            ranked.extend((rank, ident) for ident in equal)
+    return ranked
+
+
 def _group(group, ties, cards, teams, sources, assets):
+    wins, losses, meetings = Counter(), Counter(), {}
+    for tie in ties:
+        winner = tie['winner']
+        if winner is not None:
+            first, second = tie['teams']
+            loser = second if winner == first else first
+            wins[winner] += 1
+            losses[loser] += 1
+            meetings[frozenset((first, second))] = winner
+
     standings = group.get('standings')
-    order = standings['order'] if standings else group['teams']
+    if standings:
+        positions = list(enumerate(standings['order'], 1))
+        label = '官方排名'
+    elif meetings:
+        positions = _provisional_ranks(group['teams'], wins, losses, meetings)
+        label = '按已确认赛果暂排'
+    else:
+        positions = [('—', ident) for ident in group['teams']]
+        label = '暂无已确认赛果'
+
     rows = ''.join(
-        f'<tr id="{group["dom"]}-rank-{rank}" tabindex="-1"><td>{rank if standings else "—"}</td>'
-        f'<td>{_team_row(teams[ident], assets, show_score=False)}</td></tr>'
-        for rank, ident in enumerate(order, 1)
+        f'<tr id="{group["dom"]}-rank-{index}" tabindex="-1"><td>{rank}</td>'
+        f'<td>{_team_row(teams[ident], assets, show_score=False)}</td>'
+        f'<td class="group-record">{wins[ident]} 胜 {losses[ident]} 负</td></tr>'
+        for index, (rank, ident) in enumerate(positions, 1)
     )
     ranking = _links(standings['verification'], sources) if standings else ''
-    label = '官方排名' if standings else '排名待核实'
+    heading = '名次' if standings else '暂列'
     return (f'<details class="group" data-group="{escape(group["id"])}">'
             f'<summary id="{group["dom"]}-summary">{escape(group["name"])}'
             f'<small>{label} · {len(ties)} 场</small></summary>'
-            f'<table aria-label="{escape(group["name"] + "排名")}"><thead><tr><th scope="col">名次</th>'
-            f'<th scope="col">代表队</th></tr></thead><tbody>{rows}</tbody></table>'
+            f'<table aria-label="{escape(group["name"] + "排名")}"><thead><tr><th scope="col">{heading}</th>'
+            f'<th scope="col">代表队</th><th scope="col" class="group-record">战绩</th>'
+            f'</tr></thead><tbody>{rows}</tbody></table>'
             f'<p class="evidence">{ranking}</p><div class="group-ties">{cards(ties)}</div></details>')
 
 
