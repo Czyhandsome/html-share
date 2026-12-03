@@ -315,6 +315,15 @@ async function checkChengduTeamFilter(page) {
     await group.locator('summary').click();
     await otherGroup.locator('summary').click();
     assert.equal(await visible.count(), 45);
+
+    const result = group.locator('[data-team-tie=gp01-34]');
+    const winner = result.locator('.player.winner');
+    assert.equal(await winner.locator('.name').innerText(), '中国');
+    assert.equal(await winner.evaluate(row => getComputedStyle(row).backgroundColor), 'rgb(226, 240, 230)');
+    assert.equal(await winner.evaluate(row => getComputedStyle(row, '::before').borderInlineStartWidth), '3px');
+    const opponent = result.locator('.player:not(.winner)');
+    assert.equal(await opponent.evaluate(row => getComputedStyle(row).backgroundColor), 'rgba(0, 0, 0, 0)');
+
     await china.click();
     assert.equal(await china.getAttribute('aria-pressed'), 'true');
     assert.equal(await visible.count(), 9);
