@@ -14,7 +14,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 成都国际乒联混合团体世界杯",
-      "snapshot_at": "2026-12-04T13:00:14+08:00",
+      "snapshot_at": "2026-12-04T13:29:28+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -612,6 +612,14 @@
           {
             "id": "ittf-131455",
             "name": "Nomin BAASAN"
+          },
+          {
+            "id": "ittf-131461",
+            "name": "Alma ROOSE"
+          },
+          {
+            "id": "ittf-116846",
+            "name": "Anders ERIKSSON"
           }
         ]
       },
@@ -7630,7 +7638,129 @@
           "verified_at": "2026-12-03T15:12:02+08:00"
         },
         "court": 1,
-        "blocker": "计划开赛时间已过，国际乒联尚无可核验的正式赛果。"
+        "official_result": {
+          "result_for": [
+            "chn",
+            "swe"
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "wtt-chengdu-official-cards"
+            ],
+            "verified_at": "2026-12-04T13:29:28+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-135049",
+                "ittf-137237"
+              ],
+              [
+                "ittf-131461",
+                "ittf-116846"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                11,
+                3
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-04T13:29:28+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-119533"
+              ],
+              [
+                "ittf-116853"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-04T13:29:28+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-131163"
+              ],
+              [
+                "ittf-120125"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                3
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-04T13:29:28+08:00"
+            }
+          }
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          5,
+          4
+        ]
       },
       {
         "id": "gp01-43",
