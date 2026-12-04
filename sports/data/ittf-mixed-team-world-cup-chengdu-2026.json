@@ -14,7 +14,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 成都国际乒联混合团体世界杯",
-      "snapshot_at": "2026-12-04T22:00:10+08:00",
+      "snapshot_at": "2026-12-04T22:30:12+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -740,6 +740,13 @@
         "kind": "official",
         "label": "新加坡乒协：国家队选手",
         "url": "https://www.stta.org.sg/national-team/national-players/"
+      },
+      {
+        "id": "wtt-chengdu-official-schedule",
+        "family": "ittf",
+        "kind": "official",
+        "label": "WTT 官方淘汰赛签位与赛程",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/websitecacheddata/3378/schedule/schedule.json"
       }
     ],
     "rules": {
@@ -8858,19 +8865,19 @@
         "round": "半决赛",
         "slots": [
           {
-            "tbd": "第1组第 1 或第 2 名"
+            "team": "kor"
           },
           {
-            "tbd": "第2组第 1 或第 2 名"
+            "team": "jpn"
           }
         ],
         "scheduled_at": "2026-12-05T11:30:00+08:00",
         "court": 1,
         "schedule_verification": {
           "source_ids": [
-            "ittf-schedule"
+            "wtt-chengdu-official-schedule"
           ],
-          "verified_at": "2026-12-03T15:12:02+08:00"
+          "verified_at": "2026-12-04T22:30:12+08:00"
         }
       },
       {
@@ -8879,19 +8886,19 @@
         "round": "半决赛",
         "slots": [
           {
-            "tbd": "第1组第 1 或第 2 名"
+            "team": "chn"
           },
           {
-            "tbd": "第2组第 1 或第 2 名"
+            "team": "ger"
           }
         ],
         "scheduled_at": "2026-12-05T18:00:00+08:00",
         "court": 1,
         "schedule_verification": {
           "source_ids": [
-            "ittf-schedule"
+            "wtt-chengdu-official-schedule"
           ],
-          "verified_at": "2026-12-03T15:12:02+08:00"
+          "verified_at": "2026-12-04T22:30:12+08:00"
         }
       },
       {
@@ -8942,19 +8949,19 @@
         "round": "第 5–8 名排位赛首轮",
         "slots": [
           {
-            "tbd": "第1组第 3 或第 4 名"
+            "team": "fra"
           },
           {
-            "tbd": "第2组第 3 或第 4 名"
+            "team": "tpe"
           }
         ],
-        "scheduled_at": "2026-12-05T09:30:00+08:00",
+        "scheduled_at": "2026-12-05T14:00:00+08:00",
         "court": 1,
         "schedule_verification": {
           "source_ids": [
-            "ittf-schedule"
+            "wtt-chengdu-official-schedule"
           ],
-          "verified_at": "2026-12-03T15:12:02+08:00"
+          "verified_at": "2026-12-04T22:30:12+08:00"
         }
       },
       {
@@ -8963,19 +8970,19 @@
         "round": "第 5–8 名排位赛首轮",
         "slots": [
           {
-            "tbd": "第1组第 3 或第 4 名"
+            "team": "hkg"
           },
           {
-            "tbd": "第2组第 3 或第 4 名"
+            "team": "rus"
           }
         ],
         "scheduled_at": "2026-12-05T14:00:00+08:00",
         "court": 2,
         "schedule_verification": {
           "source_ids": [
-            "ittf-schedule"
+            "wtt-chengdu-official-schedule"
           ],
-          "verified_at": "2026-12-03T15:12:02+08:00"
+          "verified_at": "2026-12-04T22:30:12+08:00"
         }
       },
       {
@@ -9026,19 +9033,19 @@
         "round": "第 9–12 名排位赛首轮",
         "slots": [
           {
-            "tbd": "第1组第 5 或第 6 名"
+            "team": "cro"
           },
           {
-            "tbd": "第2组第 5 或第 6 名"
+            "team": "rou"
           }
         ],
         "scheduled_at": "2026-12-05T12:00:00+08:00",
         "court": 2,
         "schedule_verification": {
           "source_ids": [
-            "ittf-schedule"
+            "wtt-chengdu-official-schedule"
           ],
-          "verified_at": "2026-12-03T15:12:02+08:00"
+          "verified_at": "2026-12-04T22:30:12+08:00"
         }
       },
       {
@@ -9047,19 +9054,19 @@
         "round": "第 9–12 名排位赛首轮",
         "slots": [
           {
-            "tbd": "第1组第 5 或第 6 名"
+            "team": "gbr"
           },
           {
-            "tbd": "第2组第 5 或第 6 名"
+            "team": "svk"
           }
         ],
         "scheduled_at": "2026-12-05T12:00:00+08:00",
         "court": 3,
         "schedule_verification": {
           "source_ids": [
-            "ittf-schedule"
+            "wtt-chengdu-official-schedule"
           ],
-          "verified_at": "2026-12-03T15:12:02+08:00"
+          "verified_at": "2026-12-04T22:30:12+08:00"
         }
       },
       {
@@ -9089,19 +9096,20 @@
         "round": "第 11–12 名排位赛",
         "slots": [
           {
-            "loser": "place-9-12-first"
+            "loser": "place-9-12-second"
           },
           {
-            "loser": "place-9-12-second"
+            "loser": "place-9-12-first"
           }
         ],
         "scheduled_at": "2026-12-05T20:30:00+08:00",
         "court": 1,
         "schedule_verification": {
           "source_ids": [
+            "wtt-chengdu-official-schedule",
             "ittf-schedule"
           ],
-          "verified_at": "2026-12-03T15:12:02+08:00"
+          "verified_at": "2026-12-04T22:30:12+08:00"
         }
       },
       {
@@ -9110,19 +9118,19 @@
         "round": "第 13–16 名排位赛首轮",
         "slots": [
           {
-            "tbd": "第1组第 7 或第 8 名"
+            "team": "ind"
           },
           {
-            "tbd": "第2组第 7 或第 8 名"
+            "team": "pol"
           }
         ],
         "scheduled_at": "2026-12-05T09:30:00+08:00",
         "court": 2,
         "schedule_verification": {
           "source_ids": [
-            "ittf-schedule"
+            "wtt-chengdu-official-schedule"
           ],
-          "verified_at": "2026-12-03T15:12:02+08:00"
+          "verified_at": "2026-12-04T22:30:12+08:00"
         }
       },
       {
@@ -9131,19 +9139,19 @@
         "round": "第 13–16 名排位赛首轮",
         "slots": [
           {
-            "tbd": "第1组第 7 或第 8 名"
+            "team": "swe"
           },
           {
-            "tbd": "第2组第 7 或第 8 名"
+            "team": "usa"
           }
         ],
         "scheduled_at": "2026-12-05T09:30:00+08:00",
-        "court": 3,
+        "court": 1,
         "schedule_verification": {
           "source_ids": [
-            "ittf-schedule"
+            "wtt-chengdu-official-schedule"
           ],
-          "verified_at": "2026-12-03T15:12:02+08:00"
+          "verified_at": "2026-12-04T22:30:12+08:00"
         }
       },
       {
@@ -9162,9 +9170,10 @@
         "court": 2,
         "schedule_verification": {
           "source_ids": [
+            "wtt-chengdu-official-schedule",
             "ittf-schedule"
           ],
-          "verified_at": "2026-12-03T15:12:02+08:00"
+          "verified_at": "2026-12-04T22:30:12+08:00"
         }
       },
       {
@@ -9183,9 +9192,9 @@
         "court": 2,
         "schedule_verification": {
           "source_ids": [
-            "ittf-schedule"
+            "wtt-chengdu-official-schedule"
           ],
-          "verified_at": "2026-12-03T15:12:02+08:00"
+          "verified_at": "2026-12-04T22:30:12+08:00"
         }
       }
     ],
