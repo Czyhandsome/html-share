@@ -14,7 +14,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 成都国际乒联混合团体世界杯",
-      "snapshot_at": "2026-12-04T10:00:49+08:00",
+      "snapshot_at": "2026-12-04T11:01:05+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -7143,7 +7143,113 @@
           "verified_at": "2026-12-03T15:12:02+08:00"
         },
         "court": 3,
-        "blocker": "已到计划开赛时间，官方赛果待公布。"
+        "official_result": {
+          "result_for": [
+            "egy",
+            "svk"
+          ],
+          "score": [
+            0,
+            8
+          ],
+          "verification": {
+            "source_ids": [
+              "wtt-chengdu-official-cards"
+            ],
+            "verified_at": "2026-12-04T11:01:05+08:00"
+          },
+          "reason": "官方总比分含首盘混双弃权判给斯洛伐克的三局。"
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "scheduled",
+            "lineup": [
+              [
+                "ittf-113908",
+                "ittf-112058"
+              ],
+              [
+                "ittf-121714",
+                "ittf-112735"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-04T11:01:05+08:00"
+            },
+            "reason": "埃及混双弃权，官方判斯洛伐克 3:0，计入团体总比分；未实际打这三局。"
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-113893"
+              ],
+              [
+                "ittf-107445"
+              ]
+            ],
+            "games": [
+              [
+                7,
+                11
+              ],
+              [
+                5,
+                11
+              ],
+              [
+                3,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-04T11:01:05+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-132023"
+              ],
+              [
+                "ittf-121890"
+              ]
+            ],
+            "games": [
+              [
+                3,
+                11
+              ],
+              [
+                9,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-04T11:01:05+08:00"
+            }
+          }
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          5,
+          4
+        ]
       },
       {
         "id": "gp02-43",
