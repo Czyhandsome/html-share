@@ -393,6 +393,19 @@ async function checkTeamBracket(page, fixture = false) {
         await page.keyboard.press('Escape');
         assert.equal(await dialog.isVisible(), false);
         assert.ok(await tie('thomas-group-1').evaluate(card => document.activeElement === card));
+        await tie('thomas-group-1').press('Enter');
+        const {x, y} = await dialog.boundingBox();
+        await page.mouse.click(x + 6, y + 6);
+        assert.ok(await dialog.isVisible(), 'clicking the dialog padding keeps it open');
+        await page.mouse.move(x + 6, y + 6);
+        await page.mouse.down();
+        await page.mouse.move(x - 6, y + 6);
+        await page.mouse.up();
+        assert.ok(await dialog.isVisible(), 'dragging outside keeps the dialog open');
+        await page.mouse.click(x - 6, y + 6);
+        assert.equal(await dialog.isVisible(), false, 'clicking the backdrop closes the dialog');
+        assert.ok(await tie('thomas-group-1').evaluate(card => document.activeElement === card));
+
         await tie('thomas-final-1').click();
         assert.equal(await dialog.locator('.rubber[data-status="not_played"]').count(), 2);
         await dialog.getByRole('button', {name: '关闭详情'}).click();
