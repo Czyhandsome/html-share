@@ -74,7 +74,25 @@ board.addEventListener('click', event => {
     dialog.showModal();
 });
 
+function isBackdrop(event) {
+    if (event.target !== dialog) return false;
+    // The browser also targets the dialog itself for clicks on the backdrop.
+    const {left, right, top, bottom} = dialog.getBoundingClientRect();
+    return event.clientX < left || event.clientX >= right ||
+        event.clientY < top || event.clientY >= bottom;
+}
+
+let pressedBackdrop = false;
+dialog.addEventListener('pointerdown', event => {
+    pressedBackdrop = isBackdrop(event);
+});
+
 dialog.addEventListener('click', event => {
+    // Keep the dialog open if the click started inside, for example while selecting text.
+    if (event.detail > 0 && pressedBackdrop && isBackdrop(event)) {
+        dialog.close();
+        return;
+    }
     const link = event.target.closest('a[data-origin-kind]');
     if (!link) return;
     const target = document.getElementById(link.hash.slice(1));
