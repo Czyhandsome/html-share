@@ -14,7 +14,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 成都国际乒联混合团体世界杯",
-      "snapshot_at": "2026-12-04T19:32:02+08:00",
+      "snapshot_at": "2026-12-04T21:30:38+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -282,6 +282,10 @@
           {
             "id": "ittf-102832",
             "name": "Patrick FRANZISKA"
+          },
+          {
+            "id": "ittf-135493",
+            "name": "Annett KAUFMANN"
           }
         ]
       },
@@ -8511,7 +8515,156 @@
           "verified_at": "2026-12-03T15:12:02+08:00"
         },
         "court": 1,
-        "blocker": "计划开赛时间已过，国际乒联尚无可核验的正式赛果。"
+        "official_result": {
+          "result_for": [
+            "ger",
+            "tpe"
+          ],
+          "score": [
+            8,
+            4
+          ],
+          "verification": {
+            "source_ids": [
+              "wtt-chengdu-official-cards"
+            ],
+            "verified_at": "2026-12-04T21:30:38+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-114726",
+                "ittf-116620"
+              ],
+              [
+                "ittf-145033",
+                "ittf-122727"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                4
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-04T21:30:38+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-135493"
+              ],
+              [
+                "ittf-136987"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                9,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-04T21:30:38+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-114715"
+              ],
+              [
+                "ittf-200044"
+              ]
+            ],
+            "games": [
+              [
+                5,
+                11
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                11,
+                4
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-04T21:30:38+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-135493",
+                "ittf-111066"
+              ],
+              [
+                "ittf-124584",
+                "ittf-136987"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                4
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-04T21:30:38+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "medals-first",
