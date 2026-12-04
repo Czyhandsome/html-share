@@ -14,7 +14,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 成都国际乒联混合团体世界杯",
-      "snapshot_at": "2026-12-03T22:33:25+08:00",
+      "snapshot_at": "2026-12-04T10:00:49+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -7118,7 +7118,9 @@
             "ittf-results"
           ],
           "verified_at": "2026-12-03T15:12:02+08:00"
-        }
+        },
+        "court": 1,
+        "blocker": "已到计划开赛时间，官方赛果待公布。"
       },
       {
         "id": "gp02-41",
@@ -7139,7 +7141,9 @@
             "ittf-results"
           ],
           "verified_at": "2026-12-03T15:12:02+08:00"
-        }
+        },
+        "court": 3,
+        "blocker": "已到计划开赛时间，官方赛果待公布。"
       },
       {
         "id": "gp02-43",
@@ -7160,7 +7164,9 @@
             "ittf-results"
           ],
           "verified_at": "2026-12-03T15:12:02+08:00"
-        }
+        },
+        "court": 2,
+        "blocker": "已到计划开赛时间，官方赛果待公布。"
       },
       {
         "id": "gp01-42",
@@ -7181,7 +7187,8 @@
             "ittf-results"
           ],
           "verified_at": "2026-12-03T15:12:02+08:00"
-        }
+        },
+        "court": 1
       },
       {
         "id": "gp01-43",
@@ -7202,7 +7209,8 @@
             "ittf-results"
           ],
           "verified_at": "2026-12-03T15:12:02+08:00"
-        }
+        },
+        "court": 3
       },
       {
         "id": "gp02-44",
@@ -7223,7 +7231,8 @@
             "ittf-results"
           ],
           "verified_at": "2026-12-03T15:12:02+08:00"
-        }
+        },
+        "court": 2
       },
       {
         "id": "gp01-44",
@@ -7244,7 +7253,8 @@
             "ittf-results"
           ],
           "verified_at": "2026-12-03T15:12:02+08:00"
-        }
+        },
+        "court": 1
       },
       {
         "id": "gp02-42",
@@ -7265,7 +7275,8 @@
             "ittf-results"
           ],
           "verified_at": "2026-12-03T15:12:02+08:00"
-        }
+        },
+        "court": 2
       },
       {
         "id": "gp01-45",
@@ -7286,7 +7297,8 @@
             "ittf-results"
           ],
           "verified_at": "2026-12-03T15:12:02+08:00"
-        }
+        },
+        "court": 2
       },
       {
         "id": "gp02-45",
@@ -7307,7 +7319,8 @@
             "ittf-results"
           ],
           "verified_at": "2026-12-03T15:12:02+08:00"
-        }
+        },
+        "court": 1
       },
       {
         "id": "medals-first",
