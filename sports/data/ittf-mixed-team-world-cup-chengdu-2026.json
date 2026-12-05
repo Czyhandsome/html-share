@@ -14,7 +14,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 成都国际乒联混合团体世界杯",
-      "snapshot_at": "2026-12-05T15:00:17+08:00",
+      "snapshot_at": "2026-12-05T15:59:09+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -220,6 +220,10 @@
           {
             "id": "ittf-146232",
             "name": "Nina GUO ZHENG"
+          },
+          {
+            "id": "ittf-144528",
+            "name": "Flavien COTON"
           }
         ]
       },
@@ -671,6 +675,10 @@
           {
             "id": "ittf-124584",
             "name": "黄愉偼"
+          },
+          {
+            "id": "ittf-201874",
+            "name": "WU Ying Syuan"
           }
         ]
       },
@@ -9162,7 +9170,148 @@
           ],
           "verified_at": "2026-12-04T22:30:12+08:00"
         },
-        "blocker": "计划开赛时间已过，国际乒联尚无可核验的正式赛果。"
+        "official_result": {
+          "result_for": [
+            "fra",
+            "tpe"
+          ],
+          "score": [
+            8,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "wtt-chengdu-official-cards"
+            ],
+            "verified_at": "2026-12-05T15:59:09+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-135501",
+                "ittf-132992"
+              ],
+              [
+                "ittf-124584",
+                "ittf-200044"
+              ]
+            ],
+            "games": [
+              [
+                4,
+                11
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-05T15:59:09+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-131100"
+              ],
+              [
+                "ittf-136987"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-05T15:59:09+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-144528"
+              ],
+              [
+                "ittf-122727"
+              ]
+            ],
+            "games": [
+              [
+                5,
+                11
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-05T15:59:09+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-131100",
+                "ittf-146232"
+              ],
+              [
+                "ittf-124584",
+                "ittf-201874"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-05T15:59:09+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "place-5-8-second",
