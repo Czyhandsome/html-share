@@ -14,7 +14,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 成都国际乒联混合团体世界杯",
-      "snapshot_at": "2026-12-05T20:29:47+08:00",
+      "snapshot_at": "2026-12-05T21:00:15+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -10076,14 +10076,14 @@
           }
         ],
         "scheduled_at": "2026-12-05T20:30:00+08:00",
-        "court": 1,
+        "court": 2,
         "schedule_verification": {
           "source_ids": [
-            "wtt-chengdu-official-schedule",
-            "ittf-schedule"
+            "wtt-chengdu-official-schedule"
           ],
-          "verified_at": "2026-12-04T22:30:12+08:00"
-        }
+          "verified_at": "2026-12-05T21:00:15+08:00"
+        },
+        "blocker": "国际乒联尚无可核验的正式赛果，待赛后更新。"
       },
       {
         "id": "place-13-16-first",
@@ -10480,14 +10480,14 @@
           }
         ],
         "scheduled_at": "2026-12-05T20:30:00+08:00",
-        "court": 2,
+        "court": 1,
         "schedule_verification": {
           "source_ids": [
-            "wtt-chengdu-official-schedule",
-            "ittf-schedule"
+            "wtt-chengdu-official-schedule"
           ],
-          "verified_at": "2026-12-04T22:30:12+08:00"
-        }
+          "verified_at": "2026-12-05T21:00:15+08:00"
+        },
+        "blocker": "国际乒联尚无可核验的正式赛果，待赛后更新。"
       },
       {
         "id": "place-13-16-losers",
