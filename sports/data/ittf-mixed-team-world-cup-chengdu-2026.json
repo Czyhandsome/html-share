@@ -14,7 +14,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 成都国际乒联混合团体世界杯",
-      "snapshot_at": "2026-12-05T16:59:12+08:00",
+      "snapshot_at": "2026-12-05T19:56:34+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -9106,7 +9106,130 @@
             "wtt-chengdu-official-schedule"
           ],
           "verified_at": "2026-12-04T22:30:12+08:00"
-        }
+        },
+        "official_result": {
+          "result_for": [
+            "chn",
+            "ger"
+          ],
+          "score": [
+            8,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "wtt-chengdu-official-cards"
+            ],
+            "verified_at": "2026-12-05T19:56:34+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-135049",
+                "ittf-137237"
+              ],
+              [
+                "ittf-114726",
+                "ittf-116620"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-05T19:56:34+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-121558"
+              ],
+              [
+                "ittf-102832"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                6,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-05T19:56:34+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-131163"
+              ],
+              [
+                "ittf-111066"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-05T19:56:34+08:00"
+            }
+          }
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          5,
+          4
+        ]
       },
       {
         "id": "medals-winners",
@@ -10385,7 +10508,8 @@
             "wtt-chengdu-official-schedule"
           ],
           "verified_at": "2026-12-04T22:30:12+08:00"
-        }
+        },
+        "blocker": "计划开赛时间已过，国际乒联尚无可核验的正式赛果。"
       }
     ],
     "layout": {
