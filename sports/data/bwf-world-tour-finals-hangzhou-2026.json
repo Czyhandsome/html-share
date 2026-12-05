@@ -1,0 +1,1623 @@
+{
+  "schema_version": 1,
+  "event_dates": {
+    "start": "2026-12-09",
+    "end": "2026-12-13"
+  },
+  "kind": "bracket-v1",
+  "id": "bwf-world-tour-finals-hangzhou-2026",
+  "output": "docs/2026/12/bwf-world-tour-finals-hangzhou-2026/index.html",
+  "notices": [
+    "12 月 9 日至 13 日 · 杭州；先打小组赛，后进行半决赛与决赛。",
+    "五个项目、10 组、60 场小组对阵。分组由直播吧和 Sportstar 独立报道交叉核对，印尼 iNews 另核三项涉及印尼选手的分组。未正式核实的单场开球时间留空。",
+    "每组前两名出线。半决赛另行抽签，同项目两组第一分开，不预设 A1 对 B2。",
+    "小组表赛中按胜场暂列；同分、退出或退赛及最终晋级以官方榜为准。"
+  ],
+  "data": {
+    "schema_version": 1,
+    "event": {
+      "name": "2026 BWF 世界巡回赛杭州总决赛",
+      "snapshot_at": "2026-12-05T13:00:40+08:00",
+      "timezone": "Asia/Shanghai",
+      "venue_timezone": "Asia/Shanghai"
+    },
+    "entries": [
+      {
+        "id": "ms-a-1",
+        "name": "克里斯托·波波夫",
+        "team": "FRA"
+      },
+      {
+        "id": "ms-a-2",
+        "name": "阿尔维·法汉",
+        "team": "INA"
+      },
+      {
+        "id": "ms-a-3",
+        "name": "赖浩俊",
+        "team": "CAN"
+      },
+      {
+        "id": "ms-a-4",
+        "name": "周天成",
+        "team": "TPE"
+      },
+      {
+        "id": "ms-b-1",
+        "name": "安东森",
+        "team": "DEN"
+      },
+      {
+        "id": "ms-b-2",
+        "name": "昆拉武特",
+        "team": "THA"
+      },
+      {
+        "id": "ms-b-3",
+        "name": "拉克什亚·森",
+        "team": "IND"
+      },
+      {
+        "id": "ms-b-4",
+        "name": "亚历克斯·拉尼耶",
+        "team": "FRA"
+      },
+      {
+        "id": "ws-a-1",
+        "name": "山口茜",
+        "team": "JPN"
+      },
+      {
+        "id": "ws-a-2",
+        "name": "陈雨菲",
+        "team": "CHN"
+      },
+      {
+        "id": "ws-a-3",
+        "name": "辛杜",
+        "team": "IND"
+      },
+      {
+        "id": "ws-a-4",
+        "name": "李美妙",
+        "team": "THA"
+      },
+      {
+        "id": "ws-b-1",
+        "name": "安洗莹",
+        "team": "KOR"
+      },
+      {
+        "id": "ws-b-2",
+        "name": "王祉怡",
+        "team": "CHN"
+      },
+      {
+        "id": "ws-b-3",
+        "name": "宫崎友花",
+        "team": "JPN"
+      },
+      {
+        "id": "ws-b-4",
+        "name": "因达农",
+        "team": "THA"
+      },
+      {
+        "id": "md-a-1",
+        "name": "吴世飞／伊祖丁",
+        "team": "MAS"
+      },
+      {
+        "id": "md-a-2",
+        "name": "保木卓朗／小林优吾",
+        "team": "JPN"
+      },
+      {
+        "id": "md-a-3",
+        "name": "本·莱恩／肖恩·文迪",
+        "team": "ENG"
+      },
+      {
+        "id": "md-a-4",
+        "name": "Daniel Lundgaard／Mads Vestergaard",
+        "team": "DEN"
+      },
+      {
+        "id": "md-b-1",
+        "name": "金元浩／徐承宰",
+        "team": "KOR"
+      },
+      {
+        "id": "md-b-2",
+        "name": "阿尔菲安／菲克里",
+        "team": "INA"
+      },
+      {
+        "id": "md-b-3",
+        "name": "梁伟铿／王昶",
+        "team": "CHN"
+      },
+      {
+        "id": "md-b-4",
+        "name": "陈柏阳／刘毅",
+        "team": "CHN"
+      },
+      {
+        "id": "wd-a-1",
+        "name": "陈康乐／蒂娜",
+        "team": "MAS"
+      },
+      {
+        "id": "wd-a-2",
+        "name": "岩永铃／中西贵映",
+        "team": "JPN"
+      },
+      {
+        "id": "wd-a-3",
+        "name": "Amallia Cahaya Pratiwi／Siti Fadia Silva Ramadhanti",
+        "team": "INA"
+      },
+      {
+        "id": "wd-a-4",
+        "name": "白荷娜／李绍希",
+        "team": "KOR"
+      },
+      {
+        "id": "wd-b-1",
+        "name": "福岛由纪／松本麻佑",
+        "team": "JPN"
+      },
+      {
+        "id": "wd-b-2",
+        "name": "刘圣书／谭宁",
+        "team": "CHN"
+      },
+      {
+        "id": "wd-b-3",
+        "name": "许尹鏸／林芝昀",
+        "team": "TPE"
+      },
+      {
+        "id": "wd-b-4",
+        "name": "加布里埃拉·斯托伊娃／斯蒂法尼·斯托伊娃",
+        "team": "BUL"
+      },
+      {
+        "id": "xd-a-1",
+        "name": "冯彦哲／黄东萍",
+        "team": "CHN"
+      },
+      {
+        "id": "xd-a-2",
+        "name": "马蒂亚斯·克里斯蒂安森／亚历山德拉·博尔",
+        "team": "DEN"
+      },
+      {
+        "id": "xd-a-3",
+        "name": "叶宏蔚／詹又蓁",
+        "team": "TPE"
+      },
+      {
+        "id": "xd-a-4",
+        "name": "德差波／苏皮萨拉",
+        "team": "THA"
+      },
+      {
+        "id": "xd-b-1",
+        "name": "蒋振邦／魏雅欣",
+        "team": "CHN"
+      },
+      {
+        "id": "xd-b-2",
+        "name": "汤姆·吉凯尔／德尔吕",
+        "team": "FRA"
+      },
+      {
+        "id": "xd-b-3",
+        "name": "渡边勇大／田口真彩",
+        "team": "JPN"
+      },
+      {
+        "id": "xd-b-4",
+        "name": "古贺辉／斋藤夏",
+        "team": "JPN"
+      }
+    ],
+    "sources": [
+      {
+        "id": "hangzhou-zh",
+        "label": "直播吧 · 12 月 5 日完整抽签分组",
+        "url": "https://m.zhibo8.com/news/web/other/2026-12-05/6b13895487b6fnative.htm",
+        "kind": "independent",
+        "family": "zhibo8"
+      },
+      {
+        "id": "hangzhou-sportstar",
+        "label": "Sportstar · 12 月 5 日抽签全文（KioskNews 转载）",
+        "url": "https://kiosknews.app/article/8687eb2d7beea95b",
+        "kind": "independent",
+        "family": "thehindu-sportstar"
+      },
+      {
+        "id": "hangzhou-inews",
+        "label": "iNews · 印尼选手男单、男双及女双签位",
+        "url": "https://www.inews.id/sport/all-sport/hasil-undian-bwf-world-tour-finals-2026-fajarfikri-masuk-grup-neraka-alwi-tantang-bintang-prancis",
+        "kind": "independent",
+        "family": "inews"
+      },
+      {
+        "id": "bwf-draw-replay",
+        "label": "世界羽联 BWF TV · 小组抽签回放入口",
+        "url": "https://www.youtube.com/watch?v=7wrLecr1Opc",
+        "kind": "official",
+        "family": "bwf"
+      },
+      {
+        "id": "bwf-tour-rules",
+        "label": "世界羽联 · 世界巡回赛规程",
+        "url": "https://system.bwfbadminton.com/documents/folder_1_81/Statutes/CHAPTER-5---TECHNICAL-REGULATIONS/Section%205.2.2%20-%20BWF%20World%20Tour%20Regulations.pdf",
+        "kind": "official",
+        "family": "bwf"
+      }
+    ],
+    "rules": {
+      "bwf": {
+        "best_of": 3,
+        "points": 21,
+        "win_by": 2,
+        "cap": 30
+      }
+    },
+    "draws": [
+      {
+        "id": "MS",
+        "name": "男单"
+      },
+      {
+        "id": "WS",
+        "name": "女单"
+      },
+      {
+        "id": "MD",
+        "name": "男双"
+      },
+      {
+        "id": "WD",
+        "name": "女双"
+      },
+      {
+        "id": "XD",
+        "name": "混双"
+      }
+    ],
+    "groups": [
+      {
+        "id": "ms-a",
+        "name": "男单A组",
+        "draw": "MS",
+        "entries": [
+          "ms-a-1",
+          "ms-a-2",
+          "ms-a-3",
+          "ms-a-4"
+        ],
+        "ranking": [
+          "wins"
+        ]
+      },
+      {
+        "id": "ms-b",
+        "name": "男单B组",
+        "draw": "MS",
+        "entries": [
+          "ms-b-1",
+          "ms-b-2",
+          "ms-b-3",
+          "ms-b-4"
+        ],
+        "ranking": [
+          "wins"
+        ]
+      },
+      {
+        "id": "ws-a",
+        "name": "女单A组",
+        "draw": "WS",
+        "entries": [
+          "ws-a-1",
+          "ws-a-2",
+          "ws-a-3",
+          "ws-a-4"
+        ],
+        "ranking": [
+          "wins"
+        ]
+      },
+      {
+        "id": "ws-b",
+        "name": "女单B组",
+        "draw": "WS",
+        "entries": [
+          "ws-b-1",
+          "ws-b-2",
+          "ws-b-3",
+          "ws-b-4"
+        ],
+        "ranking": [
+          "wins"
+        ]
+      },
+      {
+        "id": "md-a",
+        "name": "男双A组",
+        "draw": "MD",
+        "entries": [
+          "md-a-1",
+          "md-a-2",
+          "md-a-3",
+          "md-a-4"
+        ],
+        "ranking": [
+          "wins"
+        ]
+      },
+      {
+        "id": "md-b",
+        "name": "男双B组",
+        "draw": "MD",
+        "entries": [
+          "md-b-1",
+          "md-b-2",
+          "md-b-3",
+          "md-b-4"
+        ],
+        "ranking": [
+          "wins"
+        ]
+      },
+      {
+        "id": "wd-a",
+        "name": "女双A组",
+        "draw": "WD",
+        "entries": [
+          "wd-a-1",
+          "wd-a-2",
+          "wd-a-3",
+          "wd-a-4"
+        ],
+        "ranking": [
+          "wins"
+        ]
+      },
+      {
+        "id": "wd-b",
+        "name": "女双B组",
+        "draw": "WD",
+        "entries": [
+          "wd-b-1",
+          "wd-b-2",
+          "wd-b-3",
+          "wd-b-4"
+        ],
+        "ranking": [
+          "wins"
+        ]
+      },
+      {
+        "id": "xd-a",
+        "name": "混双A组",
+        "draw": "XD",
+        "entries": [
+          "xd-a-1",
+          "xd-a-2",
+          "xd-a-3",
+          "xd-a-4"
+        ],
+        "ranking": [
+          "wins"
+        ]
+      },
+      {
+        "id": "xd-b",
+        "name": "混双B组",
+        "draw": "XD",
+        "entries": [
+          "xd-b-1",
+          "xd-b-2",
+          "xd-b-3",
+          "xd-b-4"
+        ],
+        "ranking": [
+          "wins"
+        ]
+      }
+    ],
+    "matches": [
+      {
+        "id": "ms-a-1v2",
+        "draw": "MS",
+        "group": "ms-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "ms-a-1"
+          },
+          {
+            "entry": "ms-a-2"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-a-1v3",
+        "draw": "MS",
+        "group": "ms-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "ms-a-1"
+          },
+          {
+            "entry": "ms-a-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-a-1v4",
+        "draw": "MS",
+        "group": "ms-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "ms-a-1"
+          },
+          {
+            "entry": "ms-a-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-a-2v3",
+        "draw": "MS",
+        "group": "ms-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "ms-a-2"
+          },
+          {
+            "entry": "ms-a-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-a-2v4",
+        "draw": "MS",
+        "group": "ms-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "ms-a-2"
+          },
+          {
+            "entry": "ms-a-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-a-3v4",
+        "draw": "MS",
+        "group": "ms-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "ms-a-3"
+          },
+          {
+            "entry": "ms-a-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-b-1v2",
+        "draw": "MS",
+        "group": "ms-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "ms-b-1"
+          },
+          {
+            "entry": "ms-b-2"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-b-1v3",
+        "draw": "MS",
+        "group": "ms-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "ms-b-1"
+          },
+          {
+            "entry": "ms-b-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-b-1v4",
+        "draw": "MS",
+        "group": "ms-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "ms-b-1"
+          },
+          {
+            "entry": "ms-b-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-b-2v3",
+        "draw": "MS",
+        "group": "ms-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "ms-b-2"
+          },
+          {
+            "entry": "ms-b-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-b-2v4",
+        "draw": "MS",
+        "group": "ms-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "ms-b-2"
+          },
+          {
+            "entry": "ms-b-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-b-3v4",
+        "draw": "MS",
+        "group": "ms-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "ms-b-3"
+          },
+          {
+            "entry": "ms-b-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-sf1",
+        "draw": "MS",
+        "round": "半决赛",
+        "slots": [
+          {
+            "tbd": "半决赛抽签待定"
+          },
+          {
+            "tbd": "半决赛抽签待定"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-sf2",
+        "draw": "MS",
+        "round": "半决赛",
+        "slots": [
+          {
+            "tbd": "半决赛抽签待定"
+          },
+          {
+            "tbd": "半决赛抽签待定"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-final",
+        "draw": "MS",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "ms-sf1"
+          },
+          {
+            "winner": "ms-sf2"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-a-1v2",
+        "draw": "WS",
+        "group": "ws-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "ws-a-1"
+          },
+          {
+            "entry": "ws-a-2"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-a-1v3",
+        "draw": "WS",
+        "group": "ws-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "ws-a-1"
+          },
+          {
+            "entry": "ws-a-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-a-1v4",
+        "draw": "WS",
+        "group": "ws-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "ws-a-1"
+          },
+          {
+            "entry": "ws-a-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-a-2v3",
+        "draw": "WS",
+        "group": "ws-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "ws-a-2"
+          },
+          {
+            "entry": "ws-a-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-a-2v4",
+        "draw": "WS",
+        "group": "ws-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "ws-a-2"
+          },
+          {
+            "entry": "ws-a-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-a-3v4",
+        "draw": "WS",
+        "group": "ws-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "ws-a-3"
+          },
+          {
+            "entry": "ws-a-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-b-1v2",
+        "draw": "WS",
+        "group": "ws-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "ws-b-1"
+          },
+          {
+            "entry": "ws-b-2"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-b-1v3",
+        "draw": "WS",
+        "group": "ws-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "ws-b-1"
+          },
+          {
+            "entry": "ws-b-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-b-1v4",
+        "draw": "WS",
+        "group": "ws-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "ws-b-1"
+          },
+          {
+            "entry": "ws-b-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-b-2v3",
+        "draw": "WS",
+        "group": "ws-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "ws-b-2"
+          },
+          {
+            "entry": "ws-b-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-b-2v4",
+        "draw": "WS",
+        "group": "ws-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "ws-b-2"
+          },
+          {
+            "entry": "ws-b-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-b-3v4",
+        "draw": "WS",
+        "group": "ws-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "ws-b-3"
+          },
+          {
+            "entry": "ws-b-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-sf1",
+        "draw": "WS",
+        "round": "半决赛",
+        "slots": [
+          {
+            "tbd": "半决赛抽签待定"
+          },
+          {
+            "tbd": "半决赛抽签待定"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-sf2",
+        "draw": "WS",
+        "round": "半决赛",
+        "slots": [
+          {
+            "tbd": "半决赛抽签待定"
+          },
+          {
+            "tbd": "半决赛抽签待定"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-final",
+        "draw": "WS",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "ws-sf1"
+          },
+          {
+            "winner": "ws-sf2"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "md-a-1v2",
+        "draw": "MD",
+        "group": "md-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "md-a-1"
+          },
+          {
+            "entry": "md-a-2"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "md-a-1v3",
+        "draw": "MD",
+        "group": "md-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "md-a-1"
+          },
+          {
+            "entry": "md-a-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "md-a-1v4",
+        "draw": "MD",
+        "group": "md-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "md-a-1"
+          },
+          {
+            "entry": "md-a-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "md-a-2v3",
+        "draw": "MD",
+        "group": "md-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "md-a-2"
+          },
+          {
+            "entry": "md-a-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "md-a-2v4",
+        "draw": "MD",
+        "group": "md-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "md-a-2"
+          },
+          {
+            "entry": "md-a-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "md-a-3v4",
+        "draw": "MD",
+        "group": "md-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "md-a-3"
+          },
+          {
+            "entry": "md-a-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "md-b-1v2",
+        "draw": "MD",
+        "group": "md-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "md-b-1"
+          },
+          {
+            "entry": "md-b-2"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "md-b-1v3",
+        "draw": "MD",
+        "group": "md-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "md-b-1"
+          },
+          {
+            "entry": "md-b-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "md-b-1v4",
+        "draw": "MD",
+        "group": "md-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "md-b-1"
+          },
+          {
+            "entry": "md-b-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "md-b-2v3",
+        "draw": "MD",
+        "group": "md-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "md-b-2"
+          },
+          {
+            "entry": "md-b-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "md-b-2v4",
+        "draw": "MD",
+        "group": "md-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "md-b-2"
+          },
+          {
+            "entry": "md-b-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "md-b-3v4",
+        "draw": "MD",
+        "group": "md-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "md-b-3"
+          },
+          {
+            "entry": "md-b-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "md-sf1",
+        "draw": "MD",
+        "round": "半决赛",
+        "slots": [
+          {
+            "tbd": "半决赛抽签待定"
+          },
+          {
+            "tbd": "半决赛抽签待定"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "md-sf2",
+        "draw": "MD",
+        "round": "半决赛",
+        "slots": [
+          {
+            "tbd": "半决赛抽签待定"
+          },
+          {
+            "tbd": "半决赛抽签待定"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "md-final",
+        "draw": "MD",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "md-sf1"
+          },
+          {
+            "winner": "md-sf2"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "wd-a-1v2",
+        "draw": "WD",
+        "group": "wd-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "wd-a-1"
+          },
+          {
+            "entry": "wd-a-2"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "wd-a-1v3",
+        "draw": "WD",
+        "group": "wd-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "wd-a-1"
+          },
+          {
+            "entry": "wd-a-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "wd-a-1v4",
+        "draw": "WD",
+        "group": "wd-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "wd-a-1"
+          },
+          {
+            "entry": "wd-a-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "wd-a-2v3",
+        "draw": "WD",
+        "group": "wd-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "wd-a-2"
+          },
+          {
+            "entry": "wd-a-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "wd-a-2v4",
+        "draw": "WD",
+        "group": "wd-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "wd-a-2"
+          },
+          {
+            "entry": "wd-a-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "wd-a-3v4",
+        "draw": "WD",
+        "group": "wd-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "wd-a-3"
+          },
+          {
+            "entry": "wd-a-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "wd-b-1v2",
+        "draw": "WD",
+        "group": "wd-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "wd-b-1"
+          },
+          {
+            "entry": "wd-b-2"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "wd-b-1v3",
+        "draw": "WD",
+        "group": "wd-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "wd-b-1"
+          },
+          {
+            "entry": "wd-b-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "wd-b-1v4",
+        "draw": "WD",
+        "group": "wd-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "wd-b-1"
+          },
+          {
+            "entry": "wd-b-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "wd-b-2v3",
+        "draw": "WD",
+        "group": "wd-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "wd-b-2"
+          },
+          {
+            "entry": "wd-b-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "wd-b-2v4",
+        "draw": "WD",
+        "group": "wd-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "wd-b-2"
+          },
+          {
+            "entry": "wd-b-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "wd-b-3v4",
+        "draw": "WD",
+        "group": "wd-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "wd-b-3"
+          },
+          {
+            "entry": "wd-b-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "wd-sf1",
+        "draw": "WD",
+        "round": "半决赛",
+        "slots": [
+          {
+            "tbd": "半决赛抽签待定"
+          },
+          {
+            "tbd": "半决赛抽签待定"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "wd-sf2",
+        "draw": "WD",
+        "round": "半决赛",
+        "slots": [
+          {
+            "tbd": "半决赛抽签待定"
+          },
+          {
+            "tbd": "半决赛抽签待定"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "wd-final",
+        "draw": "WD",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "wd-sf1"
+          },
+          {
+            "winner": "wd-sf2"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-a-1v2",
+        "draw": "XD",
+        "group": "xd-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "xd-a-1"
+          },
+          {
+            "entry": "xd-a-2"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-a-1v3",
+        "draw": "XD",
+        "group": "xd-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "xd-a-1"
+          },
+          {
+            "entry": "xd-a-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-a-1v4",
+        "draw": "XD",
+        "group": "xd-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "xd-a-1"
+          },
+          {
+            "entry": "xd-a-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-a-2v3",
+        "draw": "XD",
+        "group": "xd-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "xd-a-2"
+          },
+          {
+            "entry": "xd-a-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-a-2v4",
+        "draw": "XD",
+        "group": "xd-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "xd-a-2"
+          },
+          {
+            "entry": "xd-a-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-a-3v4",
+        "draw": "XD",
+        "group": "xd-a",
+        "round": "A组",
+        "slots": [
+          {
+            "entry": "xd-a-3"
+          },
+          {
+            "entry": "xd-a-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-b-1v2",
+        "draw": "XD",
+        "group": "xd-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "xd-b-1"
+          },
+          {
+            "entry": "xd-b-2"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-b-1v3",
+        "draw": "XD",
+        "group": "xd-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "xd-b-1"
+          },
+          {
+            "entry": "xd-b-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-b-1v4",
+        "draw": "XD",
+        "group": "xd-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "xd-b-1"
+          },
+          {
+            "entry": "xd-b-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-b-2v3",
+        "draw": "XD",
+        "group": "xd-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "xd-b-2"
+          },
+          {
+            "entry": "xd-b-3"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-b-2v4",
+        "draw": "XD",
+        "group": "xd-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "xd-b-2"
+          },
+          {
+            "entry": "xd-b-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-b-3v4",
+        "draw": "XD",
+        "group": "xd-b",
+        "round": "B组",
+        "slots": [
+          {
+            "entry": "xd-b-3"
+          },
+          {
+            "entry": "xd-b-4"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-sf1",
+        "draw": "XD",
+        "round": "半决赛",
+        "slots": [
+          {
+            "tbd": "半决赛抽签待定"
+          },
+          {
+            "tbd": "半决赛抽签待定"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-sf2",
+        "draw": "XD",
+        "round": "半决赛",
+        "slots": [
+          {
+            "tbd": "半决赛抽签待定"
+          },
+          {
+            "tbd": "半决赛抽签待定"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-final",
+        "draw": "XD",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "xd-sf1"
+          },
+          {
+            "winner": "xd-sf2"
+          }
+        ],
+        "rule": "bwf",
+        "status": "scheduled"
+      }
+    ]
+  }
+}
