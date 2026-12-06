@@ -14,7 +14,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 成都国际乒联混合团体世界杯",
-      "snapshot_at": "2026-12-05T22:59:48+08:00",
+      "snapshot_at": "2026-12-06T10:01:36+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -543,6 +543,10 @@
           {
             "id": "ittf-133251",
             "name": "Evgeny TIKHONOV"
+          },
+          {
+            "id": "ittf-133117",
+            "name": "Maria PANFILOVA"
           }
         ]
       },
@@ -679,6 +683,14 @@
           {
             "id": "ittf-201874",
             "name": "WU Ying Syuan"
+          },
+          {
+            "id": "ittf-145043",
+            "name": "HSU Hsien-Chia"
+          },
+          {
+            "id": "ittf-144705",
+            "name": "HUNG Jing-Kai"
           }
         ]
       },
@@ -767,6 +779,13 @@
         "kind": "official",
         "label": "WTT 官方淘汰赛签位与赛程",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/websitecacheddata/3378/schedule/schedule.json"
+      },
+      {
+        "id": "jtta-chengdu-japan",
+        "family": "jtta",
+        "kind": "official",
+        "label": "日本乒协官方逐局赛果",
+        "url": "https://jtta.or.jp/tour/38216"
       }
     ],
     "rules": {
@@ -1318,7 +1337,133 @@
             ],
             "verified_at": "2026-12-03T15:12:02+08:00"
           }
-        }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-133405",
+                "ittf-133694"
+              ],
+              [
+                "ittf-133117",
+                "ittf-133251"
+              ]
+            ],
+            "games": [
+              [
+                13,
+                11
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-136711"
+              ],
+              [
+                "ittf-131231"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                13,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-123980"
+              ],
+              [
+                "ittf-124576"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                8,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-123672",
+                "ittf-136711"
+              ],
+              [
+                "ittf-131231",
+                "ittf-137574"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                3
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "gp01-07",
@@ -1722,7 +1867,137 @@
             ],
             "verified_at": "2026-12-03T15:12:02+08:00"
           }
-        }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-133405",
+                "ittf-133694"
+              ],
+              [
+                "ittf-111012",
+                "ittf-135023"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                12,
+                10
+              ],
+              [
+                11,
+                2
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-136711"
+              ],
+              [
+                "ittf-122428"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-123980"
+              ],
+              [
+                "ittf-134169"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                3
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-123672",
+                "ittf-136711"
+              ],
+              [
+                "ittf-111012",
+                "ittf-108226"
+              ]
+            ],
+            "games": [
+              [
+                8,
+                11
+              ],
+              [
+                11,
+                4
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "gp02-09",
@@ -2026,7 +2301,114 @@
             ],
             "verified_at": "2026-12-03T15:12:02+08:00"
           }
-        }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-133405",
+                "ittf-133694"
+              ],
+              [
+                "ittf-113908",
+                "ittf-135595"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                2
+              ],
+              [
+                13,
+                11
+              ],
+              [
+                11,
+                1
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-135996"
+              ],
+              [
+                "ittf-113893"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-123672"
+              ],
+              [
+                "ittf-132023"
+              ]
+            ],
+            "games": [
+              [
+                8,
+                11
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          }
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
       },
       {
         "id": "gp02-15",
@@ -2437,7 +2819,141 @@
             ],
             "verified_at": "2026-12-03T15:12:02+08:00"
           }
-        }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-133405",
+                "ittf-133694"
+              ],
+              [
+                "ittf-114726",
+                "ittf-116620"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                3
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                9,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-136711"
+              ],
+              [
+                "ittf-118762"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                11,
+                4
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-123980"
+              ],
+              [
+                "ittf-114715"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                11,
+                1
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-123672",
+                "ittf-136711"
+              ],
+              [
+                "ittf-135493",
+                "ittf-114726"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "gp01-15",
@@ -3000,7 +3516,110 @@
             ],
             "verified_at": "2026-12-03T15:12:02+08:00"
           }
-        }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-133405",
+                "ittf-135996"
+              ],
+              [
+                "ittf-121714",
+                "ittf-121869"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-133694"
+              ],
+              [
+                "ittf-112735"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                3
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                3
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-133000"
+              ],
+              [
+                "ittf-134330"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          }
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
       },
       {
         "id": "gp02-25",
@@ -3559,7 +4178,103 @@
             ],
             "verified_at": "2026-12-03T15:12:02+08:00"
           }
-        }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-133405",
+                "ittf-135996"
+              ],
+              [
+                "ittf-124584",
+                "ittf-145043"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-136711"
+              ],
+              [
+                "ittf-201874"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-123980"
+              ],
+              [
+                "ittf-144705"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "gp02-28",
@@ -3989,7 +4704,133 @@
             ],
             "verified_at": "2026-12-03T15:12:02+08:00"
           }
-        }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-123672",
+                "ittf-123980"
+              ],
+              [
+                "ittf-135039",
+                "ittf-131671"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                11,
+                2
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-136711"
+              ],
+              [
+                "ittf-121041"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                12,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-135996"
+              ],
+              [
+                "ittf-135019"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                4,
+                11
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-136711",
+                "ittf-133405"
+              ],
+              [
+                "ittf-133758",
+                "ittf-135039"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jtta-chengdu-japan"
+              ],
+              "verified_at": "2026-12-06T10:01:36+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "gp02-33",
@@ -10061,7 +10902,8 @@
             "ittf-schedule"
           ],
           "verified_at": "2026-12-03T15:12:02+08:00"
-        }
+        },
+        "blocker": "国际乒联尚无可核验的正式赛果，待赛后更新。"
       },
       {
         "id": "place-9-12-losers",
