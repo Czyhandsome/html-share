@@ -14,7 +14,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 成都国际乒联混合团体世界杯",
-      "snapshot_at": "2026-12-06T10:01:36+08:00",
+      "snapshot_at": "2026-12-06T11:30:58+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -682,15 +682,15 @@
           },
           {
             "id": "ittf-201874",
-            "name": "WU Ying Syuan"
+            "name": "吳映萱"
           },
           {
             "id": "ittf-145043",
-            "name": "HSU Hsien-Chia"
+            "name": "徐絃家"
           },
           {
             "id": "ittf-144705",
-            "name": "HUNG Jing-Kai"
+            "name": "洪敬愷"
           }
         ]
       },
@@ -10504,7 +10504,8 @@
             "ittf-schedule"
           ],
           "verified_at": "2026-12-03T15:12:02+08:00"
-        }
+        },
+        "blocker": "国际乒联尚无可核验的正式赛果，待赛后更新。"
       },
       {
         "id": "place-5-8-losers",
@@ -10903,7 +10904,159 @@
           ],
           "verified_at": "2026-12-03T15:12:02+08:00"
         },
-        "blocker": "国际乒联尚无可核验的正式赛果，待赛后更新。"
+        "official_result": {
+          "result_for": [
+            "cro",
+            "svk"
+          ],
+          "score": [
+            8,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "wtt-chengdu-official-cards"
+            ],
+            "verified_at": "2026-12-06T11:30:58+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-132756",
+                "ittf-122982"
+              ],
+              [
+                "ittf-121890",
+                "ittf-112735"
+              ]
+            ],
+            "games": [
+              [
+                13,
+                11
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-06T11:30:58+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-116532"
+              ],
+              [
+                "ittf-107445"
+              ]
+            ],
+            "games": [
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-06T11:30:58+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-113944"
+              ],
+              [
+                "ittf-121714"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                9,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-06T11:30:58+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "status": "completed",
+            "lineup": [
+              [
+                "ittf-102891",
+                "ittf-122982"
+              ],
+              [
+                "ittf-107445",
+                "ittf-121869"
+              ]
+            ],
+            "games": [
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "wtt-chengdu-official-cards"
+              ],
+              "verified_at": "2026-12-06T11:30:58+08:00"
+            }
+          }
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          5,
+          4
+        ]
       },
       {
         "id": "place-9-12-losers",
