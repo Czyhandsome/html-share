@@ -10,13 +10,13 @@
   "notices": [
     "12 月 9–13 日 · 中国香港启德体艺馆。北京时间与香港当地时间一致（UTC+8）。",
     "男单、女单和混双的首轮签位来自 12 月 7 日 WTT 官方抽签。单打七局四胜，混双五局三胜。",
-    "具体开球时间以逐场赛程为准；未确认场次不填时刻。"
+    "WTT 已公布 12 月 9–11 日首轮 20 场的计划开球时间（1 号台）；后续轮次的逐场时间待核实。开球时间以现场进度为准。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-07T16:32:44+08:00",
+      "snapshot_at": "2026-12-07T22:08:28+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -285,6 +285,13 @@
         "label": "启德体育园比赛日期及场馆",
         "kind": "official",
         "family": "kaitak"
+      },
+      {
+        "id": "wtt-3255-oop",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/websitecacheddata/3255/schedule/schedule.json",
+        "label": "WTT 官方逐场赛程：首轮 20 场",
+        "kind": "official",
+        "family": "wtt"
       }
     ],
     "rules": {
@@ -313,7 +320,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-11T18:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "ms-r16-2",
@@ -328,7 +342,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-10T12:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "ms-r16-3",
@@ -343,7 +364,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-11T20:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "ms-r16-4",
@@ -358,7 +386,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-10T14:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "ms-r16-5",
@@ -373,7 +408,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-11T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "ms-r16-6",
@@ -388,7 +430,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-10T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "ms-r16-7",
@@ -403,7 +452,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-09T12:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "ms-r16-8",
@@ -418,7 +474,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-09T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "ms-qf-1",
@@ -538,7 +601,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-11T12:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "ws-r16-2",
@@ -553,7 +623,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-11T14:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "ws-r16-3",
@@ -568,7 +645,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-09T18:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "ws-r16-4",
@@ -583,7 +667,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-09T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "ws-r16-5",
@@ -598,7 +689,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-11T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "ws-r16-6",
@@ -613,7 +711,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-10T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "ws-r16-7",
@@ -628,7 +733,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-10T18:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "ws-r16-8",
@@ -643,7 +755,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-10T20:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "ws-qf-1",
@@ -763,7 +882,14 @@
           }
         ],
         "rule": "bo5",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-09T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "xd-qf-2",
@@ -778,7 +904,14 @@
           }
         ],
         "rule": "bo5",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-09T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "xd-qf-3",
@@ -793,7 +926,14 @@
           }
         ],
         "rule": "bo5",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-10T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "xd-qf-4",
@@ -808,7 +948,14 @@
           }
         ],
         "rule": "bo5",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-10T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-07T22:08:28+08:00"
+        }
       },
       {
         "id": "xd-sf-1",
