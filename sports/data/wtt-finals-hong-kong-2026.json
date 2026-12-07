@@ -1,0 +1,939 @@
+{
+  "schema_version": 1,
+  "kind": "bracket-v1",
+  "id": "wtt-finals-hong-kong-2026",
+  "output": "docs/2026/12/wtt-finals-hong-kong-2026/index.html",
+  "event_dates": {
+    "start": "2026-12-09",
+    "end": "2026-12-13"
+  },
+  "notices": [
+    "12 月 9–13 日 · 中国香港启德体艺馆。北京时间与香港当地时间一致（UTC+8）。",
+    "男单、女单和混双的首轮签位来自 12 月 7 日 WTT 官方抽签。单打七局四胜，混双五局三胜。",
+    "具体开球时间以逐场赛程为准；未确认场次不填时刻。"
+  ],
+  "data": {
+    "schema_version": 1,
+    "event": {
+      "name": "2026 WTT 香港总决赛",
+      "snapshot_at": "2026-12-07T16:32:44+08:00",
+      "timezone": "Asia/Shanghai",
+      "venue_timezone": "Asia/Hong_Kong"
+    },
+    "draws": [
+      {
+        "id": "MS",
+        "name": "男单"
+      },
+      {
+        "id": "WS",
+        "name": "女单"
+      },
+      {
+        "id": "XD",
+        "name": "混双"
+      }
+    ],
+    "entries": [
+      {
+        "id": "matsushima",
+        "name": "松岛辉空",
+        "team": "JPN"
+      },
+      {
+        "id": "jorgic",
+        "name": "达科·约奇克",
+        "team": "SLO"
+      },
+      {
+        "id": "zhou-qihao",
+        "name": "周启豪",
+        "team": "CHN"
+      },
+      {
+        "id": "calderano",
+        "name": "雨果·卡尔德拉诺",
+        "team": "BRA"
+      },
+      {
+        "id": "wang-chuqin",
+        "name": "王楚钦",
+        "team": "CHN"
+      },
+      {
+        "id": "alexis-lebrun",
+        "name": "艾利克斯·勒布伦",
+        "team": "FRA"
+      },
+      {
+        "id": "franziska",
+        "name": "帕特里克·弗朗西斯卡",
+        "team": "GER"
+      },
+      {
+        "id": "dang-qiu",
+        "name": "邱党",
+        "team": "GER"
+      },
+      {
+        "id": "wen-ruibo",
+        "name": "温瑞博",
+        "team": "CHN"
+      },
+      {
+        "id": "jang-woojin",
+        "name": "张禹珍",
+        "team": "KOR"
+      },
+      {
+        "id": "moregardh",
+        "name": "特鲁斯·莫雷加德",
+        "team": "SWE"
+      },
+      {
+        "id": "felix-lebrun",
+        "name": "费利克斯·勒布伦",
+        "team": "FRA"
+      },
+      {
+        "id": "lin-shidong",
+        "name": "林诗栋",
+        "team": "CHN"
+      },
+      {
+        "id": "togami",
+        "name": "户上隼辅",
+        "team": "JPN"
+      },
+      {
+        "id": "lin-yun-ju",
+        "name": "林昀儒",
+        "team": "TPE"
+      },
+      {
+        "id": "tomokazu-harimoto",
+        "name": "张本智和",
+        "team": "JPN"
+      },
+      {
+        "id": "wang-manyu",
+        "name": "王曼昱",
+        "team": "CHN"
+      },
+      {
+        "id": "hayata",
+        "name": "早田希娜",
+        "team": "JPN"
+      },
+      {
+        "id": "joo-cheonhui",
+        "name": "朱芊曦",
+        "team": "KOR"
+      },
+      {
+        "id": "wang-yidi",
+        "name": "王艺迪",
+        "team": "CHN"
+      },
+      {
+        "id": "miwa-harimoto",
+        "name": "张本美和",
+        "team": "JPN"
+      },
+      {
+        "id": "odo",
+        "name": "大藤沙月",
+        "team": "JPN"
+      },
+      {
+        "id": "sato",
+        "name": "佐藤瞳",
+        "team": "JPN"
+      },
+      {
+        "id": "shi-xunyao",
+        "name": "石洵瑶",
+        "team": "CHN"
+      },
+      {
+        "id": "chen-yi",
+        "name": "陈熠",
+        "team": "CHN"
+      },
+      {
+        "id": "zhu-yuling",
+        "name": "朱雨玲",
+        "team": "MAC"
+      },
+      {
+        "id": "shin-yubin",
+        "name": "申裕斌",
+        "team": "KOR"
+      },
+      {
+        "id": "kuai-man",
+        "name": "蒯曼",
+        "team": "CHN"
+      },
+      {
+        "id": "hashimoto",
+        "name": "桥本帆乃香",
+        "team": "JPN"
+      },
+      {
+        "id": "winter",
+        "name": "沙宾·温特",
+        "team": "GER"
+      },
+      {
+        "id": "chen-xingtong",
+        "name": "陈幸同",
+        "team": "CHN"
+      },
+      {
+        "id": "sun-yingsha",
+        "name": "孙颖莎",
+        "team": "CHN"
+      },
+      {
+        "id": "lim-shin",
+        "name": "林钟勋 / 申裕斌",
+        "team": "KOR"
+      },
+      {
+        "id": "calderano-takahashi",
+        "name": "雨果·卡尔德拉诺 / 布鲁娜·高桥",
+        "team": "BRA"
+      },
+      {
+        "id": "qiu-winter",
+        "name": "邱党 / 沙宾·温特",
+        "team": "GER"
+      },
+      {
+        "id": "wang-sun",
+        "name": "王楚钦 / 孙颖莎",
+        "team": "CHN"
+      },
+      {
+        "id": "robles-xiao",
+        "name": "阿尔瓦罗·罗布勒斯 / 肖瑶茜",
+        "team": "ESP"
+      },
+      {
+        "id": "lin-cheng",
+        "name": "林昀儒 / 郑怡静",
+        "team": "TPE"
+      },
+      {
+        "id": "shah-chitale",
+        "name": "马努什·沙阿 / 奇塔莱",
+        "team": "IND"
+      },
+      {
+        "id": "wong-doo",
+        "name": "黄镇廷 / 杜凯琹",
+        "team": "HKG"
+      }
+    ],
+    "sources": [
+      {
+        "id": "wtt-draw-ws",
+        "url": "https://www.youtube.com/watch?v=o_rrxjvlRHk&t=840s",
+        "label": "WTT 官方抽签回放：女单",
+        "kind": "official",
+        "family": "wtt"
+      },
+      {
+        "id": "wtt-draw-ms",
+        "url": "https://www.youtube.com/watch?v=o_rrxjvlRHk&t=1160s",
+        "label": "WTT 官方抽签回放：男单",
+        "kind": "official",
+        "family": "wtt"
+      },
+      {
+        "id": "wtt-draw-xd",
+        "url": "https://www.youtube.com/watch?v=o_rrxjvlRHk&t=1430s",
+        "label": "WTT 官方抽签回放：混双",
+        "kind": "official",
+        "family": "wtt"
+      },
+      {
+        "id": "wtt-3255",
+        "url": "https://www.worldtabletennis.com/eventInfo?eventId=3255",
+        "label": "WTT 赛事及赛程",
+        "kind": "official",
+        "family": "wtt"
+      },
+      {
+        "id": "wtt-2026-rules",
+        "url": "https://wttwebcmsprod.blob.core.windows.net/technicaldocuments/WTT_Series%20%26%20Feeder_Handbook_2026.pdf#page=24",
+        "label": "WTT 2026 手册：单打七局四胜、混双五局三胜",
+        "kind": "official",
+        "family": "wtt"
+      },
+      {
+        "id": "hktta",
+        "url": "https://hktta.org.hk/cgi-bin/display/news.cgi?news=5184",
+        "label": "中国香港乒乓总会赛事预告",
+        "kind": "official",
+        "family": "hktta"
+      },
+      {
+        "id": "kaitak",
+        "url": "https://kaitaksportspark.com.hk/events-tickets/wtt-finals-hong-kong-2026",
+        "label": "启德体育园比赛日期及场馆",
+        "kind": "official",
+        "family": "kaitak"
+      }
+    ],
+    "rules": {
+      "bo7": {
+        "best_of": 7,
+        "points": 11,
+        "win_by": 2
+      },
+      "bo5": {
+        "best_of": 5,
+        "points": 11,
+        "win_by": 2
+      }
+    },
+    "matches": [
+      {
+        "id": "ms-r16-1",
+        "draw": "MS",
+        "round": "16 强",
+        "slots": [
+          {
+            "entry": "matsushima"
+          },
+          {
+            "entry": "jorgic"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-r16-2",
+        "draw": "MS",
+        "round": "16 强",
+        "slots": [
+          {
+            "entry": "zhou-qihao"
+          },
+          {
+            "entry": "calderano"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-r16-3",
+        "draw": "MS",
+        "round": "16 强",
+        "slots": [
+          {
+            "entry": "wang-chuqin"
+          },
+          {
+            "entry": "alexis-lebrun"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-r16-4",
+        "draw": "MS",
+        "round": "16 强",
+        "slots": [
+          {
+            "entry": "franziska"
+          },
+          {
+            "entry": "dang-qiu"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-r16-5",
+        "draw": "MS",
+        "round": "16 强",
+        "slots": [
+          {
+            "entry": "wen-ruibo"
+          },
+          {
+            "entry": "jang-woojin"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-r16-6",
+        "draw": "MS",
+        "round": "16 强",
+        "slots": [
+          {
+            "entry": "moregardh"
+          },
+          {
+            "entry": "felix-lebrun"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-r16-7",
+        "draw": "MS",
+        "round": "16 强",
+        "slots": [
+          {
+            "entry": "lin-shidong"
+          },
+          {
+            "entry": "togami"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-r16-8",
+        "draw": "MS",
+        "round": "16 强",
+        "slots": [
+          {
+            "entry": "lin-yun-ju"
+          },
+          {
+            "entry": "tomokazu-harimoto"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-qf-1",
+        "draw": "MS",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "winner": "ms-r16-1"
+          },
+          {
+            "winner": "ms-r16-2"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-qf-2",
+        "draw": "MS",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "winner": "ms-r16-3"
+          },
+          {
+            "winner": "ms-r16-4"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-qf-3",
+        "draw": "MS",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "winner": "ms-r16-5"
+          },
+          {
+            "winner": "ms-r16-6"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-qf-4",
+        "draw": "MS",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "winner": "ms-r16-7"
+          },
+          {
+            "winner": "ms-r16-8"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-sf-1",
+        "draw": "MS",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "ms-qf-1"
+          },
+          {
+            "winner": "ms-qf-2"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-sf-2",
+        "draw": "MS",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "ms-qf-3"
+          },
+          {
+            "winner": "ms-qf-4"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ms-final",
+        "draw": "MS",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "ms-sf-1"
+          },
+          {
+            "winner": "ms-sf-2"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-r16-1",
+        "draw": "WS",
+        "round": "16 强",
+        "slots": [
+          {
+            "entry": "wang-manyu"
+          },
+          {
+            "entry": "hayata"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-r16-2",
+        "draw": "WS",
+        "round": "16 强",
+        "slots": [
+          {
+            "entry": "joo-cheonhui"
+          },
+          {
+            "entry": "wang-yidi"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-r16-3",
+        "draw": "WS",
+        "round": "16 强",
+        "slots": [
+          {
+            "entry": "miwa-harimoto"
+          },
+          {
+            "entry": "odo"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-r16-4",
+        "draw": "WS",
+        "round": "16 强",
+        "slots": [
+          {
+            "entry": "sato"
+          },
+          {
+            "entry": "shi-xunyao"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-r16-5",
+        "draw": "WS",
+        "round": "16 强",
+        "slots": [
+          {
+            "entry": "chen-yi"
+          },
+          {
+            "entry": "zhu-yuling"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-r16-6",
+        "draw": "WS",
+        "round": "16 强",
+        "slots": [
+          {
+            "entry": "shin-yubin"
+          },
+          {
+            "entry": "kuai-man"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-r16-7",
+        "draw": "WS",
+        "round": "16 强",
+        "slots": [
+          {
+            "entry": "hashimoto"
+          },
+          {
+            "entry": "winter"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-r16-8",
+        "draw": "WS",
+        "round": "16 强",
+        "slots": [
+          {
+            "entry": "chen-xingtong"
+          },
+          {
+            "entry": "sun-yingsha"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-qf-1",
+        "draw": "WS",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "winner": "ws-r16-1"
+          },
+          {
+            "winner": "ws-r16-2"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-qf-2",
+        "draw": "WS",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "winner": "ws-r16-3"
+          },
+          {
+            "winner": "ws-r16-4"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-qf-3",
+        "draw": "WS",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "winner": "ws-r16-5"
+          },
+          {
+            "winner": "ws-r16-6"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-qf-4",
+        "draw": "WS",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "winner": "ws-r16-7"
+          },
+          {
+            "winner": "ws-r16-8"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-sf-1",
+        "draw": "WS",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "ws-qf-1"
+          },
+          {
+            "winner": "ws-qf-2"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-sf-2",
+        "draw": "WS",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "ws-qf-3"
+          },
+          {
+            "winner": "ws-qf-4"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "ws-final",
+        "draw": "WS",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "ws-sf-1"
+          },
+          {
+            "winner": "ws-sf-2"
+          }
+        ],
+        "rule": "bo7",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-qf-1",
+        "draw": "XD",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "entry": "lim-shin"
+          },
+          {
+            "entry": "calderano-takahashi"
+          }
+        ],
+        "rule": "bo5",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-qf-2",
+        "draw": "XD",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "entry": "qiu-winter"
+          },
+          {
+            "entry": "wang-sun"
+          }
+        ],
+        "rule": "bo5",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-qf-3",
+        "draw": "XD",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "entry": "robles-xiao"
+          },
+          {
+            "entry": "lin-cheng"
+          }
+        ],
+        "rule": "bo5",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-qf-4",
+        "draw": "XD",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "entry": "shah-chitale"
+          },
+          {
+            "entry": "wong-doo"
+          }
+        ],
+        "rule": "bo5",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-sf-1",
+        "draw": "XD",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "xd-qf-1"
+          },
+          {
+            "winner": "xd-qf-2"
+          }
+        ],
+        "rule": "bo5",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-sf-2",
+        "draw": "XD",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "xd-qf-3"
+          },
+          {
+            "winner": "xd-qf-4"
+          }
+        ],
+        "rule": "bo5",
+        "status": "scheduled"
+      },
+      {
+        "id": "xd-final",
+        "draw": "XD",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "xd-sf-1"
+          },
+          {
+            "winner": "xd-sf-2"
+          }
+        ],
+        "rule": "bo5",
+        "status": "scheduled"
+      }
+    ],
+    "layout": {
+      "MS": {
+        "rounds": {
+          "main": [
+            [
+              "ms-r16-1",
+              "ms-r16-2",
+              "ms-r16-3",
+              "ms-r16-4",
+              "ms-r16-5",
+              "ms-r16-6",
+              "ms-r16-7",
+              "ms-r16-8"
+            ],
+            [
+              "ms-qf-1",
+              "ms-qf-2",
+              "ms-qf-3",
+              "ms-qf-4"
+            ],
+            [
+              "ms-sf-1",
+              "ms-sf-2"
+            ],
+            [
+              "ms-final"
+            ]
+          ]
+        }
+      },
+      "WS": {
+        "rounds": {
+          "main": [
+            [
+              "ws-r16-1",
+              "ws-r16-2",
+              "ws-r16-3",
+              "ws-r16-4",
+              "ws-r16-5",
+              "ws-r16-6",
+              "ws-r16-7",
+              "ws-r16-8"
+            ],
+            [
+              "ws-qf-1",
+              "ws-qf-2",
+              "ws-qf-3",
+              "ws-qf-4"
+            ],
+            [
+              "ws-sf-1",
+              "ws-sf-2"
+            ],
+            [
+              "ws-final"
+            ]
+          ]
+        }
+      },
+      "XD": {
+        "rounds": {
+          "main": [
+            [
+              "xd-qf-1",
+              "xd-qf-2",
+              "xd-qf-3",
+              "xd-qf-4"
+            ],
+            [
+              "xd-sf-1",
+              "xd-sf-2"
+            ],
+            [
+              "xd-final"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}
