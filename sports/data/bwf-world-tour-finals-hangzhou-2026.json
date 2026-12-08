@@ -9,15 +9,23 @@
   "output": "docs/2026/12/bwf-world-tour-finals-hangzhou-2026/index.html",
   "notices": [
     "12 月 9 日至 13 日 · 杭州；先打小组赛，后进行半决赛与决赛。",
-    "五个项目、10 组、60 场小组对阵。分组由直播吧和 Sportstar 独立报道交叉核对，印尼 iNews 另核三项涉及印尼选手的分组。未正式核实的单场开球时间留空。",
+    "五个项目、10 组、60 场小组对阵。12 月 9–10 日两轮 40 场按大麦发布的赛事赛程图列于下方。每场地只给首场固定时刻，其余按顺序进行，不估算开球时间。",
     "每组前两名出线。半决赛另行抽签，同项目两组第一分开，不预设 A1 对 B2。",
-    "小组表赛中按胜场暂列；同分、退出或退赛及最终晋级以官方榜为准。"
+    "小组表赛中按胜场暂列；同分、退出或退赛及最终晋级以官方榜为准。",
+    "12 月 9 日 09:30 · 1 号场（依次）｜1．保木卓朗／小林优吾 vs 本·莱恩／肖恩·文迪；2．安洗莹 vs 因达农；3．刘圣书／谭宁 vs 许尹鏸／林芝昀；4．王祉怡 vs 宫崎友花；5．蒋振邦／魏雅欣 vs 汤姆·吉凯尔／德尔吕",
+    "12 月 9 日 09:30 · 2 号场（依次）｜1．福岛由纪／松本麻佑 vs 加布里埃拉·斯托伊娃／斯蒂法尼·斯托伊娃；2．渡边勇大／田口真彩 vs 古贺辉／斋藤夏；3．阿尔维·法汉 vs 赖浩俊；4．吴世飞／伊祖丁 vs Daniel Lundgaard／Mads Vestergaard；5．克里斯托·波波夫 vs 周天成",
+    "12 月 9 日 17:00 · 1 号场（依次）｜1．陈雨菲 vs 辛杜；2．梁伟铿／王昶 vs 陈柏阳／刘毅；3．冯彦哲／黄东萍 vs 德差波／苏皮萨拉；4．安东森 vs 亚历克斯·拉尼耶；5．马蒂亚斯·克里斯蒂安森／亚历山德拉·博尔 vs 叶宏蔚／詹又蓁",
+    "12 月 9 日 17:00 · 2 号场（依次）｜1．昆拉武特 vs 拉克什亚·森；2．山口茜 vs 李美妙；3．金元浩／徐承宰 vs 阿尔菲安／菲克里；4．岩永铃／中西贵映 vs Amallia Cahaya Pratiwi／Siti Fadia Silva Ramadhanti；5．陈康乐／蒂娜 vs 白荷娜／李绍希",
+    "12 月 10 日 09:30 · 1 号场（依次）｜1．吴世飞／伊祖丁 vs 本·莱恩／肖恩·文迪；2．王祉怡 vs 因达农；3．刘圣书／谭宁 vs 加布里埃拉·斯托伊娃／斯蒂法尼·斯托伊娃；4．蒋振邦／魏雅欣 vs 渡边勇大／田口真彩；5．陈雨菲 vs 李美妙",
+    "12 月 10 日 09:30 · 2 号场（依次）｜1．安洗莹 vs 宫崎友花；2．福岛由纪／松本麻佑 vs 许尹鏸／林芝昀；3．保木卓朗／小林优吾 vs Daniel Lundgaard／Mads Vestergaard；4．汤姆·吉凯尔／德尔吕 vs 古贺辉／斋藤夏；5．阿尔维·法汉 vs 周天成",
+    "12 月 10 日 17:00 · 1 号场（依次）｜1．阿尔菲安／菲克里 vs 梁伟铿／王昶；2．金元浩／徐承宰 vs 陈柏阳／刘毅；3．冯彦哲／黄东萍 vs 叶宏蔚／詹又蓁；4．岩永铃／中西贵映 vs 白荷娜／李绍希；5．昆拉武特 vs 亚历克斯·拉尼耶",
+    "12 月 10 日 17:00 · 2 号场（依次）｜1．克里斯托·波波夫 vs 赖浩俊；2．山口茜 vs 辛杜；3．马蒂亚斯·克里斯蒂安森／亚历山德拉·博尔 vs 德差波／苏皮萨拉；4．安东森 vs 拉克什亚·森；5．陈康乐／蒂娜 vs Amallia Cahaya Pratiwi／Siti Fadia Silva Ramadhanti"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-05T13:00:40+08:00",
+      "snapshot_at": "2026-12-08T08:00:36+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -258,6 +266,13 @@
         "url": "https://system.bwfbadminton.com/documents/folder_1_81/Statutes/CHAPTER-5---TECHNICAL-REGULATIONS/Section%205.2.2%20-%20BWF%20World%20Tour%20Regulations.pdf",
         "kind": "official",
         "family": "bwf"
+      },
+      {
+        "id": "hangzhou-oop-damai",
+        "label": "大麦官方 · 12 月 9–10 日赛事赛程图（场地、顺序及首场时间）",
+        "url": "https://www.sina.cn/news/detail/5373557329628799.html",
+        "kind": "official",
+        "family": "hangzhou-event-schedule"
       }
     ],
     "rules": {
@@ -463,7 +478,14 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-10T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "hangzhou-oop-damai"
+          ],
+          "verified_at": "2026-12-08T08:00:36+08:00"
+        }
       },
       {
         "id": "ms-a-1v4",
@@ -591,7 +613,14 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-09T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "hangzhou-oop-damai"
+          ],
+          "verified_at": "2026-12-08T08:00:36+08:00"
+        }
       },
       {
         "id": "ms-b-2v4",
@@ -732,7 +761,14 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-09T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "hangzhou-oop-damai"
+          ],
+          "verified_at": "2026-12-08T08:00:36+08:00"
+        }
       },
       {
         "id": "ws-a-2v4",
@@ -796,7 +832,14 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-10T09:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "hangzhou-oop-damai"
+          ],
+          "verified_at": "2026-12-08T08:00:36+08:00"
+        }
       },
       {
         "id": "ws-b-1v4",
@@ -937,7 +980,14 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-10T09:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "hangzhou-oop-damai"
+          ],
+          "verified_at": "2026-12-08T08:00:36+08:00"
+        }
       },
       {
         "id": "md-a-1v4",
@@ -969,7 +1019,14 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-09T09:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "hangzhou-oop-damai"
+          ],
+          "verified_at": "2026-12-08T08:00:36+08:00"
+        }
       },
       {
         "id": "md-a-2v4",
@@ -1065,7 +1122,14 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-10T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "hangzhou-oop-damai"
+          ],
+          "verified_at": "2026-12-08T08:00:36+08:00"
+        }
       },
       {
         "id": "md-b-2v4",
@@ -1286,7 +1350,14 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-09T09:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "hangzhou-oop-damai"
+          ],
+          "verified_at": "2026-12-08T08:00:36+08:00"
+        }
       },
       {
         "id": "wd-b-2v3",
