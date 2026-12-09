@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-09T20:01:45+08:00",
+      "snapshot_at": "2026-12-09T20:31:36+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -418,6 +418,13 @@
         "id": "scoretab-17712275",
         "label": "Scoretab · 冯彦哲／黄东萍—德差波／苏皮萨拉完赛卡",
         "url": "https://scoretab.in/badminton/match/17712275",
+        "kind": "independent",
+        "family": "scoretab"
+      },
+      {
+        "id": "scoretab-17712253",
+        "label": "Scoretab · 金元浩／徐承宰—阿尔菲安／菲克里完赛卡",
+        "url": "https://scoretab.in/badminton/match/17712253",
         "kind": "independent",
         "family": "scoretab"
       }
@@ -1423,7 +1430,33 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            22,
+            20
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            21,
+            14
+          ]
+        ],
+        "result_for": [
+          "md-b-1",
+          "md-b-2"
+        ],
+        "verification": {
+          "source_ids": [
+            "scoretab-17712253",
+            "livesport-doubles-men"
+          ],
+          "verified_at": "2026-12-09T20:31:36+08:00"
+        }
       },
       {
         "id": "md-b-1v3",
