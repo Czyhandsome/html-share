@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-09T14:01:02+08:00",
+      "snapshot_at": "2026-12-09T15:01:34+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -721,7 +721,7 @@
           }
         ],
         "rule": "bo7",
-        "status": "live",
+        "status": "completed",
         "scheduled_at": "2026-12-09T13:30:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -733,13 +733,39 @@
           "sato",
           "shi-xunyao"
         ],
-        "blocker": "WTT 官方比赛卡显示进行中，待官方终局。",
         "verification": {
           "source_ids": [
             "wtt-3255-ws-r16-4"
           ],
-          "verified_at": "2026-12-09T14:01:02+08:00"
-        }
+          "verified_at": "2026-12-09T15:01:34+08:00"
+        },
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            4,
+            11
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            7,
+            11
+          ]
+        ]
       },
       {
         "id": "ws-r16-5",
