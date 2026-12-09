@@ -225,8 +225,18 @@ async function checkConnectedBracket(page, groupFixture = false) {
     const sampleMatch = scoredMatch || firstDraw[0];
     if (!sampleMatch) return;
     const firstMatch = matchFor(sampleMatch.id);
+    // Separate automatic scrolling from the interaction under test. The page
+    // deliberately dismisses unpinned tooltips on scroll.
+    const revealSample = async () => {
+        await firstMatch.scrollIntoViewIfNeeded();
+        await page.evaluate(() => new Promise(resolve => {
+            requestAnimationFrame(() => requestAnimationFrame(resolve));
+        }));
+    };
+    await page.mouse.move(0, 0);
+    await revealSample();
     await firstMatch.hover();
-    assert.ok(await tooltip.isVisible());
+    assert.ok(await tooltip.isVisible(), `${page.url()}: hover should show details for ${sampleMatch.id}`);
     if (scoredMatch) assert.match(await tooltip.locator('.tip-note').allTextContents().then(lines => lines.join(' ')), /逐局/);
     if (wtt) {
         assert.equal(await panel.locator('.wires path.hot').count(), 4);
@@ -248,8 +258,9 @@ async function checkConnectedBracket(page, groupFixture = false) {
     assert.equal(await panel.locator('.wires path.hot').count(), 0);
 
     await firstTab.focus();
+    await revealSample();
     await firstMatch.focus();
-    assert.ok(await tooltip.isVisible(), 'keyboard focus should reveal match details');
+    assert.ok(await tooltip.isVisible(), `${page.url()}: keyboard focus should show details for ${sampleMatch.id}`);
     await firstMatch.press('Enter');
     await firstTab.focus();
     assert.ok(await tooltip.isVisible(), 'Enter should pin the tooltip');
