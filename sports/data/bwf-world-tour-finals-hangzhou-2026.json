@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-09T13:32:06+08:00",
+      "snapshot_at": "2026-12-09T14:32:48+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -364,6 +364,20 @@
         "url": "https://scoretab.in/badminton/match/17712237",
         "kind": "independent",
         "family": "scoretab"
+      },
+      {
+        "id": "scoretab-17712278",
+        "label": "Scoretab · 蒋振邦／魏雅欣—吉凯尔／德尔吕完赛卡",
+        "url": "https://scoretab.in/badminton/match/17712278",
+        "kind": "independent",
+        "family": "scoretab"
+      },
+      {
+        "id": "scoretab-17712212",
+        "label": "Scoretab · 克里斯托·波波夫—周天成完赛卡",
+        "url": "https://scoretab.in/badminton/match/17712212",
+        "kind": "independent",
+        "family": "scoretab"
       }
     ],
     "rules": {
@@ -592,7 +606,33 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            21,
+            10
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            13,
+            21
+          ]
+        ],
+        "result_for": [
+          "ms-a-1",
+          "ms-a-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "scoretab-17712212",
+            "livesport-men"
+          ],
+          "verified_at": "2026-12-09T14:32:48+08:00"
+        }
       },
       {
         "id": "ms-a-2v3",
@@ -1807,7 +1847,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            13,
+            21
+          ],
+          [
+            17,
+            21
+          ]
+        ],
+        "result_for": [
+          "xd-b-1",
+          "xd-b-2"
+        ],
+        "verification": {
+          "source_ids": [
+            "scoretab-17712278",
+            "livesport-mixed-doubles"
+          ],
+          "verified_at": "2026-12-09T14:32:48+08:00"
+        }
       },
       {
         "id": "xd-b-1v3",
