@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-09T21:31:42+08:00",
+      "snapshot_at": "2026-12-09T22:01:25+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -1222,7 +1222,14 @@
           }
         ],
         "rule": "bo5",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-11T12:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-09T22:01:25+08:00"
+        }
       },
       {
         "id": "xd-sf-2",
@@ -1237,7 +1244,14 @@
           }
         ],
         "rule": "bo5",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-11T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-09T22:01:25+08:00"
+        }
       },
       {
         "id": "xd-final",
