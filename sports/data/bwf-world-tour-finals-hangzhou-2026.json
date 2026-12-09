@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-09T22:29:39+08:00",
+      "snapshot_at": "2026-12-09T22:58:11+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -448,6 +448,20 @@
         "url": "https://scoretab.in/badminton/match/17712274",
         "kind": "independent",
         "family": "scoretab"
+      },
+      {
+        "id": "scoretab-17712261",
+        "label": "Scoretab · 陈康乐／蒂娜对白荷娜／李绍希逐局赛果",
+        "url": "https://scoretab.in/badminton/match/17712261",
+        "kind": "independent",
+        "family": "scoretab"
+      },
+      {
+        "id": "aiscore-2q156cd3owrse76",
+        "label": "AiScore · 陈康乐／蒂娜对白荷娜／李绍希逐局赛果",
+        "url": "https://www.aiscore.com/badminton/match-pearly-tan-thinaah-muralitharan-baek-ha-na-lee-so-hee/2q156cd3owrse76",
+        "kind": "independent",
+        "family": "aiscore"
       }
     ],
     "rules": {
@@ -1709,7 +1723,33 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            20,
+            22
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            11,
+            21
+          ]
+        ],
+        "result_for": [
+          "wd-a-1",
+          "wd-a-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "scoretab-17712261",
+            "aiscore-2q156cd3owrse76"
+          ],
+          "verified_at": "2026-12-09T22:58:11+08:00"
+        }
       },
       {
         "id": "wd-a-2v3",
