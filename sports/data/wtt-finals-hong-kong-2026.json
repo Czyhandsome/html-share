@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-09T13:01:05+08:00",
+      "snapshot_at": "2026-12-09T14:01:02+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -306,6 +306,13 @@
         "label": "WTT 官方比赛卡：林诗栋对户上隼辅",
         "kind": "official",
         "family": "wtt"
+      },
+      {
+        "id": "wtt-3255-ws-r16-4",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------8FNL000400----------.json",
+        "label": "WTT 官方比赛卡：佐藤瞳对石洵瑶",
+        "kind": "official",
+        "family": "wtt"
       }
     ],
     "rules": {
@@ -466,7 +473,7 @@
           }
         ],
         "rule": "bo7",
-        "status": "live",
+        "status": "completed",
         "scheduled_at": "2026-12-09T12:40:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -478,13 +485,35 @@
           "lin-shidong",
           "togami"
         ],
-        "blocker": "WTT 官方比赛卡显示进行中，待官方终局。",
         "verification": {
           "source_ids": [
             "wtt-3255-ms-r16-7"
           ],
-          "verified_at": "2026-12-09T13:01:05+08:00"
-        }
+          "verified_at": "2026-12-09T14:01:02+08:00"
+        },
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            10,
+            12
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            9,
+            11
+          ]
+        ]
       },
       {
         "id": "ms-r16-8",
@@ -692,13 +721,24 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled",
+        "status": "live",
         "scheduled_at": "2026-12-09T13:30:00+08:00",
         "schedule_verification": {
           "source_ids": [
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-07T22:08:28+08:00"
+        },
+        "result_for": [
+          "sato",
+          "shi-xunyao"
+        ],
+        "blocker": "WTT 官方比赛卡显示进行中，待官方终局。",
+        "verification": {
+          "source_ids": [
+            "wtt-3255-ws-r16-4"
+          ],
+          "verified_at": "2026-12-09T14:01:02+08:00"
         }
       },
       {
