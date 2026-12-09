@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-09T21:31:42+08:00",
+      "snapshot_at": "2026-12-09T22:29:39+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -439,6 +439,13 @@
         "id": "scoretab-17712263",
         "label": "Scoretab · 岩永铃／中西贵映对印尼组合逐局赛果",
         "url": "https://scoretab.in/badminton/match/17712263",
+        "kind": "independent",
+        "family": "scoretab"
+      },
+      {
+        "id": "scoretab-17712274",
+        "label": "Scoretab · 克里斯蒂安森／博尔对叶宏蔚／詹又蓁逐局赛果",
+        "url": "https://scoretab.in/badminton/match/17712274",
         "kind": "independent",
         "family": "scoretab"
       }
@@ -2050,7 +2057,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            21,
+            18
+          ],
+          [
+            21,
+            18
+          ]
+        ],
+        "result_for": [
+          "xd-a-2",
+          "xd-a-3"
+        ],
+        "verification": {
+          "source_ids": [
+            "scoretab-17712274",
+            "livesport-mixed-doubles"
+          ],
+          "verified_at": "2026-12-09T22:29:39+08:00"
+        }
       },
       {
         "id": "xd-a-2v4",
