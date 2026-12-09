@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-09T19:01:11+08:00",
+      "snapshot_at": "2026-12-09T20:01:45+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -327,6 +327,13 @@
         "label": "WTT 官方比赛卡：张本美和对大藤沙月",
         "kind": "official",
         "family": "wtt"
+      },
+      {
+        "id": "wtt-3255-ms-r16-8",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEMSINGLES-----------8FNL000800----------.json",
+        "label": "WTT 官方比赛卡：林昀儒对张本智和",
+        "kind": "official",
+        "family": "wtt"
       }
     ],
     "rules": {
@@ -542,13 +549,24 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled",
+        "status": "live",
         "scheduled_at": "2026-12-09T19:30:00+08:00",
         "schedule_verification": {
           "source_ids": [
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-07T22:08:28+08:00"
+        },
+        "result_for": [
+          "lin-yun-ju",
+          "tomokazu-harimoto"
+        ],
+        "blocker": "WTT 官方比赛卡显示进行中，待官方终局。",
+        "verification": {
+          "source_ids": [
+            "wtt-3255-ms-r16-8"
+          ],
+          "verified_at": "2026-12-09T20:01:45+08:00"
         }
       },
       {
@@ -713,7 +731,7 @@
           }
         ],
         "rule": "bo7",
-        "status": "live",
+        "status": "completed",
         "scheduled_at": "2026-12-09T18:40:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -725,13 +743,43 @@
           "miwa-harimoto",
           "odo"
         ],
-        "blocker": "WTT 官方比赛卡显示进行中，待官方终局。",
         "verification": {
           "source_ids": [
             "wtt-3255-ws-r16-3"
           ],
-          "verified_at": "2026-12-09T19:01:11+08:00"
-        }
+          "verified_at": "2026-12-09T20:01:45+08:00"
+        },
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            4
+          ]
+        ]
       },
       {
         "id": "ws-r16-4",
