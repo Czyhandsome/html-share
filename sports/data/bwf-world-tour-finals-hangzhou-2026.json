@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-08T08:00:36+08:00",
+      "snapshot_at": "2026-12-09T10:31:35+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -273,6 +273,34 @@
         "url": "https://www.sina.cn/news/detail/5373557329628799.html",
         "kind": "official",
         "family": "hangzhou-event-schedule"
+      },
+      {
+        "id": "scoretab-17712232",
+        "label": "Scoretab · 保木卓朗／小林优吾—本·莱恩／肖恩·文迪完赛卡",
+        "url": "https://scoretab.in/badminton/match/17712232",
+        "kind": "independent",
+        "family": "scoretab"
+      },
+      {
+        "id": "livesport-doubles-men",
+        "label": "Livesport · 杭州总决赛男双赛果",
+        "url": "https://www.livesport.com/en/badminton/bwf-world-tour-doubles-men/world-tour-finals/results/",
+        "kind": "independent",
+        "family": "livesport"
+      },
+      {
+        "id": "scoretab-17712269",
+        "label": "Scoretab · 福岛由纪／松本麻佑—斯托伊娃姐妹完赛卡",
+        "url": "https://scoretab.in/badminton/match/17712269",
+        "kind": "independent",
+        "family": "scoretab"
+      },
+      {
+        "id": "livesport-doubles-women",
+        "label": "Livesport · 杭州总决赛女双赛果",
+        "url": "https://www.livesport.com/en/badminton/bwf-world-tour-doubles-women/world-tour-finals/results/",
+        "kind": "independent",
+        "family": "livesport"
       }
     ],
     "rules": {
@@ -1019,13 +1047,35 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-09T09:30:00+08:00",
         "schedule_verification": {
           "source_ids": [
             "hangzhou-oop-damai"
           ],
           "verified_at": "2026-12-08T08:00:36+08:00"
+        },
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            21,
+            18
+          ],
+          [
+            21,
+            18
+          ]
+        ],
+        "result_for": [
+          "md-a-2",
+          "md-a-3"
+        ],
+        "verification": {
+          "source_ids": [
+            "scoretab-17712232",
+            "livesport-doubles-men"
+          ],
+          "verified_at": "2026-12-09T10:31:35+08:00"
         }
       },
       {
@@ -1350,13 +1400,35 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-09T09:30:00+08:00",
         "schedule_verification": {
           "source_ids": [
             "hangzhou-oop-damai"
           ],
           "verified_at": "2026-12-08T08:00:36+08:00"
+        },
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            21,
+            9
+          ],
+          [
+            21,
+            12
+          ]
+        ],
+        "result_for": [
+          "wd-b-1",
+          "wd-b-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "scoretab-17712269",
+            "livesport-doubles-women"
+          ],
+          "verified_at": "2026-12-09T10:31:35+08:00"
         }
       },
       {
