@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-09T18:02:16+08:00",
+      "snapshot_at": "2026-12-09T19:01:11+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -397,6 +397,13 @@
         "id": "scoretab-17712221",
         "label": "Scoretab · 昆拉武特—拉克什亚·森完赛卡",
         "url": "https://scoretab.in/badminton/match/17712221",
+        "kind": "independent",
+        "family": "scoretab"
+      },
+      {
+        "id": "scoretab-17712223",
+        "label": "Scoretab · 山口茜—李美妙完赛卡",
+        "url": "https://scoretab.in/badminton/match/17712223",
         "kind": "independent",
         "family": "scoretab"
       }
@@ -941,7 +948,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            21,
+            16
+          ],
+          [
+            21,
+            18
+          ]
+        ],
+        "result_for": [
+          "ws-a-1",
+          "ws-a-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "scoretab-17712223",
+            "livesport-women"
+          ],
+          "verified_at": "2026-12-09T19:01:11+08:00"
+        }
       },
       {
         "id": "ws-a-2v3",

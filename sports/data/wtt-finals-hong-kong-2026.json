@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-09T15:01:34+08:00",
+      "snapshot_at": "2026-12-09T19:01:11+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -311,6 +311,20 @@
         "id": "wtt-3255-ws-r16-4",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------8FNL000400----------.json",
         "label": "WTT 官方比赛卡：佐藤瞳对石洵瑶",
+        "kind": "official",
+        "family": "wtt"
+      },
+      {
+        "id": "wtt-3255-xd-qf-2",
+        "label": "WTT 官方赛果：邱党／温特对王楚钦／孙颖莎",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEXDOUBLES-----------QFNL000200----------.json",
+        "kind": "official",
+        "family": "wtt"
+      },
+      {
+        "id": "wtt-3255-ws-r16-3",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------8FNL000300----------.json",
+        "label": "WTT 官方比赛卡：张本美和对大藤沙月",
         "kind": "official",
         "family": "wtt"
       }
@@ -699,13 +713,24 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled",
+        "status": "live",
         "scheduled_at": "2026-12-09T18:40:00+08:00",
         "schedule_verification": {
           "source_ids": [
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-07T22:08:28+08:00"
+        },
+        "result_for": [
+          "miwa-harimoto",
+          "odo"
+        ],
+        "blocker": "WTT 官方比赛卡显示进行中，待官方终局。",
+        "verification": {
+          "source_ids": [
+            "wtt-3255-ws-r16-3"
+          ],
+          "verified_at": "2026-12-09T19:01:11+08:00"
         }
       },
       {
@@ -1024,13 +1049,42 @@
           }
         ],
         "rule": "bo5",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-09T18:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-07T22:08:28+08:00"
+        },
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            3,
+            11
+          ]
+        ],
+        "result_for": [
+          "qiu-winter",
+          "wang-sun"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-xd-qf-2"
+          ],
+          "verified_at": "2026-12-09T19:01:11+08:00"
         }
       },
       {
