@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-09T10:31:35+08:00",
+      "snapshot_at": "2026-12-09T11:32:15+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -299,6 +299,34 @@
         "id": "livesport-doubles-women",
         "label": "Livesport · 杭州总决赛女双赛果",
         "url": "https://www.livesport.com/en/badminton/bwf-world-tour-doubles-women/world-tour-finals/results/",
+        "kind": "independent",
+        "family": "livesport"
+      },
+      {
+        "id": "scoretab-17712235",
+        "label": "Scoretab · 安洗莹—因达农完赛卡",
+        "url": "https://scoretab.in/badminton/match/17712235",
+        "kind": "independent",
+        "family": "scoretab"
+      },
+      {
+        "id": "livesport-women",
+        "label": "Livesport · 杭州总决赛女单赛果",
+        "url": "https://www.livesport.com/en/badminton/bwf-world-tour-women/world-tour-finals/results/",
+        "kind": "independent",
+        "family": "livesport"
+      },
+      {
+        "id": "scoretab-17712271",
+        "label": "Scoretab · 渡边勇大／田口真彩—古贺辉／斋藤夏完赛卡",
+        "url": "https://scoretab.in/badminton/match/17712271",
+        "kind": "independent",
+        "family": "scoretab"
+      },
+      {
+        "id": "livesport-mixed-doubles",
+        "label": "Livesport · 杭州总决赛混双赛果",
+        "url": "https://www.livesport.com/en/badminton/bwf-world-tour-mixed-doubles/world-tour-finals/results/",
         "kind": "independent",
         "family": "livesport"
       }
@@ -883,7 +911,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            21,
+            17
+          ],
+          [
+            21,
+            12
+          ]
+        ],
+        "result_for": [
+          "ws-b-1",
+          "ws-b-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "scoretab-17712235",
+            "livesport-women"
+          ],
+          "verified_at": "2026-12-09T11:32:15+08:00"
+        }
       },
       {
         "id": "ws-b-2v3",
@@ -1714,7 +1764,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            14,
+            21
+          ],
+          [
+            11,
+            21
+          ]
+        ],
+        "result_for": [
+          "xd-b-3",
+          "xd-b-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "scoretab-17712271",
+            "livesport-mixed-doubles"
+          ],
+          "verified_at": "2026-12-09T11:32:15+08:00"
+        }
       },
       {
         "id": "xd-sf1",
