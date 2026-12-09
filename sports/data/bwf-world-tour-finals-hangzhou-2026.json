@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-09T12:30:58+08:00",
+      "snapshot_at": "2026-12-09T13:32:06+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -350,6 +350,20 @@
         "url": "https://www.livesport.com/en/badminton/bwf-world-tour-men/world-tour-finals/results/",
         "kind": "independent",
         "family": "livesport"
+      },
+      {
+        "id": "scoretab-17712238",
+        "label": "Scoretab · 王祉怡—宫崎友花完赛卡",
+        "url": "https://scoretab.in/badminton/match/17712238",
+        "kind": "independent",
+        "family": "scoretab"
+      },
+      {
+        "id": "scoretab-17712237",
+        "label": "Scoretab · 吴世飞／伊祖丁—隆德高／韦斯特高完赛卡",
+        "url": "https://scoretab.in/badminton/match/17712237",
+        "kind": "independent",
+        "family": "scoretab"
       }
     ],
     "rules": {
@@ -992,7 +1006,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            17,
+            21
+          ],
+          [
+            18,
+            21
+          ]
+        ],
+        "result_for": [
+          "ws-b-2",
+          "ws-b-3"
+        ],
+        "verification": {
+          "source_ids": [
+            "scoretab-17712238",
+            "livesport-women"
+          ],
+          "verified_at": "2026-12-09T13:32:06+08:00"
+        }
       },
       {
         "id": "ws-b-2v4",
@@ -1124,7 +1160,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            21,
+            14
+          ],
+          [
+            21,
+            13
+          ]
+        ],
+        "result_for": [
+          "md-a-1",
+          "md-a-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "scoretab-17712237",
+            "livesport-doubles-men"
+          ],
+          "verified_at": "2026-12-09T13:32:06+08:00"
+        }
       },
       {
         "id": "md-a-2v3",
