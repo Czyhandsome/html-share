@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-09T20:01:45+08:00",
+      "snapshot_at": "2026-12-09T21:31:42+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -549,7 +549,7 @@
           }
         ],
         "rule": "bo7",
-        "status": "live",
+        "status": "completed",
         "scheduled_at": "2026-12-09T19:30:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -561,13 +561,43 @@
           "lin-yun-ju",
           "tomokazu-harimoto"
         ],
-        "blocker": "WTT 官方比赛卡显示进行中，待官方终局。",
         "verification": {
           "source_ids": [
             "wtt-3255-ms-r16-8"
           ],
-          "verified_at": "2026-12-09T20:01:45+08:00"
-        }
+          "verified_at": "2026-12-09T21:31:42+08:00"
+        },
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            16,
+            18
+          ]
+        ]
       },
       {
         "id": "ms-qf-1",

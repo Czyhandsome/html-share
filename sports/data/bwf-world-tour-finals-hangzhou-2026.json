@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-09T20:31:36+08:00",
+      "snapshot_at": "2026-12-09T21:31:42+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -427,6 +427,20 @@
         "url": "https://scoretab.in/badminton/match/17712253",
         "kind": "independent",
         "family": "scoretab"
+      },
+      {
+        "id": "scoretab-17712222",
+        "label": "Scoretab · 安东森对拉尼耶逐局赛果",
+        "url": "https://scoretab.in/badminton/match/17712222",
+        "kind": "independent",
+        "family": "scoretab"
+      },
+      {
+        "id": "scoretab-17712263",
+        "label": "Scoretab · 岩永铃／中西贵映对印尼组合逐局赛果",
+        "url": "https://scoretab.in/badminton/match/17712263",
+        "kind": "independent",
+        "family": "scoretab"
       }
     ],
     "rules": {
@@ -799,7 +813,33 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            17,
+            21
+          ],
+          [
+            21,
+            6
+          ],
+          [
+            21,
+            23
+          ]
+        ],
+        "result_for": [
+          "ms-b-1",
+          "ms-b-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "scoretab-17712222",
+            "livesport-men"
+          ],
+          "verified_at": "2026-12-09T21:31:42+08:00"
+        }
       },
       {
         "id": "ms-b-2v3",
@@ -1678,7 +1718,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-09",
+        "games": [
+          [
+            21,
+            16
+          ],
+          [
+            21,
+            14
+          ]
+        ],
+        "result_for": [
+          "wd-a-2",
+          "wd-a-3"
+        ],
+        "verification": {
+          "source_ids": [
+            "scoretab-17712263",
+            "livesport-doubles-women"
+          ],
+          "verified_at": "2026-12-09T21:31:42+08:00"
+        }
       },
       {
         "id": "wd-a-2v4",
