@@ -653,11 +653,11 @@
         "url": "https://scoretab.in/badminton/match/17712251"
       },
       {
-        "id": "orcascore-hangzhou-md-b-1v4",
+        "id": "flashscore-E9Ma1uNP",
         "kind": "independent",
-        "family": "orcascore",
-        "label": "OrcaScore：金元浩／徐承宰对陈柏阳／刘毅",
-        "url": "https://orcascore.com/en/badminton/match/kim-w-h-seo-s-j-chen-b-y-liu-y-2026-12-10"
+        "family": "livesport",
+        "label": "Flashscore：金元浩／徐承宰对陈柏阳／刘毅",
+        "url": "https://m.flashscore.com/match/E9Ma1uNP/"
       },
       {
         "id": "scoretab-17712273",
@@ -667,11 +667,11 @@
         "url": "https://scoretab.in/badminton/match/17712273"
       },
       {
-        "id": "orcascore-hangzhou-xd-a-2v4",
+        "id": "flashscore-pbhplNBj",
         "kind": "independent",
-        "family": "orcascore",
-        "label": "OrcaScore：克里斯蒂安森／博尔对德差波／苏皮萨拉",
-        "url": "https://orcascore.com/en/badminton/match/christiansen-m-boeje-a-puavaranukroh-d-paewsampran-s-2026-12-10"
+        "family": "livesport",
+        "label": "Flashscore：克里斯蒂安森／博尔对德差波／苏皮萨拉",
+        "url": "https://m.flashscore.com/match/pbhplNBj/"
       }
     ],
     "rules": {
@@ -1966,7 +1966,7 @@
         "verification": {
           "source_ids": [
             "scoretab-17712251",
-            "orcascore-hangzhou-md-b-1v4"
+            "flashscore-E9Ma1uNP"
           ],
           "verified_at": "2026-12-10T19:31:33+08:00"
         }
@@ -2640,7 +2640,7 @@
         "verification": {
           "source_ids": [
             "scoretab-17712273",
-            "orcascore-hangzhou-xd-a-2v4"
+            "flashscore-pbhplNBj"
           ],
           "verified_at": "2026-12-10T19:31:33+08:00"
         }
