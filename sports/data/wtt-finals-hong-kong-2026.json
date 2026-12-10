@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-10T21:00:58+08:00",
+      "snapshot_at": "2026-12-10T22:01:32+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -383,6 +383,13 @@
         "family": "wtt",
         "label": "WTT 官方终局：莫雷加德对费利克斯·勒布伦",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEMSINGLES-----------8FNL000600----------.json"
+      },
+      {
+        "id": "wtt-3255-ws-r16-8",
+        "kind": "official",
+        "family": "wtt",
+        "label": "WTT 官方终局：陈幸同对孙颖莎",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------8FNL000800----------.json"
       }
     ],
     "rules": {
@@ -1179,7 +1186,7 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-10T20:20:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -1187,7 +1194,47 @@
           ],
           "verified_at": "2026-12-07T22:08:28+08:00"
         },
-        "blocker": "已到计划开赛时间，WTT 尚未给出可核验的官方终局。"
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "result_for": [
+          "chen-xingtong",
+          "sun-yingsha"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-ws-r16-8"
+          ],
+          "verified_at": "2026-12-10T22:01:32+08:00"
+        }
       },
       {
         "id": "ws-qf-1",
