@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-10T18:32:20+08:00",
+      "snapshot_at": "2026-12-10T18:59:57+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -630,6 +630,20 @@
         "family": "scoretab",
         "label": "Scoretab：阿尔菲安／菲克里对梁伟铿／王昶",
         "url": "https://scoretab.in/badminton/match/17712254"
+      },
+      {
+        "id": "livesport-A1qyx4xH",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Livesport：山口茜对辛杜",
+        "url": "https://www.livesport.com/en/match/badminton/A1qyx4xH/"
+      },
+      {
+        "id": "orcascore-yamaguchi-sindhu",
+        "kind": "independent",
+        "family": "orcascore",
+        "label": "OrcaScore：山口茜对辛杜",
+        "url": "https://orcascore.com/en/badminton/match/yamaguchi-a-sindhu-p-2026-12-10"
       }
     ],
     "rules": {
@@ -1226,7 +1240,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            21,
+            17
+          ],
+          [
+            21,
+            12
+          ]
+        ],
+        "result_for": [
+          "ws-a-1",
+          "ws-a-3"
+        ],
+        "verification": {
+          "source_ids": [
+            "livesport-A1qyx4xH",
+            "orcascore-yamaguchi-sindhu"
+          ],
+          "verified_at": "2026-12-10T18:59:57+08:00"
+        }
       },
       {
         "id": "ws-a-1v4",

@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-10T16:01:27+08:00",
+      "snapshot_at": "2026-12-10T18:59:57+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -362,6 +362,13 @@
         "family": "wtt",
         "label": "WTT 官方终局：弗朗西斯卡对邱党",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEMSINGLES-----------8FNL000400----------.json"
+      },
+      {
+        "id": "wtt-3255-xd-qf-4",
+        "kind": "official",
+        "family": "wtt",
+        "label": "WTT 官方终局：沙阿／奇塔莱对黄镇廷／杜凯琹",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEXDOUBLES-----------QFNL000400----------.json"
       }
     ],
     "rules": {
@@ -1069,7 +1076,8 @@
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-07T22:08:28+08:00"
-        }
+        },
+        "blocker": "已到计划开赛时间，WTT 尚未给出可核验的官方终局。"
       },
       {
         "id": "ws-r16-8",
@@ -1364,13 +1372,38 @@
           }
         ],
         "rule": "bo5",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-10T18:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-07T22:08:28+08:00"
+        },
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            6,
+            11
+          ]
+        ],
+        "result_for": [
+          "shah-chitale",
+          "wong-doo"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-xd-qf-4"
+          ],
+          "verified_at": "2026-12-10T18:59:57+08:00"
         }
       },
       {
