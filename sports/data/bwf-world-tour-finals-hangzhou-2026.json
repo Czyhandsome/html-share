@@ -9,7 +9,7 @@
   "output": "docs/2026/12/bwf-world-tour-finals-hangzhou-2026/index.html",
   "notices": [
     "12 月 9 日至 13 日 · 杭州；先打小组赛，后进行半决赛与决赛。",
-    "五个项目、10 组、60 场小组对阵。12 月 9–10 日两轮 40 场按大麦发布的赛事赛程图列于下方。每场地只给首场固定时刻，其余按顺序进行，不估算开球时间。",
+    "五个项目、10 组、60 场小组对阵。12 月 9–10 日场序据大麦发布的赛事赛程图；12 月 11 日场序据中羽在线，并用 Flashscore 交叉核对全部对阵和参考时段。仅每场地每个时段的首场标开赛时间，其余顺序进行。",
     "每组前两名出线。半决赛另行抽签，同项目两组第一分开，不预设 A1 对 B2。",
     "小组表赛中按胜场暂列；同分、退出或退赛及最终晋级以官方榜为准。",
     "12 月 9 日 09:30 · 1 号场（依次）｜1．保木卓朗／小林优吾 vs 本·莱恩／肖恩·文迪；2．安洗莹 vs 因达农；3．刘圣书／谭宁 vs 许尹鏸／林芝昀；4．王祉怡 vs 宫崎友花；5．蒋振邦／魏雅欣 vs 汤姆·吉凯尔／德尔吕",
@@ -19,13 +19,17 @@
     "12 月 10 日 09:30 · 1 号场（依次）｜1．吴世飞／伊祖丁 vs 本·莱恩／肖恩·文迪；2．王祉怡 vs 因达农；3．刘圣书／谭宁 vs 加布里埃拉·斯托伊娃／斯蒂法尼·斯托伊娃；4．蒋振邦／魏雅欣 vs 渡边勇大／田口真彩；5．陈雨菲 vs 李美妙",
     "12 月 10 日 09:30 · 2 号场（依次）｜1．安洗莹 vs 宫崎友花；2．福岛由纪／松本麻佑 vs 许尹鏸／林芝昀；3．保木卓朗／小林优吾 vs Daniel Lundgaard／Mads Vestergaard；4．汤姆·吉凯尔／德尔吕 vs 古贺辉／斋藤夏；5．阿尔维·法汉 vs 周天成",
     "12 月 10 日 17:00 · 1 号场（依次）｜1．阿尔菲安／菲克里 vs 梁伟铿／王昶；2．金元浩／徐承宰 vs 陈柏阳／刘毅；3．冯彦哲／黄东萍 vs 叶宏蔚／詹又蓁；4．岩永铃／中西贵映 vs 白荷娜／李绍希；5．昆拉武特 vs 亚历克斯·拉尼耶",
-    "12 月 10 日 17:00 · 2 号场（依次）｜1．克里斯托·波波夫 vs 赖浩俊；2．山口茜 vs 辛杜；3．马蒂亚斯·克里斯蒂安森／亚历山德拉·博尔 vs 德差波／苏皮萨拉；4．安东森 vs 拉克什亚·森；5．陈康乐／蒂娜 vs Amallia Cahaya Pratiwi／Siti Fadia Silva Ramadhanti"
+    "12 月 10 日 17:00 · 2 号场（依次）｜1．克里斯托·波波夫 vs 赖浩俊；2．山口茜 vs 辛杜；3．马蒂亚斯·克里斯蒂安森／亚历山德拉·博尔 vs 德差波／苏皮萨拉；4．安东森 vs 拉克什亚·森；5．陈康乐／蒂娜 vs Amallia Cahaya Pratiwi／Siti Fadia Silva Ramadhanti",
+    "12 月 11 日 09:30 · 1 号场（依次）｜1．蒋振邦／魏雅欣 vs 古贺辉／斋藤夏；2．阿尔菲安／菲克里 vs 陈柏阳／刘毅；3．金元浩／徐承宰 vs 梁伟铿／王昶；4．冯彦哲／黄东萍 vs 马蒂亚斯·克里斯蒂安森／亚历山德拉·博尔；5．安洗莹 vs 王祉怡",
+    "12 月 11 日 17:00 · 1 号场（依次）｜1．山口茜 vs 陈雨菲；2．福岛由纪／松本麻佑 vs 刘圣书／谭宁；3．安东森 vs 昆拉武特；4．克里斯托·波波夫 vs 阿尔维·法汉；5．陈康乐／蒂娜 vs 岩永铃／中西贵映",
+    "12 月 11 日 09:30 · 2 号场（依次）｜1．吴世飞／伊祖丁 vs 保木卓朗／小林优吾；2．本·莱恩／肖恩·文迪 vs Daniel Lundgaard／Mads Vestergaard；3．汤姆·吉凯尔／德尔吕 vs 渡边勇大／田口真彩；4．叶宏蔚／詹又蓁 vs 德差波／苏皮萨拉；5．宫崎友花 vs 因达农",
+    "12 月 11 日 17:00 · 2 号场（依次）｜1．辛杜 vs 李美妙；2．拉克什亚·森 vs 亚历克斯·拉尼耶；3．许尹鏸／林芝昀 vs 加布里埃拉·斯托伊娃／斯蒂法尼·斯托伊娃；4．赖浩俊 vs 周天成；5．Amallia Cahaya Pratiwi／Siti Fadia Silva Ramadhanti vs 白荷娜／李绍希"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-10T22:29:59+08:00",
+      "snapshot_at": "2026-12-10T23:31:49+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -742,6 +746,20 @@
         "family": "scoretab",
         "label": "Scoretab：陈康乐／蒂娜对普拉蒂维／拉马丹蒂",
         "url": "https://scoretab.in/badminton/match/17712262"
+      },
+      {
+        "id": "hangzhou-oop-day3-badmintoncn",
+        "kind": "independent",
+        "family": "badmintoncn",
+        "label": "中羽在线：12 月 11 日场序及参考时段",
+        "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-11&tid=1542"
+      },
+      {
+        "id": "hangzhou-oop-day3-flashscore",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Flashscore：12 月 11 日对阵时段交叉核对",
+        "url": "https://www.flashscore.mobi/badminton/"
       }
     ],
     "rules": {
@@ -1370,7 +1388,15 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-11T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "hangzhou-oop-day3-badmintoncn",
+            "hangzhou-oop-day3-flashscore"
+          ],
+          "verified_at": "2026-12-10T23:31:49+08:00"
+        }
       },
       {
         "id": "ws-a-1v3",
@@ -1545,7 +1571,15 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-11T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "hangzhou-oop-day3-badmintoncn",
+            "hangzhou-oop-day3-flashscore"
+          ],
+          "verified_at": "2026-12-10T23:31:49+08:00"
+        }
       },
       {
         "id": "ws-b-1v2",
@@ -1805,7 +1839,15 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-11T09:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "hangzhou-oop-day3-badmintoncn",
+            "hangzhou-oop-day3-flashscore"
+          ],
+          "verified_at": "2026-12-10T23:31:49+08:00"
+        }
       },
       {
         "id": "md-a-1v3",
@@ -2943,7 +2985,15 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-11T09:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "hangzhou-oop-day3-badmintoncn",
+            "hangzhou-oop-day3-flashscore"
+          ],
+          "verified_at": "2026-12-10T23:31:49+08:00"
+        }
       },
       {
         "id": "xd-b-2v3",
