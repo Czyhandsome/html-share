@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-10T10:31:51+08:00",
+      "snapshot_at": "2026-12-10T11:00:58+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -476,6 +476,20 @@
         "family": "scoretab",
         "label": "Scoretab：吴世飞／伊祖丁 对 莱恩／文迪",
         "url": "https://scoretab.in/badminton/match/17712233"
+      },
+      {
+        "id": "livesport-hr4mWY5e",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Livesport：安洗莹对宫崎友花",
+        "url": "https://www.livesport.com/en/match/badminton/hr4mWY5e/"
+      },
+      {
+        "id": "scoretab-17712234",
+        "kind": "independent",
+        "family": "scoretab",
+        "label": "Scoretab：安洗莹对宫崎友花",
+        "url": "https://scoretab.in/badminton/match/17712234"
       }
     ],
     "rules": {
@@ -1175,7 +1189,7 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-10T09:30:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -1183,7 +1197,32 @@
           ],
           "verified_at": "2026-12-08T08:00:36+08:00"
         },
-        "blocker": "已到计划开赛时间，尚无可交叉核验的终局比分。"
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            16,
+            21
+          ],
+          [
+            21,
+            19
+          ],
+          [
+            21,
+            3
+          ]
+        ],
+        "result_for": [
+          "ws-b-1",
+          "ws-b-3"
+        ],
+        "verification": {
+          "source_ids": [
+            "livesport-hr4mWY5e",
+            "scoretab-17712234"
+          ],
+          "verified_at": "2026-12-10T11:00:58+08:00"
+        }
       },
       {
         "id": "ws-b-1v4",
