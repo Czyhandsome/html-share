@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-10T20:01:02+08:00",
+      "snapshot_at": "2026-12-10T21:00:58+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -376,6 +376,13 @@
         "family": "wtt",
         "label": "WTT 官方终局：桥本帆乃香对沙宾·温特",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------8FNL000700----------.json"
+      },
+      {
+        "id": "wtt-3255-ms-r16-6",
+        "kind": "official",
+        "family": "wtt",
+        "label": "WTT 官方终局：莫雷加德对费利克斯·勒布伦",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEMSINGLES-----------8FNL000600----------.json"
       }
     ],
     "rules": {
@@ -592,7 +599,7 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-10T19:30:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -600,7 +607,43 @@
           ],
           "verified_at": "2026-12-07T22:08:28+08:00"
         },
-        "blocker": "已到计划开赛时间，WTT 尚未给出可核验的官方终局。"
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "result_for": [
+          "moregardh",
+          "felix-lebrun"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-ms-r16-6"
+          ],
+          "verified_at": "2026-12-10T21:00:58+08:00"
+        }
       },
       {
         "id": "ms-r16-7",
@@ -1143,7 +1186,8 @@
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-07T22:08:28+08:00"
-        }
+        },
+        "blocker": "已到计划开赛时间，WTT 尚未给出可核验的官方终局。"
       },
       {
         "id": "ws-qf-1",
