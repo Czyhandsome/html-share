@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-10T20:30:46+08:00",
+      "snapshot_at": "2026-12-10T21:32:01+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -686,6 +686,34 @@
         "family": "livesport",
         "label": "Flashscore：冯彦哲／黄东萍对叶宏蔚／詹又蓁",
         "url": "https://m.flashscore.com/match/lS6EgqlT/"
+      },
+      {
+        "id": "flashscore-jN3GCm95",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Flashscore：安东森对拉克什亚·森",
+        "url": "https://m.flashscore.com/match/jN3GCm95/"
+      },
+      {
+        "id": "ligabadminton-hangzhou-ms-b-1v3",
+        "kind": "independent",
+        "family": "ligabadminton",
+        "label": "Ligabadminton：安东森对拉克什亚·森",
+        "url": "https://ligabadminton.dk/resultater/world-tour-finals-2026"
+      },
+      {
+        "id": "flashscore-t4SoWlj5",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Flashscore：岩永铃／中西贵映对白荷娜／李绍希",
+        "url": "https://m.flashscore.com/match/t4SoWlj5/"
+      },
+      {
+        "id": "scoretab-17712265",
+        "kind": "independent",
+        "family": "scoretab",
+        "label": "Scoretab：岩永铃／中西贵映对白荷娜／李绍希",
+        "url": "https://scoretab.in/badminton/match/17712265"
       }
     ],
     "rules": {
@@ -1086,7 +1114,33 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            21,
+            18
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            15,
+            21
+          ]
+        ],
+        "result_for": [
+          "ms-b-1",
+          "ms-b-3"
+        ],
+        "verification": {
+          "source_ids": [
+            "flashscore-jN3GCm95",
+            "ligabadminton-hangzhou-ms-b-1v3"
+          ],
+          "verified_at": "2026-12-10T21:32:01+08:00"
+        }
       },
       {
         "id": "ms-b-1v4",
@@ -2259,7 +2313,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            12,
+            21
+          ],
+          [
+            11,
+            21
+          ]
+        ],
+        "result_for": [
+          "wd-a-2",
+          "wd-a-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "flashscore-t4SoWlj5",
+            "scoretab-17712265"
+          ],
+          "verified_at": "2026-12-10T21:32:01+08:00"
+        }
       },
       {
         "id": "wd-a-3v4",
