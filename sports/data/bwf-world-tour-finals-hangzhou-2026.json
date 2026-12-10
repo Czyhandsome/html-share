@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-10T11:00:58+08:00",
+      "snapshot_at": "2026-12-10T11:31:14+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -490,6 +490,34 @@
         "family": "scoretab",
         "label": "Scoretab：安洗莹对宫崎友花",
         "url": "https://scoretab.in/badminton/match/17712234"
+      },
+      {
+        "id": "livesport-Qe2eUCz8",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Livesport：王祉怡对因达农",
+        "url": "https://www.livesport.com/en/match/badminton/Qe2eUCz8/"
+      },
+      {
+        "id": "scoretab-17712240",
+        "kind": "independent",
+        "family": "scoretab",
+        "label": "Scoretab：王祉怡对因达农",
+        "url": "https://scoretab.in/badminton/match/17712240"
+      },
+      {
+        "id": "livesport-4KARrSZA",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Livesport：福岛／松本对许／林",
+        "url": "https://www.livesport.com/en/match/badminton/4KARrSZA/"
+      },
+      {
+        "id": "scoretab-17712268",
+        "kind": "independent",
+        "family": "scoretab",
+        "label": "Scoretab：福岛／松本对许／林",
+        "url": "https://scoretab.in/badminton/match/17712268"
       }
     ],
     "rules": {
@@ -1314,7 +1342,33 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            21,
+            17
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            21,
+            19
+          ]
+        ],
+        "result_for": [
+          "ws-b-2",
+          "ws-b-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "livesport-Qe2eUCz8",
+            "scoretab-17712240"
+          ],
+          "verified_at": "2026-12-10T11:31:14+08:00"
+        }
       },
       {
         "id": "ws-b-3v4",
@@ -1927,7 +1981,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            21,
+            8
+          ],
+          [
+            21,
+            6
+          ]
+        ],
+        "result_for": [
+          "wd-b-1",
+          "wd-b-3"
+        ],
+        "verification": {
+          "source_ids": [
+            "livesport-4KARrSZA",
+            "scoretab-17712268"
+          ],
+          "verified_at": "2026-12-10T11:31:14+08:00"
+        }
       },
       {
         "id": "wd-b-1v4",
