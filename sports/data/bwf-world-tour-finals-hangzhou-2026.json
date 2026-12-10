@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-10T12:31:24+08:00",
+      "snapshot_at": "2026-12-10T13:59:23+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -546,6 +546,34 @@
         "family": "scoretab",
         "label": "Scoretab：保木／小林对伦加德／韦斯特加德",
         "url": "https://scoretab.in/badminton/match/17712239"
+      },
+      {
+        "id": "livesport-UNuQ00ed",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Livesport：蒋振邦／魏雅欣对渡边勇大／田口真彩",
+        "url": "https://www.livesport.com/en/match/badminton/UNuQ00ed/"
+      },
+      {
+        "id": "scoretab-17712277",
+        "kind": "independent",
+        "family": "scoretab",
+        "label": "Scoretab：蒋振邦／魏雅欣对渡边勇大／田口真彩",
+        "url": "https://scoretab.in/badminton/match/17712277"
+      },
+      {
+        "id": "livesport-MHSBO3m3",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Livesport：吉凯尔／德尔吕对古贺辉／斋藤夏",
+        "url": "https://www.livesport.com/en/match/badminton/MHSBO3m3/"
+      },
+      {
+        "id": "scoretab-17712276",
+        "kind": "independent",
+        "family": "scoretab",
+        "label": "Scoretab：吉凯尔／德尔吕对古贺辉／斋藤夏",
+        "url": "https://scoretab.in/badminton/match/17712276"
       }
     ],
     "rules": {
@@ -2429,7 +2457,33 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            21,
+            16
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            21,
+            14
+          ]
+        ],
+        "result_for": [
+          "xd-b-1",
+          "xd-b-3"
+        ],
+        "verification": {
+          "source_ids": [
+            "livesport-UNuQ00ed",
+            "scoretab-17712277"
+          ],
+          "verified_at": "2026-12-10T13:59:23+08:00"
+        }
       },
       {
         "id": "xd-b-1v4",
@@ -2477,7 +2531,33 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            20,
+            22
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            14,
+            21
+          ]
+        ],
+        "result_for": [
+          "xd-b-2",
+          "xd-b-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "livesport-MHSBO3m3",
+            "scoretab-17712276"
+          ],
+          "verified_at": "2026-12-10T13:59:23+08:00"
+        }
       },
       {
         "id": "xd-b-3v4",
