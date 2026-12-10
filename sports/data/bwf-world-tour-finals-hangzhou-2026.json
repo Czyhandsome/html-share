@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-09T22:58:11+08:00",
+      "snapshot_at": "2026-12-10T10:31:51+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -462,6 +462,20 @@
         "url": "https://www.aiscore.com/badminton/match-pearly-tan-thinaah-muralitharan-baek-ha-na-lee-so-hee/2q156cd3owrse76",
         "kind": "independent",
         "family": "aiscore"
+      },
+      {
+        "id": "livesport-ALkysjKD",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Livesport：吴世飞／伊祖丁 对 莱恩／文迪",
+        "url": "https://www.livesport.com/en/match/badminton/ALkysjKD/"
+      },
+      {
+        "id": "scoretab-17712233",
+        "kind": "independent",
+        "family": "scoretab",
+        "label": "Scoretab：吴世飞／伊祖丁 对 莱恩／文迪",
+        "url": "https://scoretab.in/badminton/match/17712233"
       }
     ],
     "rules": {
@@ -1168,7 +1182,8 @@
             "hangzhou-oop-damai"
           ],
           "verified_at": "2026-12-08T08:00:36+08:00"
-        }
+        },
+        "blocker": "已到计划开赛时间，尚无可交叉核验的终局比分。"
       },
       {
         "id": "ws-b-1v4",
@@ -1353,13 +1368,35 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-10T09:30:00+08:00",
         "schedule_verification": {
           "source_ids": [
             "hangzhou-oop-damai"
           ],
           "verified_at": "2026-12-08T08:00:36+08:00"
+        },
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            21,
+            14
+          ],
+          [
+            21,
+            9
+          ]
+        ],
+        "result_for": [
+          "md-a-1",
+          "md-a-3"
+        ],
+        "verification": {
+          "source_ids": [
+            "livesport-ALkysjKD",
+            "scoretab-17712233"
+          ],
+          "verified_at": "2026-12-10T10:31:51+08:00"
         }
       },
       {
