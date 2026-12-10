@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-09T22:01:25+08:00",
+      "snapshot_at": "2026-12-10T12:59:42+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -334,6 +334,13 @@
         "label": "WTT 官方比赛卡：林昀儒对张本智和",
         "kind": "official",
         "family": "wtt"
+      },
+      {
+        "id": "wtt-3255-xd-qf-3",
+        "kind": "official",
+        "family": "wtt",
+        "label": "WTT 官方终局：罗伯勒斯／肖瑶茜对林昀儒／郑怡静",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEXDOUBLES-----------QFNL000300----------.json"
       }
     ],
     "rules": {
@@ -391,7 +398,8 @@
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-07T22:08:28+08:00"
-        }
+        },
+        "blocker": "已到计划开赛时间，WTT 尚未给出可核验的官方终局。"
       },
       {
         "id": "ms-r16-3",
@@ -1178,13 +1186,42 @@
           }
         ],
         "rule": "bo5",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-10T12:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-07T22:08:28+08:00"
+        },
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "result_for": [
+          "robles-xiao",
+          "lin-cheng"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-xd-qf-3"
+          ],
+          "verified_at": "2026-12-10T12:59:42+08:00"
         }
       },
       {
