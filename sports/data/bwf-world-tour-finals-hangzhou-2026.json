@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-10T18:59:57+08:00",
+      "snapshot_at": "2026-12-10T19:31:33+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -644,6 +644,34 @@
         "family": "orcascore",
         "label": "OrcaScore：山口茜对辛杜",
         "url": "https://orcascore.com/en/badminton/match/yamaguchi-a-sindhu-p-2026-12-10"
+      },
+      {
+        "id": "scoretab-17712251",
+        "kind": "independent",
+        "family": "scoretab",
+        "label": "Scoretab：金元浩／徐承宰对陈柏阳／刘毅",
+        "url": "https://scoretab.in/badminton/match/17712251"
+      },
+      {
+        "id": "orcascore-hangzhou-md-b-1v4",
+        "kind": "independent",
+        "family": "orcascore",
+        "label": "OrcaScore：金元浩／徐承宰对陈柏阳／刘毅",
+        "url": "https://orcascore.com/en/badminton/match/kim-w-h-seo-s-j-chen-b-y-liu-y-2026-12-10"
+      },
+      {
+        "id": "scoretab-17712273",
+        "kind": "independent",
+        "family": "scoretab",
+        "label": "Scoretab：克里斯蒂安森／博尔对德差波／苏皮萨拉",
+        "url": "https://scoretab.in/badminton/match/17712273"
+      },
+      {
+        "id": "orcascore-hangzhou-xd-a-2v4",
+        "kind": "independent",
+        "family": "orcascore",
+        "label": "OrcaScore：克里斯蒂安森／博尔对德差波／苏皮萨拉",
+        "url": "https://orcascore.com/en/badminton/match/christiansen-m-boeje-a-puavaranukroh-d-paewsampran-s-2026-12-10"
       }
     ],
     "rules": {
@@ -1915,7 +1943,33 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            21,
+            14
+          ],
+          [
+            11,
+            21
+          ],
+          [
+            21,
+            11
+          ]
+        ],
+        "result_for": [
+          "md-b-1",
+          "md-b-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "scoretab-17712251",
+            "orcascore-hangzhou-md-b-1v4"
+          ],
+          "verified_at": "2026-12-10T19:31:33+08:00"
+        }
       },
       {
         "id": "md-b-2v3",
@@ -2567,7 +2621,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            21,
+            14
+          ],
+          [
+            21,
+            9
+          ]
+        ],
+        "result_for": [
+          "xd-a-2",
+          "xd-a-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "scoretab-17712273",
+            "orcascore-hangzhou-xd-a-2v4"
+          ],
+          "verified_at": "2026-12-10T19:31:33+08:00"
+        }
       },
       {
         "id": "xd-a-3v4",
