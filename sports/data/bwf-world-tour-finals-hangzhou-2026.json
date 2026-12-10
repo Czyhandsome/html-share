@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-10T19:31:33+08:00",
+      "snapshot_at": "2026-12-10T20:30:46+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -672,6 +672,20 @@
         "family": "livesport",
         "label": "Flashscore：克里斯蒂安森／博尔对德差波／苏皮萨拉",
         "url": "https://m.flashscore.com/match/pbhplNBj/"
+      },
+      {
+        "id": "scoretab-17712272",
+        "kind": "independent",
+        "family": "scoretab",
+        "label": "Scoretab：冯彦哲／黄东萍对叶宏蔚／詹又蓁",
+        "url": "https://scoretab.in/badminton/match/17712272"
+      },
+      {
+        "id": "flashscore-lS6EgqlT",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Flashscore：冯彦哲／黄东萍对叶宏蔚／詹又蓁",
+        "url": "https://m.flashscore.com/match/lS6EgqlT/"
       }
     ],
     "rules": {
@@ -2529,7 +2543,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            21,
+            15
+          ],
+          [
+            21,
+            9
+          ]
+        ],
+        "result_for": [
+          "xd-a-1",
+          "xd-a-3"
+        ],
+        "verification": {
+          "source_ids": [
+            "scoretab-17712272",
+            "flashscore-lS6EgqlT"
+          ],
+          "verified_at": "2026-12-10T20:30:46+08:00"
+        }
       },
       {
         "id": "xd-a-1v4",
