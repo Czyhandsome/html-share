@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-10T14:29:52+08:00",
+      "snapshot_at": "2026-12-10T16:01:27+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -355,6 +355,13 @@
         "family": "wtt",
         "label": "WTT 官方终局：申裕斌对蒯曼",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------8FNL000600----------.json"
+      },
+      {
+        "id": "wtt-3255-ms-r16-4",
+        "kind": "official",
+        "family": "wtt",
+        "label": "WTT 官方终局：弗朗西斯卡对邱党",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEMSINGLES-----------8FNL000400----------.json"
       }
     ],
     "rules": {
@@ -486,7 +493,7 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-10T14:20:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -494,7 +501,47 @@
           ],
           "verified_at": "2026-12-07T22:08:28+08:00"
         },
-        "blocker": "已到计划开赛时间，WTT 尚未给出可核验的官方终局。"
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "result_for": [
+          "franziska",
+          "dang-qiu"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-ms-r16-4"
+          ],
+          "verified_at": "2026-12-10T16:01:27+08:00"
+        }
       },
       {
         "id": "ms-r16-5",
