@@ -25,7 +25,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-10T14:59:40+08:00",
+      "snapshot_at": "2026-12-10T18:32:20+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -602,6 +602,34 @@
         "family": "scoretab",
         "label": "Scoretab：法汉对周天成",
         "url": "https://scoretab.in/badminton/match/17712208"
+      },
+      {
+        "id": "livesport-hQMS1Wfm",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Livesport：波波夫对赖浩俊",
+        "url": "https://www.livesport.com/en/match/badminton/hQMS1Wfm/"
+      },
+      {
+        "id": "scoretab-17712211",
+        "kind": "independent",
+        "family": "scoretab",
+        "label": "Scoretab：波波夫对赖浩俊",
+        "url": "https://scoretab.in/badminton/match/17712211"
+      },
+      {
+        "id": "livesport-Au8VeJpm",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Livesport：阿尔菲安／菲克里对梁伟铿／王昶",
+        "url": "https://www.livesport.com/en/match/badminton/Au8VeJpm/"
+      },
+      {
+        "id": "scoretab-17712254",
+        "kind": "independent",
+        "family": "scoretab",
+        "label": "Scoretab：阿尔菲安／菲克里对梁伟铿／王昶",
+        "url": "https://scoretab.in/badminton/match/17712254"
       }
     ],
     "rules": {
@@ -807,13 +835,35 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-10T17:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
             "hangzhou-oop-damai"
           ],
           "verified_at": "2026-12-08T08:00:36+08:00"
+        },
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            21,
+            19
+          ],
+          [
+            21,
+            13
+          ]
+        ],
+        "result_for": [
+          "ms-a-1",
+          "ms-a-3"
+        ],
+        "verification": {
+          "source_ids": [
+            "livesport-hQMS1Wfm",
+            "scoretab-17712211"
+          ],
+          "verified_at": "2026-12-10T18:32:20+08:00"
         }
       },
       {
@@ -1845,13 +1895,35 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-10T17:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
             "hangzhou-oop-damai"
           ],
           "verified_at": "2026-12-08T08:00:36+08:00"
+        },
+        "completed_date": "2026-12-10",
+        "games": [
+          [
+            27,
+            25
+          ],
+          [
+            23,
+            21
+          ]
+        ],
+        "result_for": [
+          "md-b-2",
+          "md-b-3"
+        ],
+        "verification": {
+          "source_ids": [
+            "livesport-Au8VeJpm",
+            "scoretab-17712254"
+          ],
+          "verified_at": "2026-12-10T18:32:20+08:00"
         }
       },
       {
