@@ -29,7 +29,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-11T12:30:08+08:00",
+      "snapshot_at": "2026-12-11T12:32:48+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -830,6 +830,20 @@
         "family": "scoretab",
         "label": "Scoretab：吉凯尔／德尔吕对渡边勇大／田口真彩",
         "url": "https://scoretab.in/badminton/match/17749461"
+      },
+      {
+        "id": "flashscore-I5BwfcFa",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Flashscore：金元浩／徐承宰对梁伟铿／王昶",
+        "url": "https://www.flashscore.mobi/match/I5BwfcFa/"
+      },
+      {
+        "id": "badmintoncn-20261211-md-b-1v3",
+        "kind": "independent",
+        "family": "badmintoncn",
+        "label": "中羽在线：12月11日赛果",
+        "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-11&tid=1542"
       }
     ],
     "rules": {
@@ -2205,7 +2219,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-11",
+        "games": [
+          [
+            21,
+            19
+          ],
+          [
+            21,
+            17
+          ]
+        ],
+        "result_for": [
+          "md-b-1",
+          "md-b-3"
+        ],
+        "verification": {
+          "source_ids": [
+            "flashscore-I5BwfcFa",
+            "badmintoncn-20261211-md-b-1v3"
+          ],
+          "verified_at": "2026-12-11T12:32:48+08:00"
+        }
       },
       {
         "id": "md-b-1v4",
