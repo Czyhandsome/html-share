@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-11T15:06:23+08:00",
+      "snapshot_at": "2026-12-11T16:31:37+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -418,6 +418,13 @@
         "family": "wtt",
         "label": "WTT 官方终局：温瑞博对张禹珍",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEMSINGLES-----------8FNL000500----------.json"
+      },
+      {
+        "id": "wtt-3255-ws-r16-2",
+        "kind": "official",
+        "family": "wtt",
+        "label": "WTT 官方终局：朱芊曦对王艺迪",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------8FNL000200----------.json"
       }
     ],
     "rules": {
@@ -1036,7 +1043,7 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-11T14:20:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -1044,7 +1051,39 @@
           ],
           "verified_at": "2026-12-07T22:08:28+08:00"
         },
-        "blocker": "已到计划开赛时间，WTT 尚未给出可核验的官方终局。"
+        "completed_date": "2026-12-11",
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "result_for": [
+          "joo-cheonhui",
+          "wang-yidi"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-ws-r16-2"
+          ],
+          "verified_at": "2026-12-11T16:31:37+08:00"
+        }
       },
       {
         "id": "ws-r16-3",
