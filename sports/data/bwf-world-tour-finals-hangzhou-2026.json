@@ -29,7 +29,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-11T12:32:48+08:00",
+      "snapshot_at": "2026-12-11T13:03:31+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -844,6 +844,20 @@
         "family": "badmintoncn",
         "label": "中羽在线：12月11日赛果",
         "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-11&tid=1542"
+      },
+      {
+        "id": "flashscore-I1mvA4Y9",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Flashscore：叶宏蔚／詹又蓁对德差波／苏皮萨拉",
+        "url": "https://www.flashscore.mobi/match/I1mvA4Y9/"
+      },
+      {
+        "id": "scoretab-17749507",
+        "kind": "independent",
+        "family": "scoretab",
+        "label": "Scoretab：叶宏蔚／詹又蓁对德差波／苏皮萨拉",
+        "url": "https://scoretab.in/badminton/match/17749507"
       }
     ],
     "rules": {
@@ -3065,7 +3079,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-11",
+        "games": [
+          [
+            21,
+            16
+          ],
+          [
+            21,
+            15
+          ]
+        ],
+        "result_for": [
+          "xd-a-3",
+          "xd-a-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "flashscore-I1mvA4Y9",
+            "scoretab-17749507"
+          ],
+          "verified_at": "2026-12-11T13:03:31+08:00"
+        }
       },
       {
         "id": "xd-b-1v2",
