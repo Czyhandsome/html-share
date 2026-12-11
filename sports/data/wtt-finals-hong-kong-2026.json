@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-11T20:00:29+08:00",
+      "snapshot_at": "2026-12-11T21:01:37+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -439,6 +439,13 @@
         "family": "wtt",
         "label": "WTT 官方终局：松岛辉空对达科·约奇克",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEMSINGLES-----------8FNL000100----------.json"
+      },
+      {
+        "id": "wtt-3255-xd-sf-2",
+        "kind": "official",
+        "family": "wtt",
+        "label": "WTT 官方终局：林昀儒／郑怡静对黄镇廷／杜凯琹",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEXDOUBLES-----------SFNL000200----------.json"
       }
     ],
     "rules": {
@@ -596,7 +603,8 @@
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-07T22:08:28+08:00"
-        }
+        },
+        "blocker": "已到计划开赛时间，WTT 尚未给出可核验的官方终局。"
       },
       {
         "id": "ms-r16-4",
@@ -1891,7 +1899,7 @@
           }
         ],
         "rule": "bo5",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-11T19:30:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -1899,7 +1907,35 @@
           ],
           "verified_at": "2026-12-11T08:02:15+08:00"
         },
-        "blocker": "已到计划开赛时间，WTT 尚未给出可核验的官方终局。"
+        "completed_date": "2026-12-11",
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "result_for": [
+          "lin-cheng",
+          "wong-doo"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-xd-sf-2"
+          ],
+          "verified_at": "2026-12-11T21:01:37+08:00"
+        }
       },
       {
         "id": "xd-final",
