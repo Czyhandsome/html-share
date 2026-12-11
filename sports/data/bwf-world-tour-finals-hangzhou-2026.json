@@ -29,7 +29,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-11T19:01:14+08:00",
+      "snapshot_at": "2026-12-11T20:00:28+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -956,6 +956,20 @@
         "family": "badmintoncn",
         "label": "中羽在线：12月11日赛果",
         "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-11&tid=1542"
+      },
+      {
+        "id": "flashscore-GrKV858U",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Flashscore：Antonsen A. - Vitidsarn K.",
+        "url": "https://www.flashscore.mobi/match/GrKV858U/"
+      },
+      {
+        "id": "hangzhou-dec11-badmintoncn-ms-b-1v2",
+        "kind": "independent",
+        "family": "badmintoncn",
+        "label": "中羽在线：12月11日赛果",
+        "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-11&tid=1542"
       }
     ],
     "rules": {
@@ -1340,7 +1354,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-11",
+        "games": [
+          [
+            21,
+            16
+          ],
+          [
+            21,
+            13
+          ]
+        ],
+        "result_for": [
+          "ms-b-1",
+          "ms-b-2"
+        ],
+        "verification": {
+          "source_ids": [
+            "flashscore-GrKV858U",
+            "hangzhou-dec11-badmintoncn-ms-b-1v2"
+          ],
+          "verified_at": "2026-12-11T20:00:28+08:00"
+        }
       },
       {
         "id": "ms-b-1v3",
