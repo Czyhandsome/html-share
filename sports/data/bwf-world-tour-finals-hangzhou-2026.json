@@ -29,7 +29,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-11T14:32:28+08:00",
+      "snapshot_at": "2026-12-11T17:59:54+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -900,6 +900,34 @@
         "family": "scoretab",
         "label": "Scoretab：宫崎友花对因达农",
         "url": "https://scoretab.in/badminton/match/17749717"
+      },
+      {
+        "id": "flashscore-EcYEULUj",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Flashscore：山口茜对陈雨菲",
+        "url": "https://www.flashscore.mobi/match/EcYEULUj/"
+      },
+      {
+        "id": "scoretab-17749684",
+        "kind": "independent",
+        "family": "scoretab",
+        "label": "Scoretab：山口茜对陈雨菲",
+        "url": "https://scoretab.in/badminton/match/17749684"
+      },
+      {
+        "id": "flashscore-t4Q0hPMc",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Flashscore：辛杜对李美妙",
+        "url": "https://www.flashscore.mobi/match/t4Q0hPMc/"
+      },
+      {
+        "id": "scoretab-17749682",
+        "kind": "independent",
+        "family": "scoretab",
+        "label": "Scoretab：辛杜对李美妙",
+        "url": "https://scoretab.in/badminton/match/17749682"
       }
     ],
     "rules": {
@@ -1528,7 +1556,7 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-11T17:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -1536,6 +1564,28 @@
             "hangzhou-oop-day3-flashscore"
           ],
           "verified_at": "2026-12-10T23:31:49+08:00"
+        },
+        "completed_date": "2026-12-11",
+        "games": [
+          [
+            21,
+            17
+          ],
+          [
+            21,
+            16
+          ]
+        ],
+        "result_for": [
+          "ws-a-1",
+          "ws-a-2"
+        ],
+        "verification": {
+          "source_ids": [
+            "flashscore-EcYEULUj",
+            "scoretab-17749684"
+          ],
+          "verified_at": "2026-12-11T17:59:54+08:00"
         }
       },
       {
@@ -1711,7 +1761,7 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-11T17:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -1719,6 +1769,28 @@
             "hangzhou-oop-day3-flashscore"
           ],
           "verified_at": "2026-12-10T23:31:49+08:00"
+        },
+        "completed_date": "2026-12-11",
+        "games": [
+          [
+            21,
+            12
+          ],
+          [
+            21,
+            9
+          ]
+        ],
+        "result_for": [
+          "ws-a-3",
+          "ws-a-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "flashscore-t4Q0hPMc",
+            "scoretab-17749682"
+          ],
+          "verified_at": "2026-12-11T17:59:54+08:00"
         }
       },
       {
