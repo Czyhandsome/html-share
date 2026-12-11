@@ -23,13 +23,17 @@
     "12 月 11 日 09:30 · 1 号场（依次）｜1．蒋振邦／魏雅欣 vs 古贺辉／斋藤夏；2．阿尔菲安／菲克里 vs 陈柏阳／刘毅；3．金元浩／徐承宰 vs 梁伟铿／王昶；4．冯彦哲／黄东萍 vs 马蒂亚斯·克里斯蒂安森／亚历山德拉·博尔；5．安洗莹 vs 王祉怡",
     "12 月 11 日 17:00 · 1 号场（依次）｜1．山口茜 vs 陈雨菲；2．福岛由纪／松本麻佑 vs 刘圣书／谭宁；3．安东森 vs 昆拉武特；4．克里斯托·波波夫 vs 阿尔维·法汉；5．陈康乐／蒂娜 vs 岩永铃／中西贵映",
     "12 月 11 日 09:30 · 2 号场（依次）｜1．吴世飞／伊祖丁 vs 保木卓朗／小林优吾；2．本·莱恩／肖恩·文迪 vs Daniel Lundgaard／Mads Vestergaard；3．汤姆·吉凯尔／德尔吕 vs 渡边勇大／田口真彩；4．叶宏蔚／詹又蓁 vs 德差波／苏皮萨拉；5．宫崎友花 vs 因达农",
-    "12 月 11 日 17:00 · 2 号场（依次）｜1．辛杜 vs 李美妙；2．拉克什亚·森 vs 亚历克斯·拉尼耶；3．许尹鏸／林芝昀 vs 加布里埃拉·斯托伊娃／斯蒂法尼·斯托伊娃；4．赖浩俊 vs 周天成；5．Amallia Cahaya Pratiwi／Siti Fadia Silva Ramadhanti vs 白荷娜／李绍希"
+    "12 月 11 日 17:00 · 2 号场（依次）｜1．辛杜 vs 李美妙；2．拉克什亚·森 vs 亚历克斯·拉尼耶；3．许尹鏸／林芝昀 vs 加布里埃拉·斯托伊娃／斯蒂法尼·斯托伊娃；4．赖浩俊 vs 周天成；5．Amallia Cahaya Pratiwi／Siti Fadia Silva Ramadhanti vs 白荷娜／李绍希",
+    "12 月 12 日半决赛 10 场对阵已由中羽在线与 Flashscore 交叉核对，直接绑定已公布的选手／组合；官方完整小组排名未补录，不从小组表待定名次推算签位。",
+    "12 月 12 日 1 号场分 09:30、17:00 两个时段。除每个时段首场，以下为中羽在线参考时间，实际按场序衔接。",
+    "12 月 12 日 09:30 · 1 号场（依次）｜1．09:30 Daniel Lundgaard／Mads Vestergaard vs 金元浩／徐承宰；2．10:20 山口茜 vs 王祉怡；3．11:10 吴世飞／伊祖丁 vs 陈柏阳／刘毅；4．12:00 陈雨菲 vs 宫崎友花；5．12:50 冯彦哲／黄东萍 vs 古贺辉／斋藤夏",
+    "12 月 12 日 17:00 · 1 号场（依次）｜6．17:00 马蒂亚斯·克里斯蒂安森／亚历山德拉·博尔 vs 汤姆·吉凯尔／德尔吕；7．17:50 Amallia Cahaya Pratiwi／Siti Fadia Silva Ramadhanti vs 刘圣书／谭宁；8．18:40 阿尔维·法汉 vs 周天成；9．19:30 白荷娜／李绍希 vs 福岛由纪／松本麻佑；10．20:20 安东森 vs 拉克什亚·森"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-11T23:31:44+08:00",
+      "snapshot_at": "2026-12-12T00:01:27+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -1040,6 +1044,97 @@
         "family": "badmintoncn",
         "label": "中羽在线：12月11日赛果",
         "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-11&tid=1542"
+      },
+      {
+        "id": "hangzhou-oop-day4-badmintoncn",
+        "label": "中羽在线 · 12 月 12 日半决赛对阵、场序与参考时间",
+        "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-12&tid=1542",
+        "kind": "independent",
+        "family": "badmintoncn"
+      },
+      {
+        "id": "hangzhou-oop-day4-flashscore",
+        "label": "Flashscore · 12 月 12 日半决赛对阵（12 月 12 日查看）",
+        "url": "https://www.flashscore.mobi/badminton/?d=1",
+        "kind": "independent",
+        "family": "livesport"
+      },
+      {
+        "id": "hangzhou-oop-day4-session",
+        "label": "Badminton World Tour · 两个时段首场时间与场地",
+        "url": "https://badmintonworldtour.com/bwf-world-tour-finals-2026-daily-schedule-order-of-play-and-results/",
+        "kind": "independent",
+        "family": "badmintonworldtour-com"
+      },
+      {
+        "id": "flashscore-nevS7FT6",
+        "label": "Flashscore · Daniel Lundgaard／Mads Vestergaard 对 金元浩／徐承宰",
+        "url": "https://www.flashscore.mobi/match/nevS7FT6/",
+        "kind": "independent",
+        "family": "livesport"
+      },
+      {
+        "id": "flashscore-dritHJ6K",
+        "label": "Flashscore · 山口茜 对 王祉怡",
+        "url": "https://www.flashscore.mobi/match/dritHJ6K/",
+        "kind": "independent",
+        "family": "livesport"
+      },
+      {
+        "id": "flashscore-fLsz6gbJ",
+        "label": "Flashscore · 吴世飞／伊祖丁 对 陈柏阳／刘毅",
+        "url": "https://www.flashscore.mobi/match/fLsz6gbJ/",
+        "kind": "independent",
+        "family": "livesport"
+      },
+      {
+        "id": "flashscore-6HxCBcUs",
+        "label": "Flashscore · 陈雨菲 对 宫崎友花",
+        "url": "https://www.flashscore.mobi/match/6HxCBcUs/",
+        "kind": "independent",
+        "family": "livesport"
+      },
+      {
+        "id": "flashscore-84k7iF0N",
+        "label": "Flashscore · 冯彦哲／黄东萍 对 古贺辉／斋藤夏",
+        "url": "https://www.flashscore.mobi/match/84k7iF0N/",
+        "kind": "independent",
+        "family": "livesport"
+      },
+      {
+        "id": "flashscore-0vnagyWA",
+        "label": "Flashscore · 马蒂亚斯·克里斯蒂安森／亚历山德拉·博尔 对 汤姆·吉凯尔／德尔吕",
+        "url": "https://www.flashscore.mobi/match/0vnagyWA/",
+        "kind": "independent",
+        "family": "livesport"
+      },
+      {
+        "id": "flashscore-K0pqcJWo",
+        "label": "Flashscore · Amallia Cahaya Pratiwi／Siti Fadia Silva Ramadhanti 对 刘圣书／谭宁",
+        "url": "https://www.flashscore.mobi/match/K0pqcJWo/",
+        "kind": "independent",
+        "family": "livesport"
+      },
+      {
+        "id": "flashscore-4l4fgGED",
+        "label": "Flashscore · 阿尔维·法汉 对 周天成",
+        "url": "https://www.flashscore.mobi/match/4l4fgGED/",
+        "kind": "independent",
+        "family": "livesport"
+      },
+      {
+        "id": "flashscore-hEriec1b",
+        "label": "Flashscore · 白荷娜／李绍希 对 福岛由纪／松本麻佑",
+        "url": "https://www.flashscore.mobi/match/hEriec1b/",
+        "kind": "independent",
+        "family": "livesport"
+      },
+      {
+        "id": "flashscore-dO0nexp1",
+        "label": "Flashscore · 安东森 对 拉克什亚·森",
+        "url": "https://www.flashscore.mobi/match/dO0nexp1/",
+        "kind": "independent",
+        "family": "livesport"
       }
     ],
     "rules": {
@@ -1707,10 +1802,10 @@
         "round": "半决赛",
         "slots": [
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "ms-a-2"
           },
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "ms-a-4"
           }
         ],
         "rule": "bwf",
@@ -1722,10 +1817,10 @@
         "round": "半决赛",
         "slots": [
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "ms-b-1"
           },
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "ms-b-3"
           }
         ],
         "rule": "bwf",
@@ -2250,10 +2345,10 @@
         "round": "半决赛",
         "slots": [
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "ws-a-1"
           },
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "ws-b-2"
           }
         ],
         "rule": "bwf",
@@ -2265,10 +2360,10 @@
         "round": "半决赛",
         "slots": [
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "ws-a-2"
           },
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "ws-b-3"
           }
         ],
         "rule": "bwf",
@@ -2796,14 +2891,22 @@
         "round": "半决赛",
         "slots": [
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "md-a-4"
           },
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "md-b-1"
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-12T09:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "hangzhou-oop-day4-badmintoncn",
+            "hangzhou-oop-day4-session"
+          ],
+          "verified_at": "2026-12-12T00:01:27+08:00"
+        }
       },
       {
         "id": "md-sf2",
@@ -2811,10 +2914,10 @@
         "round": "半决赛",
         "slots": [
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "md-a-1"
           },
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "md-b-4"
           }
         ],
         "rule": "bwf",
@@ -3324,10 +3427,10 @@
         "round": "半决赛",
         "slots": [
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "wd-a-3"
           },
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "wd-b-2"
           }
         ],
         "rule": "bwf",
@@ -3339,10 +3442,10 @@
         "round": "半决赛",
         "slots": [
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "wd-a-4"
           },
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "wd-b-1"
           }
         ],
         "rule": "bwf",
@@ -3845,10 +3948,10 @@
         "round": "半决赛",
         "slots": [
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "xd-a-1"
           },
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "xd-b-4"
           }
         ],
         "rule": "bwf",
@@ -3860,14 +3963,22 @@
         "round": "半决赛",
         "slots": [
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "xd-a-2"
           },
           {
-            "tbd": "半决赛抽签待定"
+            "entry": "xd-b-2"
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-12T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "hangzhou-oop-day4-badmintoncn",
+            "hangzhou-oop-day4-session"
+          ],
+          "verified_at": "2026-12-12T00:01:27+08:00"
+        }
       },
       {
         "id": "xd-final",
