@@ -29,7 +29,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-11T12:00:17+08:00",
+      "snapshot_at": "2026-12-11T12:30:08+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -816,6 +816,20 @@
         "family": "scoretab",
         "label": "Scoretab：阿尔菲安／菲克里对陈柏阳／刘毅",
         "url": "https://scoretab.in/badminton/match/17749683"
+      },
+      {
+        "id": "flashscore-EXhi4Z1l",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Flashscore：吉凯尔／德尔吕对渡边勇大／田口真彩",
+        "url": "https://www.flashscore.mobi/match/EXhi4Z1l/"
+      },
+      {
+        "id": "scoretab-17749461",
+        "kind": "independent",
+        "family": "scoretab",
+        "label": "Scoretab：吉凯尔／德尔吕对渡边勇大／田口真彩",
+        "url": "https://scoretab.in/badminton/match/17749461"
       }
     ],
     "rules": {
@@ -3161,7 +3175,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-11",
+        "games": [
+          [
+            21,
+            13
+          ],
+          [
+            21,
+            19
+          ]
+        ],
+        "result_for": [
+          "xd-b-2",
+          "xd-b-3"
+        ],
+        "verification": {
+          "source_ids": [
+            "flashscore-EXhi4Z1l",
+            "scoretab-17749461"
+          ],
+          "verified_at": "2026-12-11T12:30:08+08:00"
+        }
       },
       {
         "id": "xd-b-2v4",
