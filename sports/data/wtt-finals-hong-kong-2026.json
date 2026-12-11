@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-10T22:01:32+08:00",
+      "snapshot_at": "2026-12-11T08:02:15+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -390,6 +390,13 @@
         "family": "wtt",
         "label": "WTT 官方终局：陈幸同对孙颖莎",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------8FNL000800----------.json"
+      },
+      {
+        "id": "wtt-3255-dec11-evening-update",
+        "kind": "official",
+        "family": "wtt",
+        "label": "WTT 官方赛程：12 月 11 日晚场修订",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/websitecacheddata/3255/schedule/schedule.json"
       }
     ],
     "rules": {
@@ -1055,12 +1062,12 @@
         ],
         "rule": "bo7",
         "status": "scheduled",
-        "scheduled_at": "2026-12-11T19:30:00+08:00",
+        "scheduled_at": "2026-12-11T18:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
-            "wtt-3255-oop"
+            "wtt-3255-dec11-evening-update"
           ],
-          "verified_at": "2026-12-07T22:08:28+08:00"
+          "verified_at": "2026-12-11T08:02:15+08:00"
         }
       },
       {
@@ -1577,12 +1584,12 @@
         ],
         "rule": "bo5",
         "status": "scheduled",
-        "scheduled_at": "2026-12-11T18:00:00+08:00",
+        "scheduled_at": "2026-12-11T19:30:00+08:00",
         "schedule_verification": {
           "source_ids": [
-            "wtt-3255-oop"
+            "wtt-3255-dec11-evening-update"
           ],
-          "verified_at": "2026-12-09T22:01:25+08:00"
+          "verified_at": "2026-12-11T08:02:15+08:00"
         }
       },
       {
