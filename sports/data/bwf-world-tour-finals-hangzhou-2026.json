@@ -29,7 +29,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-11T11:00:41+08:00",
+      "snapshot_at": "2026-12-11T11:32:15+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -788,6 +788,20 @@
         "family": "scoretab",
         "label": "Scoretab：吴世飞／伊祖丁对保木卓朗／小林优吾",
         "url": "https://scoretab.in/badminton/match/17749644"
+      },
+      {
+        "id": "flashscore-MsEbsKVg",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Flashscore：本·莱恩／肖恩·文迪对伦加德／韦斯特加德",
+        "url": "https://www.flashscore.mobi/match/MsEbsKVg/"
+      },
+      {
+        "id": "scoretab-17749643",
+        "kind": "independent",
+        "family": "scoretab",
+        "label": "Scoretab：本·莱恩／肖恩·文迪对伦加德／韦斯特加德",
+        "url": "https://scoretab.in/badminton/match/17749643"
       }
     ],
     "rules": {
@@ -2083,7 +2097,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-11",
+        "games": [
+          [
+            14,
+            21
+          ],
+          [
+            12,
+            21
+          ]
+        ],
+        "result_for": [
+          "md-a-3",
+          "md-a-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "flashscore-MsEbsKVg",
+            "scoretab-17749643"
+          ],
+          "verified_at": "2026-12-11T11:32:15+08:00"
+        }
       },
       {
         "id": "md-b-1v2",
