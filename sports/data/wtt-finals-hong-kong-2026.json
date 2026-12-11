@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-11T16:31:37+08:00",
+      "snapshot_at": "2026-12-11T19:01:14+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -425,6 +425,13 @@
         "family": "wtt",
         "label": "WTT 官方终局：朱芊曦对王艺迪",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------8FNL000200----------.json"
+      },
+      {
+        "id": "wtt-3255-ws-r16-5",
+        "kind": "official",
+        "family": "wtt",
+        "label": "WTT 官方终局：陈熠对朱雨玲",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------8FNL000500----------.json"
       }
     ],
     "rules": {
@@ -460,7 +467,8 @@
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-07T22:08:28+08:00"
-        }
+        },
+        "blocker": "已到计划开赛时间，WTT 尚未给出可核验的官方终局。"
       },
       {
         "id": "ms-r16-2",
@@ -1220,13 +1228,46 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-11T18:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
             "wtt-3255-dec11-evening-update"
           ],
           "verified_at": "2026-12-11T08:02:15+08:00"
+        },
+        "completed_date": "2026-12-11",
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "result_for": [
+          "chen-yi",
+          "zhu-yuling"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-ws-r16-5"
+          ],
+          "verified_at": "2026-12-11T19:01:14+08:00"
         }
       },
       {

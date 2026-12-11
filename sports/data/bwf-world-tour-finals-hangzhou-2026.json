@@ -29,7 +29,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-11T17:59:54+08:00",
+      "snapshot_at": "2026-12-11T19:01:14+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -928,6 +928,34 @@
         "family": "scoretab",
         "label": "Scoretab：辛杜对李美妙",
         "url": "https://scoretab.in/badminton/match/17749682"
+      },
+      {
+        "id": "flashscore-8Ga5ypSp",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Flashscore：Fukushima Y./Matsumoto M. - Liu S. S./Tan N.",
+        "url": "https://www.flashscore.mobi/match/8Ga5ypSp/"
+      },
+      {
+        "id": "hangzhou-dec11-badmintoncn-wd-b-1v2",
+        "kind": "independent",
+        "family": "badmintoncn",
+        "label": "中羽在线：12月11日赛果",
+        "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-11&tid=1542"
+      },
+      {
+        "id": "flashscore-67auT8gn",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Flashscore：Sen L. - Lanier A.",
+        "url": "https://www.flashscore.mobi/match/67auT8gn/"
+      },
+      {
+        "id": "hangzhou-dec11-badmintoncn-ms-b-3v4",
+        "kind": "independent",
+        "family": "badmintoncn",
+        "label": "中羽在线：12月11日赛果",
+        "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-11&tid=1542"
       }
     ],
     "rules": {
@@ -1495,7 +1523,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-11",
+        "games": [
+          [
+            21,
+            12
+          ],
+          [
+            21,
+            13
+          ]
+        ],
+        "result_for": [
+          "ms-b-3",
+          "ms-b-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "flashscore-67auT8gn",
+            "hangzhou-dec11-badmintoncn-ms-b-3v4"
+          ],
+          "verified_at": "2026-12-11T19:01:14+08:00"
+        }
       },
       {
         "id": "ms-sf1",
@@ -2837,7 +2887,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-11",
+        "games": [
+          [
+            21,
+            18
+          ],
+          [
+            21,
+            15
+          ]
+        ],
+        "result_for": [
+          "wd-b-1",
+          "wd-b-2"
+        ],
+        "verification": {
+          "source_ids": [
+            "flashscore-8Ga5ypSp",
+            "hangzhou-dec11-badmintoncn-wd-b-1v2"
+          ],
+          "verified_at": "2026-12-11T19:01:14+08:00"
+        }
       },
       {
         "id": "wd-b-1v3",
