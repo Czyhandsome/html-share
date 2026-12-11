@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-11T08:02:15+08:00",
+      "snapshot_at": "2026-12-11T13:00:30+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -397,6 +397,13 @@
         "family": "wtt",
         "label": "WTT 官方赛程：12 月 11 日晚场修订",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/websitecacheddata/3255/schedule/schedule.json"
+      },
+      {
+        "id": "wtt-3255-xd-sf-1",
+        "kind": "official",
+        "family": "wtt",
+        "label": "WTT 官方终局：雨果／高桥布鲁娜对王楚钦／孙颖莎",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEXDOUBLES-----------SFNL000100----------.json"
       }
     ],
     "rules": {
@@ -902,7 +909,8 @@
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-07T22:08:28+08:00"
-        }
+        },
+        "blocker": "已到计划开赛时间，WTT 尚未给出可核验的官方终局。"
       },
       {
         "id": "ws-r16-2",
@@ -1561,13 +1569,46 @@
           }
         ],
         "rule": "bo5",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-11T12:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-09T22:01:25+08:00"
+        },
+        "completed_date": "2026-12-11",
+        "games": [
+          [
+            5,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            6,
+            11
+          ]
+        ],
+        "result_for": [
+          "calderano-takahashi",
+          "wang-sun"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-xd-sf-1"
+          ],
+          "verified_at": "2026-12-11T13:00:30+08:00"
         }
       },
       {
