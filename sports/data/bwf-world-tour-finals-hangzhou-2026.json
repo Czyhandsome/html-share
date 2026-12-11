@@ -29,7 +29,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-11T21:29:37+08:00",
+      "snapshot_at": "2026-12-11T23:02:01+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -1008,6 +1008,20 @@
       },
       {
         "id": "hangzhou-dec11-badmintoncn-ms-a-3v4",
+        "kind": "independent",
+        "family": "badmintoncn",
+        "label": "中羽在线：12月11日赛果",
+        "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-11&tid=1542"
+      },
+      {
+        "id": "flashscore-zoU1S6kU",
+        "kind": "independent",
+        "family": "livesport",
+        "label": "Flashscore：Pratiwi A. C./Ramadhanti S. F. S. - Baek H. N./Lee S. H.",
+        "url": "https://www.flashscore.mobi/match/zoU1S6kU/"
+      },
+      {
+        "id": "hangzhou-dec11-badmintoncn-wd-a-3v4",
         "kind": "independent",
         "family": "badmintoncn",
         "label": "中羽在线：12月11日赛果",
@@ -2997,7 +3011,33 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-11",
+        "games": [
+          [
+            21,
+            23
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            21,
+            16
+          ]
+        ],
+        "result_for": [
+          "wd-a-3",
+          "wd-a-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "flashscore-zoU1S6kU",
+            "hangzhou-dec11-badmintoncn-wd-a-3v4"
+          ],
+          "verified_at": "2026-12-11T23:02:01+08:00"
+        }
       },
       {
         "id": "wd-b-1v2",
