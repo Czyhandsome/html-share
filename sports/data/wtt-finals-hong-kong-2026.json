@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-12T16:00:15+08:00",
+      "snapshot_at": "2026-12-12T16:59:47+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -479,6 +479,13 @@
         "id": "wtt-3255-ms-qf-2",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEMSINGLES-----------QFNL000200----------.json",
         "label": "WTT 官方终局：王楚钦对邱党",
+        "kind": "official",
+        "family": "wtt"
+      },
+      {
+        "id": "wtt-3255-ws-qf-3",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------QFNL000300----------.json",
+        "label": "WTT 官方终局：陈熠对蒯曼",
         "kind": "official",
         "family": "wtt"
       }
@@ -1758,7 +1765,7 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-12T14:20:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -1766,7 +1773,47 @@
           ],
           "verified_at": "2026-12-11T15:02:15+08:00"
         },
-        "blocker": "已到计划开球时间，WTT 官方尚未确认终局。"
+        "completed_date": "2026-12-12",
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            10,
+            12
+          ]
+        ],
+        "result_for": [
+          "chen-yi",
+          "kuai-man"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-ws-qf-3"
+          ],
+          "verified_at": "2026-12-12T16:59:47+08:00"
+        }
       },
       {
         "id": "ws-qf-4",
