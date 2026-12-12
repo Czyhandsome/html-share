@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-12T16:59:47+08:00",
+      "snapshot_at": "2026-12-12T19:01:11+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -486,6 +486,13 @@
         "id": "wtt-3255-ws-qf-3",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------QFNL000300----------.json",
         "label": "WTT 官方终局：陈熠对蒯曼",
+        "kind": "official",
+        "family": "wtt"
+      },
+      {
+        "id": "wtt-3255-ms-qf-1",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEMSINGLES-----------QFNL000100----------.json",
+        "label": "WTT 官方终局：松岛辉空对雨果·卡尔德拉诺",
         "kind": "official",
         "family": "wtt"
       }
@@ -984,13 +991,42 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-12T18:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-11T15:02:15+08:00"
+        },
+        "completed_date": "2026-12-12",
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            2,
+            11
+          ]
+        ],
+        "result_for": [
+          "matsushima",
+          "calderano"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-ms-qf-1"
+          ],
+          "verified_at": "2026-12-12T19:01:11+08:00"
         }
       },
       {
@@ -1687,7 +1723,8 @@
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-11T15:02:15+08:00"
-        }
+        },
+        "blocker": "比赛已进入进行时段，WTT 官方尚未确认终局。"
       },
       {
         "id": "ws-qf-2",
