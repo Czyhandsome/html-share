@@ -10,13 +10,13 @@
   "notices": [
     "12 月 9–13 日 · 中国香港启德体艺馆。北京时间与香港当地时间一致（UTC+8）。",
     "男单、女单和混双的首轮签位来自 12 月 7 日 WTT 官方抽签。单打七局四胜，混双五局三胜。",
-    "WTT 已公布 12 月 9–11 日首轮 20 场的计划开球时间（1 号台）；后续轮次的逐场时间待核实。开球时间以现场进度为准。"
+    "WTT 已公布 12 月 9–13 日逐场计划开球时间（1 号台）。参赛选手按已确认的赛果填入，开球时间以现场进度为准。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-11T21:30:45+08:00",
+      "snapshot_at": "2026-12-12T11:01:20+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -289,7 +289,7 @@
       {
         "id": "wtt-3255-oop",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/websitecacheddata/3255/schedule/schedule.json",
-        "label": "WTT 官方逐场赛程：首轮 20 场",
+        "label": "WTT 官方逐场赛程与晋级签位",
         "kind": "official",
         "family": "wtt"
       },
@@ -1037,7 +1037,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-13T12:40:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-12T11:01:20+08:00"
+        }
       },
       {
         "id": "ms-sf-2",
@@ -1052,7 +1059,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-13T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-12T11:01:20+08:00"
+        }
       },
       {
         "id": "ms-final",
@@ -1067,7 +1081,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-13T21:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-12T11:01:20+08:00"
+        }
       },
       {
         "id": "ws-r16-1",
@@ -1579,7 +1600,8 @@
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-11T15:02:15+08:00"
-        }
+        },
+        "blocker": "计划开球时间已到，尚无可核验的正式赛果。"
       },
       {
         "id": "ws-qf-3",
@@ -1638,7 +1660,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-13T11:50:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-12T11:01:20+08:00"
+        }
       },
       {
         "id": "ws-sf-2",
@@ -1653,7 +1682,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-13T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-12T11:01:20+08:00"
+        }
       },
       {
         "id": "ws-final",
@@ -1668,7 +1704,14 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-13T20:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "wtt-3255-oop"
+          ],
+          "verified_at": "2026-12-12T11:01:20+08:00"
+        }
       },
       {
         "id": "xd-qf-1",
