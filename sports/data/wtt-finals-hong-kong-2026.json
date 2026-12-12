@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-12T13:32:04+08:00",
+      "snapshot_at": "2026-12-12T15:02:07+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -465,6 +465,13 @@
         "id": "wtt-3255-ms-qf-4",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEMSINGLES-----------QFNL000400----------.json",
         "label": "WTT 官方终局：户上隼辅对张本智和",
+        "kind": "official",
+        "family": "wtt"
+      },
+      {
+        "id": "wtt-3255-ws-qf-4",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------QFNL000400----------.json",
+        "label": "WTT 官方终局：桥本帆乃香对孙颖莎",
         "kind": "official",
         "family": "wtt"
       }
@@ -1719,7 +1726,8 @@
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-11T15:02:15+08:00"
-        }
+        },
+        "blocker": "已到计划开球时间，WTT 官方尚未确认终局。"
       },
       {
         "id": "ws-qf-4",
@@ -1734,7 +1742,7 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-12T12:40:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -1742,7 +1750,39 @@
           ],
           "verified_at": "2026-12-11T15:02:15+08:00"
         },
-        "blocker": "已到计划开球时间，WTT 官方尚未确认终局。"
+        "completed_date": "2026-12-12",
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            13
+          ]
+        ],
+        "result_for": [
+          "hashimoto",
+          "sun-yingsha"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-ws-qf-4"
+          ],
+          "verified_at": "2026-12-12T15:02:07+08:00"
+        }
       },
       {
         "id": "ws-sf-1",
