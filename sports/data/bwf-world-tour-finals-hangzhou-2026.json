@@ -28,13 +28,14 @@
     "12 月 12 日 1 号场分 09:30、17:00 两个时段。除每个时段首场，以下为中羽在线参考时间，实际按场序衔接。",
     "12 月 12 日 09:30 · 1 号场（依次）｜1．09:30 Daniel Lundgaard／Mads Vestergaard vs 金元浩／徐承宰；2．10:20 山口茜 vs 王祉怡；3．11:10 吴世飞／伊祖丁 vs 陈柏阳／刘毅；4．12:00 陈雨菲 vs 宫崎友花；5．12:50 冯彦哲／黄东萍 vs 古贺辉／斋藤夏",
     "12 月 12 日 17:00 · 1 号场（依次）｜6．17:00 马蒂亚斯·克里斯蒂安森／亚历山德拉·博尔 vs 汤姆·吉凯尔／德尔吕；7．17:50 Amallia Cahaya Pratiwi／Siti Fadia Silva Ramadhanti vs 刘圣书／谭宁；8．18:40 阿尔维·法汉 vs 周天成；9．19:30 白荷娜／李绍希 vs 福岛由纪／松本麻佑；10．20:20 安东森 vs 拉克什亚·森",
-    "12 月 13 日决赛 · 北京时间 14:00 王祉怡对陈雨菲；男双约 14:50、混双约 17:20（中羽在线与 Flashscore 一致）。中羽在线暂列女双约 15:40、男单约 16:30，这两场参考时间待进一步核对。首场后依次进行，实际开赛时间看现场。"
+    "12 月 13 日决赛 · 北京时间 14:00 王祉怡对陈雨菲；男双约 14:50、混双约 17:20（中羽在线与 Flashscore 一致）。中羽在线暂列女双约 15:40、男单约 16:30，这两场参考时间待进一步核对。首场后依次进行，实际开赛时间看现场。",
+    "12 月 13 日央视节目单（北京时间）：CCTV-5+ 14:00–15:05 播杭州决赛，CCTV-5 15:00–19:00 接播；实际播出以频道为准。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-12T21:00:41+08:00",
+      "snapshot_at": "2026-12-12T23:00:33+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -1171,6 +1172,20 @@
         "url": "https://www.flashscore.mobi/match/MZNZGWOQ/?d=1",
         "kind": "independent",
         "family": "livesport"
+      },
+      {
+        "id": "hangzhou-finals-cctv5plus",
+        "label": "央视 12 月 13 日节目单 · CCTV-5+ 14:00 起",
+        "url": "https://api.cntv.cn/epg/getEpgInfoByChannelNew?c=cctv5plus&serviceId=tvcctv&d=20261213",
+        "kind": "official",
+        "family": "cctv"
+      },
+      {
+        "id": "hangzhou-finals-cctv5",
+        "label": "央视 12 月 13 日节目单 · CCTV-5 15:00 起",
+        "url": "https://api.cntv.cn/epg/getEpgInfoByChannelNew?c=cctv5&serviceId=tvcctv&d=20261213",
+        "kind": "official",
+        "family": "cctv"
       }
     ],
     "rules": {
@@ -3633,7 +3648,33 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-12",
+        "games": [
+          [
+            16,
+            21
+          ],
+          [
+            21,
+            14
+          ],
+          [
+            14,
+            21
+          ]
+        ],
+        "result_for": [
+          "wd-a-4",
+          "wd-b-1"
+        ],
+        "verification": {
+          "source_ids": [
+            "hangzhou-oop-day4-badmintoncn",
+            "flashscore-hEriec1b"
+          ],
+          "verified_at": "2026-12-12T23:00:33+08:00"
+        }
       },
       {
         "id": "wd-final",
