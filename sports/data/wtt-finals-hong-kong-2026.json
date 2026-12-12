@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-12T20:00:33+08:00",
+      "snapshot_at": "2026-12-12T21:00:41+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -500,6 +500,13 @@
         "id": "wtt-3255-ws-qf-1",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------QFNL000100----------.json",
         "label": "WTT 官方终局：早田希娜对王艺迪",
+        "kind": "official",
+        "family": "wtt"
+      },
+      {
+        "id": "wtt-3255-ms-qf-3",
+        "label": "WTT 官方终局：温瑞博对莫雷加德",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEMSINGLES-----------QFNL000300----------.json",
         "kind": "official",
         "family": "wtt"
       }
@@ -1104,7 +1111,7 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-12T19:40:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -1112,7 +1119,35 @@
           ],
           "verified_at": "2026-12-11T15:02:15+08:00"
         },
-        "blocker": "已到计划开球时间，WTT 官方尚未确认终局。"
+        "completed_date": "2026-12-12",
+        "games": [
+          [
+            10,
+            12
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            8,
+            11
+          ]
+        ],
+        "result_for": [
+          "wen-ruibo",
+          "moregardh"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-ms-qf-3"
+          ],
+          "verified_at": "2026-12-12T21:00:41+08:00"
+        }
       },
       {
         "id": "ms-qf-4",
@@ -2343,7 +2378,8 @@
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-11T15:02:15+08:00"
-        }
+        },
+        "blocker": "已开赛，WTT 官方尚未确认终局。"
       }
     ],
     "layout": {

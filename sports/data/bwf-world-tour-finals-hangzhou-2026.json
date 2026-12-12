@@ -28,13 +28,13 @@
     "12 月 12 日 1 号场分 09:30、17:00 两个时段。除每个时段首场，以下为中羽在线参考时间，实际按场序衔接。",
     "12 月 12 日 09:30 · 1 号场（依次）｜1．09:30 Daniel Lundgaard／Mads Vestergaard vs 金元浩／徐承宰；2．10:20 山口茜 vs 王祉怡；3．11:10 吴世飞／伊祖丁 vs 陈柏阳／刘毅；4．12:00 陈雨菲 vs 宫崎友花；5．12:50 冯彦哲／黄东萍 vs 古贺辉／斋藤夏",
     "12 月 12 日 17:00 · 1 号场（依次）｜6．17:00 马蒂亚斯·克里斯蒂安森／亚历山德拉·博尔 vs 汤姆·吉凯尔／德尔吕；7．17:50 Amallia Cahaya Pratiwi／Siti Fadia Silva Ramadhanti vs 刘圣书／谭宁；8．18:40 阿尔维·法汉 vs 周天成；9．19:30 白荷娜／李绍希 vs 福岛由纪／松本麻佑；10．20:20 安东森 vs 拉克什亚·森",
-    "12 月 13 日决赛场次 14:00 开始（北京时间）；五个单项的顺序及各场时间待核实。"
+    "12 月 13 日决赛 · 北京时间 14:00 王祉怡对陈雨菲；男双约 14:50、混双约 17:20（中羽在线与 Flashscore 一致）。中羽在线暂列女双约 15:40、男单约 16:30，这两场参考时间待进一步核对。首场后依次进行，实际开赛时间看现场。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-12T19:30:45+08:00",
+      "snapshot_at": "2026-12-12T21:00:41+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -1143,6 +1143,34 @@
         "url": "https://m.huanghepiao.com/v2/show/ticket_tier.html?id=43394&ticket_type=1",
         "kind": "independent",
         "family": "huanghepiao"
+      },
+      {
+        "id": "hangzhou-oop-day5-badmintoncn",
+        "label": "中羽在线 · 12 月 13 日决赛场序及参考时间",
+        "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-13&tid=1542",
+        "kind": "independent",
+        "family": "badmintoncn"
+      },
+      {
+        "id": "flashscore-0OVcNVU0",
+        "label": "Flashscore · 王祉怡对陈雨菲",
+        "url": "https://www.flashscore.mobi/match/0OVcNVU0/?d=1",
+        "kind": "independent",
+        "family": "livesport"
+      },
+      {
+        "id": "flashscore-IsBoT01M",
+        "label": "Flashscore · 陈柏阳／刘毅对金元浩／徐承宰",
+        "url": "https://www.flashscore.mobi/match/IsBoT01M/?d=1",
+        "kind": "independent",
+        "family": "livesport"
+      },
+      {
+        "id": "flashscore-MZNZGWOQ",
+        "label": "Flashscore · 冯彦哲／黄东萍对吉凯尔／德尔吕",
+        "url": "https://www.flashscore.mobi/match/MZNZGWOQ/?d=1",
+        "kind": "independent",
+        "family": "livesport"
       }
     ],
     "rules": {
@@ -1817,7 +1845,33 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-12",
+        "games": [
+          [
+            17,
+            21
+          ],
+          [
+            21,
+            12
+          ],
+          [
+            21,
+            15
+          ]
+        ],
+        "result_for": [
+          "ms-a-2",
+          "ms-a-4"
+        ],
+        "verification": {
+          "source_ids": [
+            "hangzhou-oop-day4-badmintoncn",
+            "flashscore-4l4fgGED"
+          ],
+          "verified_at": "2026-12-12T21:00:41+08:00"
+        }
       },
       {
         "id": "ms-sf2",
@@ -2438,7 +2492,15 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "scheduled",
+        "scheduled_at": "2026-12-13T14:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "hangzhou-oop-day5-badmintoncn",
+            "flashscore-0OVcNVU0"
+          ],
+          "verified_at": "2026-12-12T21:00:41+08:00"
+        }
       },
       {
         "id": "md-a-1v2",
