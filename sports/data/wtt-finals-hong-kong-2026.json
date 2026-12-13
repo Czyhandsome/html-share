@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-13T11:59:14+08:00",
+      "snapshot_at": "2026-12-13T13:31:38+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -521,6 +521,13 @@
         "id": "wtt-3255-ws-sf-2",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------SFNL000200----------.json",
         "label": "WTT 官方终局：蒯曼对孙颖莎",
+        "kind": "official",
+        "family": "wtt"
+      },
+      {
+        "id": "wtt-3255-ws-sf-1",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------SFNL000100----------.json",
+        "label": "WTT 官方终局：王艺迪对张本美和",
         "kind": "official",
         "family": "wtt"
       }
@@ -1246,7 +1253,8 @@
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-12T11:01:20+08:00"
-        }
+        },
+        "blocker": "计划时间已到，WTT 官方尚未确认终局。"
       },
       {
         "id": "ms-sf-2",
@@ -1268,7 +1276,8 @@
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-12T11:01:20+08:00"
-        }
+        },
+        "blocker": "计划时间已到，WTT 官方尚未确认终局。"
       },
       {
         "id": "ms-final",
@@ -2013,7 +2022,7 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-13T11:50:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -2021,7 +2030,39 @@
           ],
           "verified_at": "2026-12-12T11:01:20+08:00"
         },
-        "blocker": "计划时间已到，WTT 官方尚未确认终局。"
+        "completed_date": "2026-12-13",
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            13,
+            11
+          ]
+        ],
+        "result_for": [
+          "wang-yidi",
+          "miwa-harimoto"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-ws-sf-1"
+          ],
+          "verified_at": "2026-12-13T13:31:38+08:00"
+        }
       },
       {
         "id": "ws-sf-2",
