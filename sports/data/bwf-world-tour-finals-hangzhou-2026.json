@@ -35,7 +35,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 BWF 世界巡回赛杭州总决赛",
-      "snapshot_at": "2026-12-13T19:00:53+08:00",
+      "snapshot_at": "2026-12-13T19:59:33+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -4394,7 +4394,29 @@
           }
         ],
         "rule": "bwf",
-        "status": "scheduled"
+        "status": "completed",
+        "completed_date": "2026-12-13",
+        "result_for": [
+          "xd-a-1",
+          "xd-b-2"
+        ],
+        "games": [
+          [
+            21,
+            16
+          ],
+          [
+            21,
+            9
+          ]
+        ],
+        "verification": {
+          "source_ids": [
+            "hangzhou-oop-day5-badmintoncn",
+            "flashscore-MZNZGWOQ"
+          ],
+          "verified_at": "2026-12-13T19:59:33+08:00"
+        }
       }
     ]
   }
