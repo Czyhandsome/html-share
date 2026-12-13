@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-13T14:31:15+08:00",
+      "snapshot_at": "2026-12-13T15:29:37+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -535,6 +535,13 @@
         "id": "wtt-3255-ms-sf-1",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEMSINGLES-----------SFNL000100----------.json",
         "label": "WTT 官方终局：雨果·卡尔德拉诺对王楚钦",
+        "kind": "official",
+        "family": "wtt"
+      },
+      {
+        "id": "wtt-3255-ms-sf-2",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEMSINGLES-----------SFNL000200----------.json",
+        "label": "WTT 官方终局：特鲁斯·莫雷加德对户上隼辅",
         "kind": "official",
         "family": "wtt"
       }
@@ -1316,7 +1323,7 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-13T13:30:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -1324,7 +1331,39 @@
           ],
           "verified_at": "2026-12-12T11:01:20+08:00"
         },
-        "blocker": "计划时间已到，WTT 官方尚未确认终局。"
+        "completed_date": "2026-12-13",
+        "games": [
+          [
+            4,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            8,
+            11
+          ]
+        ],
+        "result_for": [
+          "moregardh",
+          "togami"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-ms-sf-2"
+          ],
+          "verified_at": "2026-12-13T15:29:37+08:00"
+        }
       },
       {
         "id": "ms-final",
