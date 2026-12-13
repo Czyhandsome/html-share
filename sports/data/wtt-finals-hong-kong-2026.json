@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-13T15:29:37+08:00",
+      "snapshot_at": "2026-12-13T21:29:49+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -542,6 +542,13 @@
         "id": "wtt-3255-ms-sf-2",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEMSINGLES-----------SFNL000200----------.json",
         "label": "WTT 官方终局：特鲁斯·莫雷加德对户上隼辅",
+        "kind": "official",
+        "family": "wtt"
+      },
+      {
+        "id": "wtt-3255-ws-final",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------FNL-000100----------.json",
+        "label": "WTT 官方终局：王艺迪对孙颖莎",
         "kind": "official",
         "family": "wtt"
       }
@@ -1385,7 +1392,8 @@
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-12T11:01:20+08:00"
-        }
+        },
+        "blocker": "WTT 官方终局尚未发布，赛果待核实。"
       },
       {
         "id": "ws-r16-1",
@@ -2218,13 +2226,54 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-13T20:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
             "wtt-3255-oop"
           ],
           "verified_at": "2026-12-12T11:01:20+08:00"
+        },
+        "completed_date": "2026-12-13",
+        "games": [
+          [
+            10,
+            12
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "result_for": [
+          "wang-yidi",
+          "sun-yingsha"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-ws-final"
+          ],
+          "verified_at": "2026-12-13T21:29:49+08:00"
         }
       },
       {
