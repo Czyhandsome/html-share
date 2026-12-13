@@ -16,7 +16,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 WTT 香港总决赛",
-      "snapshot_at": "2026-12-13T21:29:49+08:00",
+      "snapshot_at": "2026-12-13T23:01:45+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Hong_Kong"
     },
@@ -549,6 +549,13 @@
         "id": "wtt-3255-ws-final",
         "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEWSINGLES-----------FNL-000100----------.json",
         "label": "WTT 官方终局：王艺迪对孙颖莎",
+        "kind": "official",
+        "family": "wtt"
+      },
+      {
+        "id": "wtt-3255-ms-final",
+        "url": "https://wtt-web-frontdoor-cthahjeqhbh6aqe3.a01.azurefd.net/matchdata/matchcentre/3255/TTEMSINGLES-----------FNL-000100----------.json",
+        "label": "WTT 官方终局：雨果·卡尔德拉诺对户上隼辅",
         "kind": "official",
         "family": "wtt"
       }
@@ -1385,7 +1392,7 @@
           }
         ],
         "rule": "bo7",
-        "status": "scheduled",
+        "status": "completed",
         "scheduled_at": "2026-12-13T21:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
@@ -1393,7 +1400,47 @@
           ],
           "verified_at": "2026-12-12T11:01:20+08:00"
         },
-        "blocker": "WTT 官方终局尚未发布，赛果待核实。"
+        "completed_date": "2026-12-13",
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            2
+          ]
+        ],
+        "result_for": [
+          "calderano",
+          "togami"
+        ],
+        "verification": {
+          "source_ids": [
+            "wtt-3255-ms-final"
+          ],
+          "verified_at": "2026-12-13T23:01:45+08:00"
+        }
       },
       {
         "id": "ws-r16-1",
