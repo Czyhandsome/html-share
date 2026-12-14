@@ -1,0 +1,458 @@
+{
+  "schema_version": 1,
+  "id": "cbsl-suzhou-2026",
+  "kind": "team-bracket-v1",
+  "output": "docs/2026/12/cbsl-suzhou-2026/index.html",
+  "event_dates": {
+    "start": "2026-12-18",
+    "end": "2026-12-20"
+  },
+  "notices": [
+    "苏州奥体中心体育馆 · 常规赛第 8–10 轮。本页只覆盖苏州站 12 场团体对阵，不作全季积分排名。",
+    "时间为北京时间；同一时段有两场团体赛，场地号、单场项目和出场阵容待官方当日确认。常规赛打满五场，单场采用三局两胜、每局 15 分，14 平后需净胜两分，21 分封顶。"
+  ],
+  "data": {
+    "schema_version": 1,
+    "event": {
+      "name": "2026–2027 中国羽毛球俱乐部超级联赛 · 苏州站",
+      "snapshot_at": "2026-12-14T10:04:56+08:00",
+      "timezone": "Asia/Shanghai",
+      "venue_timezone": "Asia/Shanghai"
+    },
+    "draws": [
+      {
+        "id": "mixed-team",
+        "name": "混合团体"
+      }
+    ],
+    "teams": [
+      {
+        "id": "shenzhen",
+        "name": "深圳李宁羽众",
+        "draw": "mixed-team",
+        "team": "CHN",
+        "players": []
+      },
+      {
+        "id": "liaoning",
+        "name": "辽宁",
+        "draw": "mixed-team",
+        "team": "CHN",
+        "players": []
+      },
+      {
+        "id": "hunan",
+        "name": "湖南羽辉",
+        "draw": "mixed-team",
+        "team": "CHN",
+        "players": []
+      },
+      {
+        "id": "xiamen",
+        "name": "厦门银行",
+        "draw": "mixed-team",
+        "team": "CHN",
+        "players": []
+      },
+      {
+        "id": "ruichang",
+        "name": "瑞昌李宁羽球学院",
+        "draw": "mixed-team",
+        "team": "CHN",
+        "players": []
+      },
+      {
+        "id": "qingdao",
+        "name": "青岛仁洲",
+        "draw": "mixed-team",
+        "team": "CHN",
+        "players": []
+      },
+      {
+        "id": "jiangsu",
+        "name": "江苏羽超",
+        "draw": "mixed-team",
+        "team": "CHN",
+        "players": []
+      },
+      {
+        "id": "zhejiang",
+        "name": "浙江竞体",
+        "draw": "mixed-team",
+        "team": "CHN",
+        "players": []
+      }
+    ],
+    "sources": [
+      {
+        "id": "cbsl-suzhou-official",
+        "label": "羽超联赛官方账号：苏州站第 8–10 轮竞赛日程（「03 竞赛日程」海报）",
+        "url": "https://m.weibo.cn/2/detail/5366563450652887",
+        "kind": "official",
+        "family": "cbsl"
+      },
+      {
+        "id": "suzhou-host-notice",
+        "label": "苏州工业园区文体旅游局：办赛日期、场馆及主承办方",
+        "url": "https://www.sipac.gov.cn/szgyyq/ggxx/202611/e429a9cdb22f4f2baf8298c19ecaf931.shtml",
+        "kind": "official",
+        "family": "sipac"
+      },
+      {
+        "id": "cbsl-rules-fujian",
+        "label": "福建省体育局：赛制、计分及出场顺序",
+        "url": "https://tyj.fj.gov.cn/zwgk/xwzx/sxdt/202611/t20261121_7253327.htm",
+        "kind": "independent",
+        "family": "fjsen"
+      },
+      {
+        "id": "cn-suzhou-18",
+        "label": "中羽在线：12 月 18 日赛程",
+        "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-18&tid=2334&zone=27",
+        "kind": "independent",
+        "family": "badmintoncn"
+      },
+      {
+        "id": "cn-suzhou-19",
+        "label": "中羽在线：12 月 19 日赛程",
+        "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-19&tid=2334&zone=27",
+        "kind": "independent",
+        "family": "badmintoncn"
+      },
+      {
+        "id": "cn-suzhou-20",
+        "label": "中羽在线：12 月 20 日赛程",
+        "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-20&tid=2334&zone=27",
+        "kind": "independent",
+        "family": "badmintoncn"
+      }
+    ],
+    "rules": {
+      "cbsl-15": {
+        "best_of": 3,
+        "points": 15,
+        "win_by": 2,
+        "cap": 21
+      }
+    },
+    "stages": [
+      {
+        "id": "regular-suzhou",
+        "draw": "mixed-team",
+        "name": "苏州站 · 常规赛第 8–10 轮",
+        "kind": "group",
+        "mode": "play_all",
+        "order": [
+          {
+            "name": "双打",
+            "kind": "doubles",
+            "rule": "cbsl-15"
+          },
+          {
+            "name": "单打",
+            "kind": "singles",
+            "rule": "cbsl-15"
+          },
+          {
+            "name": "双打",
+            "kind": "doubles",
+            "rule": "cbsl-15"
+          },
+          {
+            "name": "单打",
+            "kind": "singles",
+            "rule": "cbsl-15"
+          },
+          {
+            "name": "双打",
+            "kind": "doubles",
+            "rule": "cbsl-15"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "id": "suzhou-fixtures",
+        "stage": "regular-suzhou",
+        "name": "苏州站对阵",
+        "teams": [
+          "shenzhen",
+          "liaoning",
+          "hunan",
+          "xiamen",
+          "ruichang",
+          "qingdao",
+          "jiangsu",
+          "zhejiang"
+        ]
+      }
+    ],
+    "ties": [
+      {
+        "id": "r8-shenzhen-liaoning",
+        "stage": "regular-suzhou",
+        "group": "suzhou-fixtures",
+        "round": "第 8 轮",
+        "slots": [
+          {
+            "team": "shenzhen"
+          },
+          {
+            "team": "liaoning"
+          }
+        ],
+        "scheduled_at": "2026-12-18T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-suzhou-official",
+            "cn-suzhou-18"
+          ],
+          "verified_at": "2026-12-14T10:04:56+08:00"
+        }
+      },
+      {
+        "id": "r8-hunan-xiamen",
+        "stage": "regular-suzhou",
+        "group": "suzhou-fixtures",
+        "round": "第 8 轮",
+        "slots": [
+          {
+            "team": "hunan"
+          },
+          {
+            "team": "xiamen"
+          }
+        ],
+        "scheduled_at": "2026-12-18T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-suzhou-official",
+            "cn-suzhou-18"
+          ],
+          "verified_at": "2026-12-14T10:04:56+08:00"
+        }
+      },
+      {
+        "id": "r8-ruichang-qingdao",
+        "stage": "regular-suzhou",
+        "group": "suzhou-fixtures",
+        "round": "第 8 轮",
+        "slots": [
+          {
+            "team": "ruichang"
+          },
+          {
+            "team": "qingdao"
+          }
+        ],
+        "scheduled_at": "2026-12-18T18:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-suzhou-official",
+            "cn-suzhou-18"
+          ],
+          "verified_at": "2026-12-14T10:04:56+08:00"
+        }
+      },
+      {
+        "id": "r8-jiangsu-zhejiang",
+        "stage": "regular-suzhou",
+        "group": "suzhou-fixtures",
+        "round": "第 8 轮",
+        "slots": [
+          {
+            "team": "jiangsu"
+          },
+          {
+            "team": "zhejiang"
+          }
+        ],
+        "scheduled_at": "2026-12-18T18:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-suzhou-official",
+            "cn-suzhou-18"
+          ],
+          "verified_at": "2026-12-14T10:04:56+08:00"
+        }
+      },
+      {
+        "id": "r9-shenzhen-xiamen",
+        "stage": "regular-suzhou",
+        "group": "suzhou-fixtures",
+        "round": "第 9 轮",
+        "slots": [
+          {
+            "team": "shenzhen"
+          },
+          {
+            "team": "xiamen"
+          }
+        ],
+        "scheduled_at": "2026-12-19T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-suzhou-official",
+            "cn-suzhou-19"
+          ],
+          "verified_at": "2026-12-14T10:04:56+08:00"
+        }
+      },
+      {
+        "id": "r9-hunan-ruichang",
+        "stage": "regular-suzhou",
+        "group": "suzhou-fixtures",
+        "round": "第 9 轮",
+        "slots": [
+          {
+            "team": "hunan"
+          },
+          {
+            "team": "ruichang"
+          }
+        ],
+        "scheduled_at": "2026-12-19T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-suzhou-official",
+            "cn-suzhou-19"
+          ],
+          "verified_at": "2026-12-14T10:04:56+08:00"
+        }
+      },
+      {
+        "id": "r9-jiangsu-liaoning",
+        "stage": "regular-suzhou",
+        "group": "suzhou-fixtures",
+        "round": "第 9 轮",
+        "slots": [
+          {
+            "team": "jiangsu"
+          },
+          {
+            "team": "liaoning"
+          }
+        ],
+        "scheduled_at": "2026-12-19T18:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-suzhou-official",
+            "cn-suzhou-19"
+          ],
+          "verified_at": "2026-12-14T10:04:56+08:00"
+        }
+      },
+      {
+        "id": "r9-zhejiang-qingdao",
+        "stage": "regular-suzhou",
+        "group": "suzhou-fixtures",
+        "round": "第 9 轮",
+        "slots": [
+          {
+            "team": "zhejiang"
+          },
+          {
+            "team": "qingdao"
+          }
+        ],
+        "scheduled_at": "2026-12-19T18:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-suzhou-official",
+            "cn-suzhou-19"
+          ],
+          "verified_at": "2026-12-14T10:04:56+08:00"
+        }
+      },
+      {
+        "id": "r10-qingdao-liaoning",
+        "stage": "regular-suzhou",
+        "group": "suzhou-fixtures",
+        "round": "第 10 轮",
+        "slots": [
+          {
+            "team": "qingdao"
+          },
+          {
+            "team": "liaoning"
+          }
+        ],
+        "scheduled_at": "2026-12-20T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-suzhou-official",
+            "cn-suzhou-20"
+          ],
+          "verified_at": "2026-12-14T10:04:56+08:00"
+        }
+      },
+      {
+        "id": "r10-ruichang-xiamen",
+        "stage": "regular-suzhou",
+        "group": "suzhou-fixtures",
+        "round": "第 10 轮",
+        "slots": [
+          {
+            "team": "ruichang"
+          },
+          {
+            "team": "xiamen"
+          }
+        ],
+        "scheduled_at": "2026-12-20T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-suzhou-official",
+            "cn-suzhou-20"
+          ],
+          "verified_at": "2026-12-14T10:04:56+08:00"
+        }
+      },
+      {
+        "id": "r10-hunan-zhejiang",
+        "stage": "regular-suzhou",
+        "group": "suzhou-fixtures",
+        "round": "第 10 轮",
+        "slots": [
+          {
+            "team": "hunan"
+          },
+          {
+            "team": "zhejiang"
+          }
+        ],
+        "scheduled_at": "2026-12-20T18:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-suzhou-official",
+            "cn-suzhou-20"
+          ],
+          "verified_at": "2026-12-14T10:04:56+08:00"
+        }
+      },
+      {
+        "id": "r10-shenzhen-jiangsu",
+        "stage": "regular-suzhou",
+        "group": "suzhou-fixtures",
+        "round": "第 10 轮",
+        "slots": [
+          {
+            "team": "shenzhen"
+          },
+          {
+            "team": "jiangsu"
+          }
+        ],
+        "scheduled_at": "2026-12-20T18:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-suzhou-official",
+            "cn-suzhou-20"
+          ],
+          "verified_at": "2026-12-14T10:04:56+08:00"
+        }
+      }
+    ]
+  }
+}
