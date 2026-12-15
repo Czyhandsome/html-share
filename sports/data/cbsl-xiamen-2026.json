@@ -1,0 +1,560 @@
+{
+  "schema_version": 1,
+  "id": "cbsl-xiamen-2026",
+  "kind": "team-bracket-v1",
+  "output": "docs/2026/12/cbsl-xiamen-2026/index.html",
+  "event_dates": {
+    "start": "2026-12-24",
+    "end": "2026-12-27"
+  },
+  "notices": [
+    "厦门工人体育馆 · 常规赛第 11–14 轮。本页只覆盖厦门站 16 场团体对阵，不作全季积分排名。",
+    "时间为北京时间；同一时段有两场团体赛，场地号、单场项目和出场阵容待官方当日确认。常规赛打满五场，单场采用三局两胜、每局 15 分，14 平后需净胜两分，21 分封顶。"
+  ],
+  "data": {
+    "schema_version": 1,
+    "event": {
+      "name": "2026–2027 中国羽毛球俱乐部超级联赛 · 厦门站",
+      "snapshot_at": "2026-12-15T08:01:08+08:00",
+      "timezone": "Asia/Shanghai",
+      "venue_timezone": "Asia/Shanghai"
+    },
+    "draws": [
+      {
+        "id": "mixed-team",
+        "name": "混合团体"
+      }
+    ],
+    "teams": [
+      {
+        "id": "shenzhen",
+        "name": "深圳李宁羽众",
+        "draw": "mixed-team",
+        "team": "CHN",
+        "players": []
+      },
+      {
+        "id": "liaoning",
+        "name": "辽宁",
+        "draw": "mixed-team",
+        "team": "CHN",
+        "players": []
+      },
+      {
+        "id": "hunan",
+        "name": "湖南羽辉",
+        "draw": "mixed-team",
+        "team": "CHN",
+        "players": []
+      },
+      {
+        "id": "xiamen",
+        "name": "厦门银行",
+        "draw": "mixed-team",
+        "team": "CHN",
+        "players": []
+      },
+      {
+        "id": "ruichang",
+        "name": "瑞昌李宁羽球学院",
+        "draw": "mixed-team",
+        "team": "CHN",
+        "players": []
+      },
+      {
+        "id": "qingdao",
+        "name": "青岛仁洲",
+        "draw": "mixed-team",
+        "team": "CHN",
+        "players": []
+      },
+      {
+        "id": "jiangsu",
+        "name": "江苏羽超",
+        "draw": "mixed-team",
+        "team": "CHN",
+        "players": []
+      },
+      {
+        "id": "zhejiang",
+        "name": "浙江竞体",
+        "draw": "mixed-team",
+        "team": "CHN",
+        "players": []
+      }
+    ],
+    "sources": [
+      {
+        "id": "cbsl-xiamen-poster",
+        "label": "官方票务总代看个比赛：厦门站竞赛日程海报",
+        "url": "https://wx4.sinaimg.cn/large/008wBKQJly1ijd8v3vt3dj30h20vk7dj.jpg",
+        "kind": "official",
+        "family": "cbsl-ticket"
+      },
+      {
+        "id": "xiamen-ticket-announcement",
+        "label": "官方票务总代看个比赛：厦门站开票公告与原始海报",
+        "url": "https://www.sina.cn/news/detail/5368779036953229.html",
+        "kind": "official",
+        "family": "cbsl-ticket"
+      },
+      {
+        "id": "xiamen-sport-gov",
+        "label": "国家体育总局：全国羽超赛历与厦门站场馆",
+        "url": "https://www.sport.gov.cn/n20001280/n20067662/n20067613/c29845079/content.html",
+        "kind": "official",
+        "family": "sport-gov"
+      },
+      {
+        "id": "cbsl-rules-fujian",
+        "label": "福建省体育局：赛制、计分及出场顺序",
+        "url": "https://tyj.fj.gov.cn/zwgk/xwzx/sxdt/202611/t20261121_7253327.htm",
+        "kind": "independent",
+        "family": "fjsen"
+      },
+      {
+        "id": "cn-xiamen-24",
+        "label": "中羽在线：12 月 24 日赛程",
+        "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-24&tid=2334&zone=28",
+        "kind": "independent",
+        "family": "badmintoncn"
+      },
+      {
+        "id": "cn-xiamen-25",
+        "label": "中羽在线：12 月 25 日赛程",
+        "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-25&tid=2334&zone=28",
+        "kind": "independent",
+        "family": "badmintoncn"
+      },
+      {
+        "id": "cn-xiamen-26",
+        "label": "中羽在线：12 月 26 日赛程",
+        "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-26&tid=2334&zone=28",
+        "kind": "independent",
+        "family": "badmintoncn"
+      },
+      {
+        "id": "cn-xiamen-27",
+        "label": "中羽在线：12 月 27 日赛程",
+        "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-27&tid=2334&zone=28",
+        "kind": "independent",
+        "family": "badmintoncn"
+      }
+    ],
+    "rules": {
+      "cbsl-15": {
+        "best_of": 3,
+        "points": 15,
+        "win_by": 2,
+        "cap": 21
+      }
+    },
+    "stages": [
+      {
+        "id": "regular-xiamen",
+        "draw": "mixed-team",
+        "name": "厦门站 · 常规赛第 11–14 轮",
+        "kind": "group",
+        "mode": "play_all",
+        "order": [
+          {
+            "name": "双打",
+            "kind": "doubles",
+            "rule": "cbsl-15"
+          },
+          {
+            "name": "单打",
+            "kind": "singles",
+            "rule": "cbsl-15"
+          },
+          {
+            "name": "双打",
+            "kind": "doubles",
+            "rule": "cbsl-15"
+          },
+          {
+            "name": "单打",
+            "kind": "singles",
+            "rule": "cbsl-15"
+          },
+          {
+            "name": "双打",
+            "kind": "doubles",
+            "rule": "cbsl-15"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "id": "xiamen-fixtures",
+        "stage": "regular-xiamen",
+        "name": "厦门站对阵",
+        "teams": [
+          "shenzhen",
+          "liaoning",
+          "hunan",
+          "xiamen",
+          "ruichang",
+          "qingdao",
+          "jiangsu",
+          "zhejiang"
+        ]
+      }
+    ],
+    "ties": [
+      {
+        "id": "r11-shenzhen-qingdao",
+        "stage": "regular-xiamen",
+        "group": "xiamen-fixtures",
+        "round": "第 11 轮",
+        "slots": [
+          {
+            "team": "shenzhen"
+          },
+          {
+            "team": "qingdao"
+          }
+        ],
+        "scheduled_at": "2026-12-24T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-xiamen-poster",
+            "cn-xiamen-24"
+          ],
+          "verified_at": "2026-12-15T08:01:08+08:00"
+        }
+      },
+      {
+        "id": "r11-hunan-liaoning",
+        "stage": "regular-xiamen",
+        "group": "xiamen-fixtures",
+        "round": "第 11 轮",
+        "slots": [
+          {
+            "team": "hunan"
+          },
+          {
+            "team": "liaoning"
+          }
+        ],
+        "scheduled_at": "2026-12-24T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-xiamen-poster",
+            "cn-xiamen-24"
+          ],
+          "verified_at": "2026-12-15T08:01:08+08:00"
+        }
+      },
+      {
+        "id": "r11-ruichang-zhejiang",
+        "stage": "regular-xiamen",
+        "group": "xiamen-fixtures",
+        "round": "第 11 轮",
+        "slots": [
+          {
+            "team": "ruichang"
+          },
+          {
+            "team": "zhejiang"
+          }
+        ],
+        "scheduled_at": "2026-12-24T18:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-xiamen-poster",
+            "cn-xiamen-24"
+          ],
+          "verified_at": "2026-12-15T08:01:08+08:00"
+        }
+      },
+      {
+        "id": "r11-jiangsu-xiamen",
+        "stage": "regular-xiamen",
+        "group": "xiamen-fixtures",
+        "round": "第 11 轮",
+        "slots": [
+          {
+            "team": "jiangsu"
+          },
+          {
+            "team": "xiamen"
+          }
+        ],
+        "scheduled_at": "2026-12-24T18:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-xiamen-poster",
+            "cn-xiamen-24"
+          ],
+          "verified_at": "2026-12-15T08:01:08+08:00"
+        }
+      },
+      {
+        "id": "r12-jiangsu-qingdao",
+        "stage": "regular-xiamen",
+        "group": "xiamen-fixtures",
+        "round": "第 12 轮",
+        "slots": [
+          {
+            "team": "jiangsu"
+          },
+          {
+            "team": "qingdao"
+          }
+        ],
+        "scheduled_at": "2026-12-25T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-xiamen-poster",
+            "cn-xiamen-25"
+          ],
+          "verified_at": "2026-12-15T08:01:08+08:00"
+        }
+      },
+      {
+        "id": "r12-hunan-shenzhen",
+        "stage": "regular-xiamen",
+        "group": "xiamen-fixtures",
+        "round": "第 12 轮",
+        "slots": [
+          {
+            "team": "hunan"
+          },
+          {
+            "team": "shenzhen"
+          }
+        ],
+        "scheduled_at": "2026-12-25T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-xiamen-poster",
+            "cn-xiamen-25"
+          ],
+          "verified_at": "2026-12-15T08:01:08+08:00"
+        }
+      },
+      {
+        "id": "r12-zhejiang-xiamen",
+        "stage": "regular-xiamen",
+        "group": "xiamen-fixtures",
+        "round": "第 12 轮",
+        "slots": [
+          {
+            "team": "zhejiang"
+          },
+          {
+            "team": "xiamen"
+          }
+        ],
+        "scheduled_at": "2026-12-25T18:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-xiamen-poster",
+            "cn-xiamen-25"
+          ],
+          "verified_at": "2026-12-15T08:01:08+08:00"
+        }
+      },
+      {
+        "id": "r12-ruichang-liaoning",
+        "stage": "regular-xiamen",
+        "group": "xiamen-fixtures",
+        "round": "第 12 轮",
+        "slots": [
+          {
+            "team": "ruichang"
+          },
+          {
+            "team": "liaoning"
+          }
+        ],
+        "scheduled_at": "2026-12-25T18:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-xiamen-poster",
+            "cn-xiamen-25"
+          ],
+          "verified_at": "2026-12-15T08:01:08+08:00"
+        }
+      },
+      {
+        "id": "r13-zhejiang-liaoning",
+        "stage": "regular-xiamen",
+        "group": "xiamen-fixtures",
+        "round": "第 13 轮",
+        "slots": [
+          {
+            "team": "zhejiang"
+          },
+          {
+            "team": "liaoning"
+          }
+        ],
+        "scheduled_at": "2026-12-26T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-xiamen-poster",
+            "cn-xiamen-26"
+          ],
+          "verified_at": "2026-12-15T08:01:08+08:00"
+        }
+      },
+      {
+        "id": "r13-shenzhen-ruichang",
+        "stage": "regular-xiamen",
+        "group": "xiamen-fixtures",
+        "round": "第 13 轮",
+        "slots": [
+          {
+            "team": "shenzhen"
+          },
+          {
+            "team": "ruichang"
+          }
+        ],
+        "scheduled_at": "2026-12-26T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-xiamen-poster",
+            "cn-xiamen-26"
+          ],
+          "verified_at": "2026-12-15T08:01:08+08:00"
+        }
+      },
+      {
+        "id": "r13-qingdao-xiamen",
+        "stage": "regular-xiamen",
+        "group": "xiamen-fixtures",
+        "round": "第 13 轮",
+        "slots": [
+          {
+            "team": "qingdao"
+          },
+          {
+            "team": "xiamen"
+          }
+        ],
+        "scheduled_at": "2026-12-26T18:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-xiamen-poster",
+            "cn-xiamen-26"
+          ],
+          "verified_at": "2026-12-15T08:01:08+08:00"
+        }
+      },
+      {
+        "id": "r13-hunan-jiangsu",
+        "stage": "regular-xiamen",
+        "group": "xiamen-fixtures",
+        "round": "第 13 轮",
+        "slots": [
+          {
+            "team": "hunan"
+          },
+          {
+            "team": "jiangsu"
+          }
+        ],
+        "scheduled_at": "2026-12-26T18:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-xiamen-poster",
+            "cn-xiamen-26"
+          ],
+          "verified_at": "2026-12-15T08:01:08+08:00"
+        }
+      },
+      {
+        "id": "r14-shenzhen-zhejiang",
+        "stage": "regular-xiamen",
+        "group": "xiamen-fixtures",
+        "round": "第 14 轮",
+        "slots": [
+          {
+            "team": "shenzhen"
+          },
+          {
+            "team": "zhejiang"
+          }
+        ],
+        "scheduled_at": "2026-12-27T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-xiamen-poster",
+            "cn-xiamen-27"
+          ],
+          "verified_at": "2026-12-15T08:01:08+08:00"
+        }
+      },
+      {
+        "id": "r14-hunan-qingdao",
+        "stage": "regular-xiamen",
+        "group": "xiamen-fixtures",
+        "round": "第 14 轮",
+        "slots": [
+          {
+            "team": "hunan"
+          },
+          {
+            "team": "qingdao"
+          }
+        ],
+        "scheduled_at": "2026-12-27T13:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-xiamen-poster",
+            "cn-xiamen-27"
+          ],
+          "verified_at": "2026-12-15T08:01:08+08:00"
+        }
+      },
+      {
+        "id": "r14-ruichang-jiangsu",
+        "stage": "regular-xiamen",
+        "group": "xiamen-fixtures",
+        "round": "第 14 轮",
+        "slots": [
+          {
+            "team": "ruichang"
+          },
+          {
+            "team": "jiangsu"
+          }
+        ],
+        "scheduled_at": "2026-12-27T18:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-xiamen-poster",
+            "cn-xiamen-27"
+          ],
+          "verified_at": "2026-12-15T08:01:08+08:00"
+        }
+      },
+      {
+        "id": "r14-liaoning-xiamen",
+        "stage": "regular-xiamen",
+        "group": "xiamen-fixtures",
+        "round": "第 14 轮",
+        "slots": [
+          {
+            "team": "liaoning"
+          },
+          {
+            "team": "xiamen"
+          }
+        ],
+        "scheduled_at": "2026-12-27T18:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "cbsl-xiamen-poster",
+            "cn-xiamen-27"
+          ],
+          "verified_at": "2026-12-15T08:01:08+08:00"
+        }
+      }
+    ]
+  }
+}
