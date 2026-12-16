@@ -8,15 +8,17 @@
     "end": "2026-12-23"
   },
   "notices": [
-    "本页先覆盖男团首日小组赛 22 场，不代表全部团体赛。女团、后续轮次及晋级签位待核实后补入。",
-    "赛程表时间为北京时间「不晚于」时间，不是实际开球时间。男团小组赛按已核实的五盘单打、先赢三盘记录；未核实的赛果不填。",
-    "男团已核实 4 场终场：河南、甘肃由咪咕记分牌确认，陕西和广西由逐盘比分交叉核对。"
+    "本页覆盖首日男团、女团小组赛各 22 场。后续轮次及晋级签位待核实。",
+    "赛程表时间为北京时间「不晚于」时间，不是实际开球时间。小组赛按五盘单打、先赢三盘记录；未核实的赛果不填。",
+    "男团已核实 4 场终场：河南、甘肃由咪咕记分牌确认，陕西和广西由逐盘比分交叉核对。",
+    "广东对黑龙江女二队原赛程列 9 号台，咪咕终场画面显示实际在 13 号台。",
+    "女团已核实 5 场终场，其中广东和江苏女二队的六盘逐局比分已交叉核对。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 福州全国乒乓球锦标赛 · 团体",
-      "snapshot_at": "2026-12-16T22:05:00+08:00",
+      "snapshot_at": "2026-12-16T22:32:00+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -24,6 +26,10 @@
       {
         "id": "men",
         "name": "男团"
+      },
+      {
+        "id": "women",
+        "name": "女团"
       }
     ],
     "teams": [
@@ -319,6 +325,325 @@
         "team": "CHN",
         "name": "浙江Xuperman男二队",
         "players": []
+      },
+      {
+        "id": "w-fj",
+        "draw": "women",
+        "team": "CHN",
+        "name": "福建挺拔女队",
+        "players": [
+          {
+            "id": "w-fj-p1",
+            "name": "李仁思佳"
+          },
+          {
+            "id": "w-fj-p2",
+            "name": "孙笑薇"
+          },
+          {
+            "id": "w-fj-p3",
+            "name": "姚梓旋"
+          }
+        ]
+      },
+      {
+        "id": "w-jl",
+        "draw": "women",
+        "team": "CHN",
+        "name": "吉林银河女队",
+        "players": []
+      },
+      {
+        "id": "w-hai",
+        "draw": "women",
+        "team": "CHN",
+        "name": "海南女队",
+        "players": [
+          {
+            "id": "w-hai-p1",
+            "name": "吕书玉航"
+          },
+          {
+            "id": "w-hai-p2",
+            "name": "左若汐"
+          },
+          {
+            "id": "w-hai-p3",
+            "name": "任紫瑜"
+          }
+        ]
+      },
+      {
+        "id": "w-hen",
+        "draw": "women",
+        "team": "CHN",
+        "name": "河南女队",
+        "players": []
+      },
+      {
+        "id": "w-gx",
+        "draw": "women",
+        "team": "CHN",
+        "name": "广西李宁女队",
+        "players": []
+      },
+      {
+        "id": "w-sd2",
+        "draw": "women",
+        "team": "CHN",
+        "name": "山东女二队",
+        "players": []
+      },
+      {
+        "id": "w-sc",
+        "draw": "women",
+        "team": "CHN",
+        "name": "四川女队",
+        "players": []
+      },
+      {
+        "id": "w-gz",
+        "draw": "women",
+        "team": "CHN",
+        "name": "贵州女队",
+        "players": []
+      },
+      {
+        "id": "w-hun2",
+        "draw": "women",
+        "team": "CHN",
+        "name": "湖南衡钢女二队",
+        "players": []
+      },
+      {
+        "id": "w-tj",
+        "draw": "women",
+        "team": "CHN",
+        "name": "天津729女队",
+        "players": []
+      },
+      {
+        "id": "w-yn",
+        "draw": "women",
+        "team": "CHN",
+        "name": "云南银河女队",
+        "players": []
+      },
+      {
+        "id": "w-qh",
+        "draw": "women",
+        "team": "CHN",
+        "name": "青海米粒女队",
+        "players": []
+      },
+      {
+        "id": "w-hub",
+        "draw": "women",
+        "team": "CHN",
+        "name": "湖北女队",
+        "players": []
+      },
+      {
+        "id": "w-zj",
+        "draw": "women",
+        "team": "CHN",
+        "name": "浙江Xuperman女队",
+        "players": []
+      },
+      {
+        "id": "w-heb2",
+        "draw": "women",
+        "team": "CHN",
+        "name": "河北女二队",
+        "players": []
+      },
+      {
+        "id": "w-sxi",
+        "draw": "women",
+        "team": "CHN",
+        "name": "山西女队",
+        "players": []
+      },
+      {
+        "id": "w-cq",
+        "draw": "women",
+        "team": "CHN",
+        "name": "重庆女队",
+        "players": [
+          {
+            "id": "w-cq-p1",
+            "name": "何心怡"
+          },
+          {
+            "id": "w-cq-p2",
+            "name": "韦映彤"
+          },
+          {
+            "id": "w-cq-p3",
+            "name": "孟昱竹"
+          }
+        ]
+      },
+      {
+        "id": "w-ln2",
+        "draw": "women",
+        "team": "CHN",
+        "name": "辽宁女二队",
+        "players": []
+      },
+      {
+        "id": "w-js2",
+        "draw": "women",
+        "team": "CHN",
+        "name": "江苏李宁女二队",
+        "players": [
+          {
+            "id": "w-js2-p1",
+            "name": "冯蒴"
+          },
+          {
+            "id": "w-js2-p2",
+            "name": "张予露"
+          },
+          {
+            "id": "w-js2-p3",
+            "name": "李潇逸"
+          }
+        ]
+      },
+      {
+        "id": "w-bj",
+        "draw": "women",
+        "team": "CHN",
+        "name": "北京女队",
+        "players": []
+      },
+      {
+        "id": "w-gs",
+        "draw": "women",
+        "team": "CHN",
+        "name": "甘肃女队",
+        "players": [
+          {
+            "id": "w-gs-p1",
+            "name": "赵尚"
+          },
+          {
+            "id": "w-gs-p2",
+            "name": "迟歌"
+          },
+          {
+            "id": "w-gs-p3",
+            "name": "刘高阳"
+          }
+        ]
+      },
+      {
+        "id": "w-sh2",
+        "draw": "women",
+        "team": "CHN",
+        "name": "上海中心女二队",
+        "players": []
+      },
+      {
+        "id": "w-ah",
+        "draw": "women",
+        "team": "CHN",
+        "name": "安徽女队",
+        "players": [
+          {
+            "id": "w-ah-p1",
+            "name": "陈奕诺"
+          },
+          {
+            "id": "w-ah-p2",
+            "name": "龙子琪"
+          },
+          {
+            "id": "w-ah-p3",
+            "name": "袁毓辰"
+          }
+        ]
+      },
+      {
+        "id": "w-gd",
+        "draw": "women",
+        "team": "CHN",
+        "name": "广东女队",
+        "players": [
+          {
+            "id": "w-gd-p1",
+            "name": "纵歌曼"
+          },
+          {
+            "id": "w-gd-p2",
+            "name": "魏璟茗"
+          },
+          {
+            "id": "w-gd-p3",
+            "name": "杨诗璐"
+          }
+        ]
+      },
+      {
+        "id": "w-jx",
+        "draw": "women",
+        "team": "CHN",
+        "name": "江西银河女队",
+        "players": [
+          {
+            "id": "w-jx-p1",
+            "name": "郑婉宜"
+          },
+          {
+            "id": "w-jx-p2",
+            "name": "颜鸿艺"
+          },
+          {
+            "id": "w-jx-p3",
+            "name": "魏艺雯"
+          }
+        ]
+      },
+      {
+        "id": "w-hlj2",
+        "draw": "women",
+        "team": "CHN",
+        "name": "黑龙江银河女二队",
+        "players": [
+          {
+            "id": "w-hlj2-p1",
+            "name": "吕汶轩"
+          },
+          {
+            "id": "w-hlj2-p2",
+            "name": "佟梓缘"
+          },
+          {
+            "id": "w-hlj2-p3",
+            "name": "葛宸希"
+          }
+        ]
+      },
+      {
+        "id": "w-sx",
+        "draw": "women",
+        "team": "CHN",
+        "name": "陕西女队",
+        "players": [
+          {
+            "id": "w-sx-p1",
+            "name": "徐慧尧"
+          },
+          {
+            "id": "w-sx-p2",
+            "name": "陈显畅"
+          },
+          {
+            "id": "w-sx-p3",
+            "name": "阳春子"
+          }
+        ]
       }
     ],
     "sources": [
@@ -391,6 +716,69 @@
         "url": "https://m.itouchtv.cn/article/95db2b7018d85a1bb311f688666a0055",
         "kind": "independent",
         "family": "xinhua"
+      },
+      {
+        "id": "women-gd-live",
+        "label": "场边赛况：广东、陕西、福建女团",
+        "url": "https://weibo.com/2/detail/5376859783037801",
+        "kind": "independent",
+        "family": "weibo-courtside-monkey"
+      },
+      {
+        "id": "women-gd-card",
+        "label": "逐盘赛果：广东对黑龙江女二队",
+        "url": "https://weibo.com/2/detail/5376855638280349",
+        "kind": "independent",
+        "family": "weibo-courtside-strawberry"
+      },
+      {
+        "id": "women-js-live",
+        "label": "场边赛况：江苏女二队、甘肃女团",
+        "url": "https://weibo.com/2/detail/5376853766573772",
+        "kind": "independent",
+        "family": "weibo-courtside-monkey"
+      },
+      {
+        "id": "women-js-card",
+        "label": "逐盘赛果：江苏女二队对重庆",
+        "url": "https://weibo.com/2/detail/5376855620195081",
+        "kind": "independent",
+        "family": "weibo-courtside-strawberry"
+      },
+      {
+        "id": "women-final-gd",
+        "label": "咪咕终场记分牌（转载截图）：广东对黑龙江女二队",
+        "url": "https://wx1.sinaimg.cn/cmw960/005HTKLkly1ik30uc05eqj30r20f7mz4.jpg",
+        "kind": "official",
+        "family": "migu"
+      },
+      {
+        "id": "women-final-sx",
+        "label": "咪咕终场记分牌（转载截图）：陕西对江西银河",
+        "url": "https://wx2.sinaimg.cn/cmw960/005HTKLkly1ik30uc9d76j30r20f70uo.jpg",
+        "kind": "official",
+        "family": "migu"
+      },
+      {
+        "id": "women-final-fj",
+        "label": "咪咕终场记分牌（转载截图）：福建对海南",
+        "url": "https://wx4.sinaimg.cn/cmw960/005HTKLkly1ik30uch9c3j30r20f7wgj.jpg",
+        "kind": "official",
+        "family": "migu"
+      },
+      {
+        "id": "women-final-js",
+        "label": "咪咕终场记分牌（转载截图）：江苏女二队对重庆",
+        "url": "https://wx3.sinaimg.cn/cmw960/005HTKLkly1ik308dtxy6j30r20f740c.jpg",
+        "kind": "official",
+        "family": "migu"
+      },
+      {
+        "id": "women-final-gs",
+        "label": "咪咕终场记分牌（转载截图）：甘肃对安徽",
+        "url": "https://wx3.sinaimg.cn/cmw960/005HTKLkly1ik308iaw8wj30pz0f740e.jpg",
+        "kind": "official",
+        "family": "migu"
       }
     ],
     "rules": {
@@ -405,6 +793,40 @@
         "id": "men-groups",
         "draw": "men",
         "name": "男团小组赛",
+        "kind": "group",
+        "mode": "first_to_three",
+        "order": [
+          {
+            "name": "第 1 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          },
+          {
+            "name": "第 2 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          },
+          {
+            "name": "第 3 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          },
+          {
+            "name": "第 4 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          },
+          {
+            "name": "第 5 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          }
+        ]
+      },
+      {
+        "id": "women-groups",
+        "draw": "women",
+        "name": "女团小组赛",
         "kind": "group",
         "mode": "first_to_three",
         "order": [
@@ -518,6 +940,89 @@
           "sxi",
           "ln2",
           "zj2"
+        ]
+      },
+      {
+        "id": "women-a",
+        "stage": "women-groups",
+        "name": "A 组",
+        "teams": [
+          "w-fj",
+          "w-jl",
+          "w-hai"
+        ]
+      },
+      {
+        "id": "women-b",
+        "stage": "women-groups",
+        "name": "B 组",
+        "teams": [
+          "w-hen",
+          "w-gx",
+          "w-sd2"
+        ]
+      },
+      {
+        "id": "women-c",
+        "stage": "women-groups",
+        "name": "C 组",
+        "teams": [
+          "w-sc",
+          "w-gz",
+          "w-hun2"
+        ]
+      },
+      {
+        "id": "women-d",
+        "stage": "women-groups",
+        "name": "D 组",
+        "teams": [
+          "w-tj",
+          "w-yn",
+          "w-qh"
+        ]
+      },
+      {
+        "id": "women-e",
+        "stage": "women-groups",
+        "name": "E 组",
+        "teams": [
+          "w-hub",
+          "w-zj",
+          "w-heb2"
+        ]
+      },
+      {
+        "id": "women-f",
+        "stage": "women-groups",
+        "name": "F 组",
+        "teams": [
+          "w-sxi",
+          "w-cq",
+          "w-ln2",
+          "w-js2"
+        ]
+      },
+      {
+        "id": "women-g",
+        "stage": "women-groups",
+        "name": "G 组",
+        "teams": [
+          "w-bj",
+          "w-gs",
+          "w-sh2",
+          "w-ah"
+        ]
+      },
+      {
+        "id": "women-h",
+        "stage": "women-groups",
+        "name": "H 组",
+        "teams": [
+          "w-gd",
+          "w-jx",
+          "w-hlj2",
+          "w-sx"
         ]
       }
     ],
@@ -1420,6 +1925,970 @@
           "verified_at": "2026-12-16T19:02:00+08:00"
         },
         "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-h-r1-01",
+        "stage": "women-groups",
+        "round": "第 1 轮",
+        "group": "women-h",
+        "slots": [
+          {
+            "team": "w-gd"
+          },
+          {
+            "team": "w-sx"
+          }
+        ],
+        "court": 1,
+        "scheduled_at": "2026-12-16T11:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-h-r1-02",
+        "stage": "women-groups",
+        "round": "第 1 轮",
+        "group": "women-h",
+        "slots": [
+          {
+            "team": "w-jx"
+          },
+          {
+            "team": "w-hlj2"
+          }
+        ],
+        "court": 2,
+        "scheduled_at": "2026-12-16T11:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-g-r1-03",
+        "stage": "women-groups",
+        "round": "第 1 轮",
+        "group": "women-g",
+        "slots": [
+          {
+            "team": "w-bj"
+          },
+          {
+            "team": "w-ah"
+          }
+        ],
+        "court": 3,
+        "scheduled_at": "2026-12-16T11:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-g-r1-04",
+        "stage": "women-groups",
+        "round": "第 1 轮",
+        "group": "women-g",
+        "slots": [
+          {
+            "team": "w-gs"
+          },
+          {
+            "team": "w-sh2"
+          }
+        ],
+        "court": 4,
+        "scheduled_at": "2026-12-16T11:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-e-r1-05",
+        "stage": "women-groups",
+        "round": "第 1 轮",
+        "group": "women-e",
+        "slots": [
+          {
+            "team": "w-zj"
+          },
+          {
+            "team": "w-heb2"
+          }
+        ],
+        "court": 5,
+        "scheduled_at": "2026-12-16T11:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-f-r1-06",
+        "stage": "women-groups",
+        "round": "第 1 轮",
+        "group": "women-f",
+        "slots": [
+          {
+            "team": "w-cq"
+          },
+          {
+            "team": "w-ln2"
+          }
+        ],
+        "court": 6,
+        "scheduled_at": "2026-12-16T11:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-a-r1-07",
+        "stage": "women-groups",
+        "round": "第 1 轮",
+        "group": "women-a",
+        "slots": [
+          {
+            "team": "w-jl"
+          },
+          {
+            "team": "w-hai"
+          }
+        ],
+        "court": 7,
+        "scheduled_at": "2026-12-16T11:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-d-r1-08",
+        "stage": "women-groups",
+        "round": "第 1 轮",
+        "group": "women-d",
+        "slots": [
+          {
+            "team": "w-yn"
+          },
+          {
+            "team": "w-qh"
+          }
+        ],
+        "court": 8,
+        "scheduled_at": "2026-12-16T11:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-c-r1-09",
+        "stage": "women-groups",
+        "round": "第 1 轮",
+        "group": "women-c",
+        "slots": [
+          {
+            "team": "w-gz"
+          },
+          {
+            "team": "w-hun2"
+          }
+        ],
+        "court": 9,
+        "scheduled_at": "2026-12-16T11:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-b-r1-10",
+        "stage": "women-groups",
+        "round": "第 1 轮",
+        "group": "women-b",
+        "slots": [
+          {
+            "team": "w-gx"
+          },
+          {
+            "team": "w-sd2"
+          }
+        ],
+        "court": 10,
+        "scheduled_at": "2026-12-16T11:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-f-r1-12",
+        "stage": "women-groups",
+        "round": "第 1 轮",
+        "group": "women-f",
+        "slots": [
+          {
+            "team": "w-sxi"
+          },
+          {
+            "team": "w-js2"
+          }
+        ],
+        "court": 12,
+        "scheduled_at": "2026-12-16T11:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-d-r2-01",
+        "stage": "women-groups",
+        "round": "第 2 轮",
+        "group": "women-d",
+        "slots": [
+          {
+            "team": "w-tj"
+          },
+          {
+            "team": "w-qh"
+          }
+        ],
+        "court": 1,
+        "scheduled_at": "2026-12-16T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-b-r2-02",
+        "stage": "women-groups",
+        "round": "第 2 轮",
+        "group": "women-b",
+        "slots": [
+          {
+            "team": "w-hen"
+          },
+          {
+            "team": "w-sd2"
+          }
+        ],
+        "court": 2,
+        "scheduled_at": "2026-12-16T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-c-r2-03",
+        "stage": "women-groups",
+        "round": "第 2 轮",
+        "group": "women-c",
+        "slots": [
+          {
+            "team": "w-sc"
+          },
+          {
+            "team": "w-hun2"
+          }
+        ],
+        "court": 3,
+        "scheduled_at": "2026-12-16T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-a-r2-04",
+        "stage": "women-groups",
+        "round": "第 2 轮",
+        "group": "women-a",
+        "slots": [
+          {
+            "team": "w-fj"
+          },
+          {
+            "team": "w-hai"
+          }
+        ],
+        "court": 4,
+        "scheduled_at": "2026-12-16T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "completed_date": "2026-12-16",
+        "official_result": {
+          "result_for": [
+            "w-fj",
+            "w-hai"
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "women-final-fj"
+            ],
+            "verified_at": "2026-12-16T22:32:00+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-fj-p1"
+              ],
+              [
+                "w-hai-p1"
+              ]
+            ]
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-fj-p2"
+              ],
+              [
+                "w-hai-p2"
+              ]
+            ]
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-fj-p3"
+              ],
+              [
+                "w-hai-p3"
+              ]
+            ]
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "w-fj-p1"
+              ],
+              [
+                "w-hai-p2"
+              ]
+            ]
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "w-fj-p2"
+              ],
+              [
+                "w-hai-p1"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "women-e-r2-05",
+        "stage": "women-groups",
+        "round": "第 2 轮",
+        "group": "women-e",
+        "slots": [
+          {
+            "team": "w-hub"
+          },
+          {
+            "team": "w-heb2"
+          }
+        ],
+        "court": 5,
+        "scheduled_at": "2026-12-16T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-f-r2-06",
+        "stage": "women-groups",
+        "round": "第 2 轮",
+        "group": "women-f",
+        "slots": [
+          {
+            "team": "w-sxi"
+          },
+          {
+            "team": "w-ln2"
+          }
+        ],
+        "court": 6,
+        "scheduled_at": "2026-12-16T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-g-r2-07",
+        "stage": "women-groups",
+        "round": "第 2 轮",
+        "group": "women-g",
+        "slots": [
+          {
+            "team": "w-bj"
+          },
+          {
+            "team": "w-sh2"
+          }
+        ],
+        "court": 7,
+        "scheduled_at": "2026-12-16T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "women-g-r2-08",
+        "stage": "women-groups",
+        "round": "第 2 轮",
+        "group": "women-g",
+        "slots": [
+          {
+            "team": "w-ah"
+          },
+          {
+            "team": "w-gs"
+          }
+        ],
+        "court": 8,
+        "scheduled_at": "2026-12-16T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "completed_date": "2026-12-16",
+        "official_result": {
+          "result_for": [
+            "w-ah",
+            "w-gs"
+          ],
+          "score": [
+            0,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "women-final-gs"
+            ],
+            "verified_at": "2026-12-16T22:32:00+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-ah-p1"
+              ],
+              [
+                "w-gs-p1"
+              ]
+            ]
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-ah-p2"
+              ],
+              [
+                "w-gs-p2"
+              ]
+            ]
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-ah-p3"
+              ],
+              [
+                "w-gs-p3"
+              ]
+            ]
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "w-ah-p2"
+              ],
+              [
+                "w-gs-p1"
+              ]
+            ]
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "w-ah-p1"
+              ],
+              [
+                "w-gs-p2"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "women-h-r2-09",
+        "stage": "women-groups",
+        "round": "第 2 轮",
+        "group": "women-h",
+        "slots": [
+          {
+            "team": "w-gd"
+          },
+          {
+            "team": "w-hlj2"
+          }
+        ],
+        "court": 13,
+        "scheduled_at": "2026-12-16T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme",
+            "women-final-gd"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "completed_date": "2026-12-16",
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-gd-p1"
+              ],
+              [
+                "w-hlj2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                2
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                4
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-gd-live",
+                "women-gd-card"
+              ],
+              "verified_at": "2026-12-16T22:32:00+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-gd-p2"
+              ],
+              [
+                "w-hlj2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                13,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-gd-live",
+                "women-gd-card"
+              ],
+              "verified_at": "2026-12-16T22:32:00+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-gd-p3"
+              ],
+              [
+                "w-hlj2-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                3
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-gd-live",
+                "women-gd-card"
+              ],
+              "verified_at": "2026-12-16T22:32:00+08:00"
+            }
+          }
+        ],
+        "official_result": {
+          "result_for": [
+            "w-gd",
+            "w-hlj2"
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "women-final-gd"
+            ],
+            "verified_at": "2026-12-16T22:32:00+08:00"
+          }
+        }
+      },
+      {
+        "id": "women-h-r2-10",
+        "stage": "women-groups",
+        "round": "第 2 轮",
+        "group": "women-h",
+        "slots": [
+          {
+            "team": "w-sx"
+          },
+          {
+            "team": "w-jx"
+          }
+        ],
+        "court": 10,
+        "scheduled_at": "2026-12-16T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "completed_date": "2026-12-16",
+        "official_result": {
+          "result_for": [
+            "w-sx",
+            "w-jx"
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "women-final-sx"
+            ],
+            "verified_at": "2026-12-16T22:32:00+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-sx-p1"
+              ],
+              [
+                "w-jx-p1"
+              ]
+            ]
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-sx-p2"
+              ],
+              [
+                "w-jx-p2"
+              ]
+            ]
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-sx-p3"
+              ],
+              [
+                "w-jx-p3"
+              ]
+            ]
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "w-sx-p1"
+              ],
+              [
+                "w-jx-p2"
+              ]
+            ]
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "w-sx-p2"
+              ],
+              [
+                "w-jx-p1"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "women-f-r2-12",
+        "stage": "women-groups",
+        "round": "第 2 轮",
+        "group": "women-f",
+        "slots": [
+          {
+            "team": "w-js2"
+          },
+          {
+            "team": "w-cq"
+          }
+        ],
+        "court": 12,
+        "scheduled_at": "2026-12-16T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T22:32:00+08:00"
+        },
+        "completed_date": "2026-12-16",
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-js2-p1"
+              ],
+              [
+                "w-cq-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-js-live",
+                "women-js-card"
+              ],
+              "verified_at": "2026-12-16T22:32:00+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-js2-p2"
+              ],
+              [
+                "w-cq-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                6,
+                11
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                12,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-js-live",
+                "women-js-card"
+              ],
+              "verified_at": "2026-12-16T22:32:00+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-js2-p3"
+              ],
+              [
+                "w-cq-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-js-live",
+                "women-js-card"
+              ],
+              "verified_at": "2026-12-16T22:32:00+08:00"
+            }
+          }
+        ],
+        "official_result": {
+          "result_for": [
+            "w-js2",
+            "w-cq"
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "women-final-js"
+            ],
+            "verified_at": "2026-12-16T22:32:00+08:00"
+          }
+        }
       }
     ]
   }
