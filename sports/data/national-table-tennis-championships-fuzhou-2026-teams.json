@@ -1,0 +1,1120 @@
+{
+  "schema_version": 1,
+  "kind": "team-bracket-v1",
+  "id": "national-table-tennis-championships-fuzhou-2026-teams",
+  "output": "docs/2026/12/national-table-tennis-championships-fuzhou-2026-teams/index.html",
+  "event_dates": {
+    "start": "2026-12-16",
+    "end": "2026-12-23"
+  },
+  "notices": [
+    "本页先覆盖男团首日小组赛 22 场，不代表全部团体赛。女团、后续轮次及晋级签位待核实后补入。",
+    "赛程表时间为北京时间「不晚于」时间，不是实际开球时间。男团小组赛按已核实的五盘单打、先赢三盘记录；未核实的赛果不填。",
+    "河南与甘肃的团体终场已由咪咕直播记分牌确认；只有温瑞博对任珏熹一盘已核实逐局比分。"
+  ],
+  "data": {
+    "schema_version": 1,
+    "event": {
+      "name": "2026 福州全国乒乓球锦标赛 · 团体",
+      "snapshot_at": "2026-12-16T19:02:00+08:00",
+      "timezone": "Asia/Shanghai",
+      "venue_timezone": "Asia/Shanghai"
+    },
+    "draws": [
+      {
+        "id": "men",
+        "name": "男团"
+      }
+    ],
+    "teams": [
+      {
+        "id": "sd",
+        "draw": "men",
+        "team": "CHN",
+        "name": "山东男队",
+        "players": []
+      },
+      {
+        "id": "gz",
+        "draw": "men",
+        "team": "CHN",
+        "name": "贵州男队",
+        "players": []
+      },
+      {
+        "id": "gd2",
+        "draw": "men",
+        "team": "CHN",
+        "name": "广东男二队",
+        "players": []
+      },
+      {
+        "id": "fj",
+        "draw": "men",
+        "team": "CHN",
+        "name": "福建杰沃男队",
+        "players": []
+      },
+      {
+        "id": "jx",
+        "draw": "men",
+        "team": "CHN",
+        "name": "江西银河男队",
+        "players": []
+      },
+      {
+        "id": "hlj2",
+        "draw": "men",
+        "team": "CHN",
+        "name": "黑龙江银河男二队",
+        "players": []
+      },
+      {
+        "id": "jl",
+        "draw": "men",
+        "team": "CHN",
+        "name": "吉林银河男队",
+        "players": []
+      },
+      {
+        "id": "cq",
+        "draw": "men",
+        "team": "CHN",
+        "name": "重庆男队",
+        "players": []
+      },
+      {
+        "id": "tj2",
+        "draw": "men",
+        "team": "CHN",
+        "name": "天津银河男二队",
+        "players": []
+      },
+      {
+        "id": "js",
+        "draw": "men",
+        "team": "CHN",
+        "name": "江苏李宁男队",
+        "players": []
+      },
+      {
+        "id": "sx",
+        "draw": "men",
+        "team": "CHN",
+        "name": "陕西男队",
+        "players": []
+      },
+      {
+        "id": "hai",
+        "draw": "men",
+        "team": "CHN",
+        "name": "海南男队",
+        "players": []
+      },
+      {
+        "id": "hub",
+        "draw": "men",
+        "team": "CHN",
+        "name": "湖北男队",
+        "players": []
+      },
+      {
+        "id": "gs",
+        "draw": "men",
+        "team": "CHN",
+        "name": "甘肃男队",
+        "players": [
+          {
+            "id": "gs-p1",
+            "name": "赛林威"
+          },
+          {
+            "id": "gs-p2",
+            "name": "刘夜泊"
+          },
+          {
+            "id": "gs-p3",
+            "name": "蔡伟"
+          }
+        ]
+      },
+      {
+        "id": "yn",
+        "draw": "men",
+        "team": "CHN",
+        "name": "云南银河男队",
+        "players": [
+          {
+            "id": "yn-p1",
+            "name": "严科政"
+          },
+          {
+            "id": "yn-p2",
+            "name": "周易扬"
+          },
+          {
+            "id": "yn-p3",
+            "name": "王中平"
+          }
+        ]
+      },
+      {
+        "id": "hen",
+        "draw": "men",
+        "team": "CHN",
+        "name": "河南男队",
+        "players": [
+          {
+            "id": "hen-p1",
+            "name": "牛冠凯"
+          },
+          {
+            "id": "hen-p2",
+            "name": "温瑞博"
+          },
+          {
+            "id": "hen-p3",
+            "name": "翟家乐"
+          }
+        ]
+      },
+      {
+        "id": "sc",
+        "draw": "men",
+        "team": "CHN",
+        "name": "四川丰谷男队",
+        "players": []
+      },
+      {
+        "id": "bj2",
+        "draw": "men",
+        "team": "CHN",
+        "name": "北京男二队",
+        "players": []
+      },
+      {
+        "id": "ah",
+        "draw": "men",
+        "team": "CHN",
+        "name": "安徽男队",
+        "players": [
+          {
+            "id": "ah-p1",
+            "name": "倪舜昱"
+          },
+          {
+            "id": "ah-p2",
+            "name": "任珏熹"
+          },
+          {
+            "id": "ah-p3",
+            "name": "晏祺沣"
+          }
+        ]
+      },
+      {
+        "id": "gx",
+        "draw": "men",
+        "team": "CHN",
+        "name": "广西李宁男队",
+        "players": []
+      },
+      {
+        "id": "hun",
+        "draw": "men",
+        "team": "CHN",
+        "name": "湖南衡钢男队",
+        "players": []
+      },
+      {
+        "id": "heb2",
+        "draw": "men",
+        "team": "CHN",
+        "name": "河北男二队",
+        "players": []
+      },
+      {
+        "id": "sh2",
+        "draw": "men",
+        "team": "CHN",
+        "name": "上海地产集团男二队",
+        "players": []
+      },
+      {
+        "id": "qh",
+        "draw": "men",
+        "team": "CHN",
+        "name": "青海米粒男队",
+        "players": []
+      },
+      {
+        "id": "sxi",
+        "draw": "men",
+        "team": "CHN",
+        "name": "山西男队",
+        "players": []
+      },
+      {
+        "id": "ln2",
+        "draw": "men",
+        "team": "CHN",
+        "name": "辽宁男二队",
+        "players": []
+      },
+      {
+        "id": "zj2",
+        "draw": "men",
+        "team": "CHN",
+        "name": "浙江Xuperman男二队",
+        "players": []
+      }
+    ],
+    "sources": [
+      {
+        "id": "organiser",
+        "label": "福州市体育局：赛事总日程",
+        "url": "https://tyj.fuzhou.gov.cn/zwgk/gzdt/202612/t20261211_5402761.htm",
+        "kind": "official",
+        "family": "fuzhou.gov.cn"
+      },
+      {
+        "id": "groups",
+        "label": "咪咕体育发布：团体小组赛抽签结果",
+        "url": "https://k.sina.com.cn/article_6320391439_178b9850f04001dr5a.html",
+        "kind": "official",
+        "family": "migu"
+      },
+      {
+        "id": "day1-programme",
+        "label": "中国体育发布：首日对阵及台号",
+        "url": "https://weibo.com/2/detail/5376686528135912",
+        "kind": "official",
+        "family": "zhibo.tv"
+      },
+      {
+        "id": "t2-scoreboard",
+        "label": "咪咕直播终场画面：河南对安徽（转载截图）",
+        "url": "https://wx1.sinaimg.cn/cmw960/005HTKLkly1ik2hjypo6lj31uo0u0k29.jpg",
+        "kind": "official",
+        "family": "migu"
+      },
+      {
+        "id": "t4-scoreboard",
+        "label": "咪咕直播终场画面：甘肃对云南银河（转载截图）",
+        "url": "https://wx1.sinaimg.cn/cmw960/005HTKLkly1ik2hjz19jej31uo0u07ep.jpg",
+        "kind": "official",
+        "family": "migu"
+      },
+      {
+        "id": "t2-rubber2",
+        "label": "咪咕直播记分牌：温瑞博对任珏熹（转载截图）",
+        "url": "https://wx1.sinaimg.cn/cmw960/005HTKLkly1ik2h2mw5cbj30r20f7dhu.jpg",
+        "kind": "official",
+        "family": "migu"
+      }
+    ],
+    "rules": {
+      "tt": {
+        "best_of": 5,
+        "points": 11,
+        "win_by": 2
+      }
+    },
+    "stages": [
+      {
+        "id": "men-groups",
+        "draw": "men",
+        "name": "男团小组赛",
+        "kind": "group",
+        "mode": "first_to_three",
+        "order": [
+          {
+            "name": "第 1 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          },
+          {
+            "name": "第 2 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          },
+          {
+            "name": "第 3 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          },
+          {
+            "name": "第 4 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          },
+          {
+            "name": "第 5 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "id": "men-a",
+        "stage": "men-groups",
+        "name": "A 组",
+        "teams": [
+          "sd",
+          "gz",
+          "gd2"
+        ]
+      },
+      {
+        "id": "men-b",
+        "stage": "men-groups",
+        "name": "B 组",
+        "teams": [
+          "fj",
+          "jx",
+          "hlj2"
+        ]
+      },
+      {
+        "id": "men-c",
+        "stage": "men-groups",
+        "name": "C 组",
+        "teams": [
+          "jl",
+          "cq",
+          "tj2"
+        ]
+      },
+      {
+        "id": "men-d",
+        "stage": "men-groups",
+        "name": "D 组",
+        "teams": [
+          "js",
+          "sx",
+          "hai"
+        ]
+      },
+      {
+        "id": "men-e",
+        "stage": "men-groups",
+        "name": "E 组",
+        "teams": [
+          "hub",
+          "gs",
+          "yn"
+        ]
+      },
+      {
+        "id": "men-f",
+        "stage": "men-groups",
+        "name": "F 组",
+        "teams": [
+          "hen",
+          "sc",
+          "bj2",
+          "ah"
+        ]
+      },
+      {
+        "id": "men-g",
+        "stage": "men-groups",
+        "name": "G 组",
+        "teams": [
+          "gx",
+          "hun",
+          "heb2",
+          "sh2"
+        ]
+      },
+      {
+        "id": "men-h",
+        "stage": "men-groups",
+        "name": "H 组",
+        "teams": [
+          "qh",
+          "sxi",
+          "ln2",
+          "zj2"
+        ]
+      }
+    ],
+    "ties": [
+      {
+        "id": "men-f-r1-01",
+        "stage": "men-groups",
+        "round": "第 1 轮",
+        "group": "men-f",
+        "slots": [
+          {
+            "team": "sc"
+          },
+          {
+            "team": "bj2"
+          }
+        ],
+        "court": 1,
+        "scheduled_at": "2026-12-16T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-f-r1-02",
+        "stage": "men-groups",
+        "round": "第 1 轮",
+        "group": "men-f",
+        "slots": [
+          {
+            "team": "hen"
+          },
+          {
+            "team": "ah"
+          }
+        ],
+        "court": 2,
+        "scheduled_at": "2026-12-16T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "hen",
+            "ah"
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "t2-scoreboard"
+            ],
+            "verified_at": "2026-12-16T19:02:00+08:00"
+          }
+        },
+        "completed_date": "2026-12-16",
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "hen-p1"
+              ],
+              [
+                "ah-p1"
+              ]
+            ]
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "hen-p2"
+              ],
+              [
+                "ah-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "t2-rubber2"
+              ],
+              "verified_at": "2026-12-16T19:02:00+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "hen-p3"
+              ],
+              [
+                "ah-p3"
+              ]
+            ]
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "hen-p2"
+              ],
+              [
+                "ah-p1"
+              ]
+            ]
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "hen-p1"
+              ],
+              [
+                "ah-p2"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "men-g-r1-03",
+        "stage": "men-groups",
+        "round": "第 1 轮",
+        "group": "men-g",
+        "slots": [
+          {
+            "team": "hun"
+          },
+          {
+            "team": "heb2"
+          }
+        ],
+        "court": 3,
+        "scheduled_at": "2026-12-16T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-e-r1-04",
+        "stage": "men-groups",
+        "round": "第 1 轮",
+        "group": "men-e",
+        "slots": [
+          {
+            "team": "gs"
+          },
+          {
+            "team": "yn"
+          }
+        ],
+        "court": 4,
+        "scheduled_at": "2026-12-16T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "gs",
+            "yn"
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "t4-scoreboard"
+            ],
+            "verified_at": "2026-12-16T19:02:00+08:00"
+          }
+        },
+        "completed_date": "2026-12-16",
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "gs-p1"
+              ],
+              [
+                "yn-p1"
+              ]
+            ]
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "gs-p2"
+              ],
+              [
+                "yn-p2"
+              ]
+            ]
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "gs-p3"
+              ],
+              [
+                "yn-p3"
+              ]
+            ]
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "gs-p2"
+              ],
+              [
+                "yn-p1"
+              ]
+            ]
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "gs-p1"
+              ],
+              [
+                "yn-p2"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "men-h-r1-05",
+        "stage": "men-groups",
+        "round": "第 1 轮",
+        "group": "men-h",
+        "slots": [
+          {
+            "team": "qh"
+          },
+          {
+            "team": "zj2"
+          }
+        ],
+        "court": 5,
+        "scheduled_at": "2026-12-16T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-h-r1-06",
+        "stage": "men-groups",
+        "round": "第 1 轮",
+        "group": "men-h",
+        "slots": [
+          {
+            "team": "sxi"
+          },
+          {
+            "team": "ln2"
+          }
+        ],
+        "court": 6,
+        "scheduled_at": "2026-12-16T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-g-r1-07",
+        "stage": "men-groups",
+        "round": "第 1 轮",
+        "group": "men-g",
+        "slots": [
+          {
+            "team": "gx"
+          },
+          {
+            "team": "sh2"
+          }
+        ],
+        "court": 7,
+        "scheduled_at": "2026-12-16T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-b-r1-08",
+        "stage": "men-groups",
+        "round": "第 1 轮",
+        "group": "men-b",
+        "slots": [
+          {
+            "team": "jx"
+          },
+          {
+            "team": "hlj2"
+          }
+        ],
+        "court": 8,
+        "scheduled_at": "2026-12-16T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-a-r1-09",
+        "stage": "men-groups",
+        "round": "第 1 轮",
+        "group": "men-a",
+        "slots": [
+          {
+            "team": "gz"
+          },
+          {
+            "team": "gd2"
+          }
+        ],
+        "court": 9,
+        "scheduled_at": "2026-12-16T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-d-r1-10",
+        "stage": "men-groups",
+        "round": "第 1 轮",
+        "group": "men-d",
+        "slots": [
+          {
+            "team": "sx"
+          },
+          {
+            "team": "hai"
+          }
+        ],
+        "court": 10,
+        "scheduled_at": "2026-12-16T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-c-r1-11",
+        "stage": "men-groups",
+        "round": "第 1 轮",
+        "group": "men-c",
+        "slots": [
+          {
+            "team": "cq"
+          },
+          {
+            "team": "tj2"
+          }
+        ],
+        "court": 11,
+        "scheduled_at": "2026-12-16T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-b-r2-01",
+        "stage": "men-groups",
+        "round": "第 2 轮",
+        "group": "men-b",
+        "slots": [
+          {
+            "team": "fj"
+          },
+          {
+            "team": "hlj2"
+          }
+        ],
+        "court": 1,
+        "scheduled_at": "2026-12-16T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-a-r2-02",
+        "stage": "men-groups",
+        "round": "第 2 轮",
+        "group": "men-a",
+        "slots": [
+          {
+            "team": "sd"
+          },
+          {
+            "team": "gd2"
+          }
+        ],
+        "court": 2,
+        "scheduled_at": "2026-12-16T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-c-r2-03",
+        "stage": "men-groups",
+        "round": "第 2 轮",
+        "group": "men-c",
+        "slots": [
+          {
+            "team": "jl"
+          },
+          {
+            "team": "tj2"
+          }
+        ],
+        "court": 3,
+        "scheduled_at": "2026-12-16T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-d-r2-04",
+        "stage": "men-groups",
+        "round": "第 2 轮",
+        "group": "men-d",
+        "slots": [
+          {
+            "team": "js"
+          },
+          {
+            "team": "hai"
+          }
+        ],
+        "court": 4,
+        "scheduled_at": "2026-12-16T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-e-r2-05",
+        "stage": "men-groups",
+        "round": "第 2 轮",
+        "group": "men-e",
+        "slots": [
+          {
+            "team": "hub"
+          },
+          {
+            "team": "yn"
+          }
+        ],
+        "court": 5,
+        "scheduled_at": "2026-12-16T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-f-r2-06",
+        "stage": "men-groups",
+        "round": "第 2 轮",
+        "group": "men-f",
+        "slots": [
+          {
+            "team": "hen"
+          },
+          {
+            "team": "bj2"
+          }
+        ],
+        "court": 6,
+        "scheduled_at": "2026-12-16T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-f-r2-07",
+        "stage": "men-groups",
+        "round": "第 2 轮",
+        "group": "men-f",
+        "slots": [
+          {
+            "team": "ah"
+          },
+          {
+            "team": "sc"
+          }
+        ],
+        "court": 7,
+        "scheduled_at": "2026-12-16T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-g-r2-08",
+        "stage": "men-groups",
+        "round": "第 2 轮",
+        "group": "men-g",
+        "slots": [
+          {
+            "team": "gx"
+          },
+          {
+            "team": "heb2"
+          }
+        ],
+        "court": 8,
+        "scheduled_at": "2026-12-16T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-g-r2-09",
+        "stage": "men-groups",
+        "round": "第 2 轮",
+        "group": "men-g",
+        "slots": [
+          {
+            "team": "sh2"
+          },
+          {
+            "team": "hun"
+          }
+        ],
+        "court": 9,
+        "scheduled_at": "2026-12-16T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-h-r2-10",
+        "stage": "men-groups",
+        "round": "第 2 轮",
+        "group": "men-h",
+        "slots": [
+          {
+            "team": "qh"
+          },
+          {
+            "team": "ln2"
+          }
+        ],
+        "court": 10,
+        "scheduled_at": "2026-12-16T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      },
+      {
+        "id": "men-h-r2-11",
+        "stage": "men-groups",
+        "round": "第 2 轮",
+        "group": "men-h",
+        "slots": [
+          {
+            "team": "zj2"
+          },
+          {
+            "team": "sxi"
+          }
+        ],
+        "court": 11,
+        "scheduled_at": "2026-12-16T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "day1-programme"
+          ],
+          "verified_at": "2026-12-16T19:02:00+08:00"
+        },
+        "blocker": "待核实终场比分。"
+      }
+    ]
+  }
+}
