@@ -10,13 +10,13 @@
   "notices": [
     "本页先覆盖男团首日小组赛 22 场，不代表全部团体赛。女团、后续轮次及晋级签位待核实后补入。",
     "赛程表时间为北京时间「不晚于」时间，不是实际开球时间。男团小组赛按已核实的五盘单打、先赢三盘记录；未核实的赛果不填。",
-    "河南与甘肃的团体终场已由咪咕直播记分牌确认；只有温瑞博对任珏熹一盘已核实逐局比分。"
+    "男团已核实 4 场终场：河南、甘肃由咪咕记分牌确认，陕西和广西由逐盘比分交叉核对。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 福州全国乒乓球锦标赛 · 团体",
-      "snapshot_at": "2026-12-16T19:02:00+08:00",
+      "snapshot_at": "2026-12-16T22:05:00+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -102,14 +102,40 @@
         "draw": "men",
         "team": "CHN",
         "name": "陕西男队",
-        "players": []
+        "players": [
+          {
+            "id": "sx-p1",
+            "name": "丁梦博"
+          },
+          {
+            "id": "sx-p2",
+            "name": "韩欣沅"
+          },
+          {
+            "id": "sx-p3",
+            "name": "黄东宇"
+          }
+        ]
       },
       {
         "id": "hai",
         "draw": "men",
         "team": "CHN",
         "name": "海南男队",
-        "players": []
+        "players": [
+          {
+            "id": "hai-p1",
+            "name": "马千程"
+          },
+          {
+            "id": "hai-p2",
+            "name": "肖尔翔"
+          },
+          {
+            "id": "hai-p3",
+            "name": "高梓桐"
+          }
+        ]
       },
       {
         "id": "hub",
@@ -217,7 +243,20 @@
         "draw": "men",
         "team": "CHN",
         "name": "广西李宁男队",
-        "players": []
+        "players": [
+          {
+            "id": "gx-p1",
+            "name": "何京林"
+          },
+          {
+            "id": "gx-p2",
+            "name": "谢昀熹"
+          },
+          {
+            "id": "gx-p3",
+            "name": "赵骢越"
+          }
+        ]
       },
       {
         "id": "hun",
@@ -238,7 +277,20 @@
         "draw": "men",
         "team": "CHN",
         "name": "上海地产集团男二队",
-        "players": []
+        "players": [
+          {
+            "id": "sh2-p1",
+            "name": "周锦泉"
+          },
+          {
+            "id": "sh2-p2",
+            "name": "伍毅菲"
+          },
+          {
+            "id": "sh2-p3",
+            "name": "赵钊彦"
+          }
+        ]
       },
       {
         "id": "qh",
@@ -311,6 +363,34 @@
         "url": "https://wx1.sinaimg.cn/cmw960/005HTKLkly1ik2h2mw5cbj30r20f7dhu.jpg",
         "kind": "official",
         "family": "migu"
+      },
+      {
+        "id": "day1-live-notes",
+        "label": "场边赛况记录：陕西对海南、广西对上海二队",
+        "url": "https://m.weibo.cn/2/detail/5376702454696652",
+        "kind": "independent",
+        "family": "weibo-courtside-monkey"
+      },
+      {
+        "id": "day1-sx-card",
+        "label": "逐盘赛果：陕西对海南",
+        "url": "https://weibo.com/2/detail/5376700797162237",
+        "kind": "independent",
+        "family": "weibo-courtside-strawberry"
+      },
+      {
+        "id": "day1-gx-card",
+        "label": "逐盘赛果：上海二队对广西",
+        "url": "https://weibo.com/2/detail/5376720628615253",
+        "kind": "independent",
+        "family": "weibo-courtside-strawberry"
+      },
+      {
+        "id": "day1-sx-xinhua",
+        "label": "新华社现场报道：陕西 3:0 海南",
+        "url": "https://m.itouchtv.cn/article/95db2b7018d85a1bb311f688666a0055",
+        "kind": "independent",
+        "family": "xinhua"
       }
     ],
     "rules": {
@@ -768,7 +848,120 @@
           ],
           "verified_at": "2026-12-16T19:02:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "completed_date": "2026-12-16",
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "gx-p1"
+              ],
+              [
+                "sh2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                3
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "day1-live-notes",
+                "day1-gx-card"
+              ],
+              "verified_at": "2026-12-16T22:05:00+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "gx-p2"
+              ],
+              [
+                "sh2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                12,
+                14
+              ],
+              [
+                10,
+                12
+              ],
+              [
+                13,
+                11
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                2
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "day1-live-notes",
+                "day1-gx-card"
+              ],
+              "verified_at": "2026-12-16T22:05:00+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "gx-p3"
+              ],
+              [
+                "sh2-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "day1-live-notes",
+                "day1-gx-card"
+              ],
+              "verified_at": "2026-12-16T22:05:00+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "men-b-r1-08",
@@ -837,7 +1030,120 @@
           ],
           "verified_at": "2026-12-16T19:02:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "completed_date": "2026-12-16",
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "sx-p1"
+              ],
+              [
+                "hai-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "day1-live-notes",
+                "day1-sx-card"
+              ],
+              "verified_at": "2026-12-16T22:05:00+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "sx-p2"
+              ],
+              [
+                "hai-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "day1-live-notes",
+                "day1-sx-card"
+              ],
+              "verified_at": "2026-12-16T22:05:00+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "sx-p3"
+              ],
+              [
+                "hai-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "day1-live-notes",
+                "day1-sx-card"
+              ],
+              "verified_at": "2026-12-16T22:05:00+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "men-c-r1-11",
