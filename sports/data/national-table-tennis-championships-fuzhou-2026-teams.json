@@ -8,17 +8,17 @@
     "end": "2026-12-23"
   },
   "notices": [
-    "本页覆盖首日男团、女团小组赛各 22 场。后续轮次及晋级签位待核实。",
+    "本页覆盖 12 月 16 日男团、女团小组赛各 22 场，及 12 月 17 日第三轮已核实的两场福建队对阵。第三轮其余对阵和晋级签位待核实。",
+    "福州市体育局总日程列第三轮为 12 月 17 日 09:00 场次；福建男队对江西银河、福建女队对吉林银河的单场开球时间和台号暂不填。",
     "赛程表时间为北京时间「不晚于」时间，不是实际开球时间。小组赛按五盘单打、先赢三盘记录；未核实的赛果不填。",
-    "男团已核实 4 场终场：河南、甘肃由咪咕记分牌确认，陕西和广西由逐盘比分交叉核对。",
-    "广东对黑龙江女二队原赛程列 9 号台，咪咕终场画面显示实际在 13 号台。",
-    "女团已核实 5 场终场，其中广东和江苏女二队的六盘逐局比分已交叉核对。"
+    "首日男团、女团各已核实 6 场终场；新增福建杰沃男队、河南男队和吉林银河女队的三场逐局比分。",
+    "广东对黑龙江女二队原赛程列 9 号台，咪咕终场画面显示实际在 13 号台。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 福州全国乒乓球锦标赛 · 团体",
-      "snapshot_at": "2026-12-16T22:32:00+08:00",
+      "snapshot_at": "2026-12-17T09:02:44+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -59,7 +59,20 @@
         "draw": "men",
         "team": "CHN",
         "name": "福建杰沃男队",
-        "players": []
+        "players": [
+          {
+            "id": "fj-p1",
+            "name": "马特"
+          },
+          {
+            "id": "fj-p2",
+            "name": "陈俊菘"
+          },
+          {
+            "id": "fj-p3",
+            "name": "郑培锋"
+          }
+        ]
       },
       {
         "id": "jx",
@@ -73,7 +86,20 @@
         "draw": "men",
         "team": "CHN",
         "name": "黑龙江银河男二队",
-        "players": []
+        "players": [
+          {
+            "id": "hlj2-p1",
+            "name": "孙炜程"
+          },
+          {
+            "id": "hlj2-p2",
+            "name": "商亿"
+          },
+          {
+            "id": "hlj2-p3",
+            "name": "王新睿"
+          }
+        ]
       },
       {
         "id": "jl",
@@ -207,6 +233,10 @@
           {
             "id": "hen-p3",
             "name": "翟家乐"
+          },
+          {
+            "id": "hen-p4",
+            "name": "于何一"
           }
         ]
       },
@@ -222,7 +252,20 @@
         "draw": "men",
         "team": "CHN",
         "name": "北京男二队",
-        "players": []
+        "players": [
+          {
+            "id": "bj2-p1",
+            "name": "顼铭浩"
+          },
+          {
+            "id": "bj2-p2",
+            "name": "崔梓俊"
+          },
+          {
+            "id": "bj2-p3",
+            "name": "胡少辰"
+          }
+        ]
       },
       {
         "id": "ah",
@@ -351,7 +394,20 @@
         "draw": "women",
         "team": "CHN",
         "name": "吉林银河女队",
-        "players": []
+        "players": [
+          {
+            "id": "w-jl-p1",
+            "name": "吴昱菲"
+          },
+          {
+            "id": "w-jl-p2",
+            "name": "刘雨辰"
+          },
+          {
+            "id": "w-jl-p3",
+            "name": "李函叙"
+          }
+        ]
       },
       {
         "id": "w-hai",
@@ -779,6 +835,62 @@
         "url": "https://wx3.sinaimg.cn/cmw960/005HTKLkly1ik308iaw8wj30pz0f740e.jpg",
         "kind": "official",
         "family": "migu"
+      },
+      {
+        "id": "southeast-day1",
+        "label": "东南网在场报道：福建男团首场、吉林女团赛果及第三轮对阵",
+        "url": "https://fjnews.fjsen.com/wap/2026-12/16/content_32300537.htm",
+        "kind": "independent",
+        "family": "fjsen"
+      },
+      {
+        "id": "fj-men-live",
+        "label": "场边逐盘记录：福建杰沃对黑龙江男二队",
+        "url": "https://weibo.com/2/detail/5376813473727352",
+        "kind": "independent",
+        "family": "weibo-courtside-monkey"
+      },
+      {
+        "id": "fj-men-card",
+        "label": "终场逐盘记录：福建杰沃对黑龙江男二队",
+        "url": "https://weibo.com/2/detail/5376833841529988",
+        "kind": "independent",
+        "family": "weibo-courtside-strawberry"
+      },
+      {
+        "id": "hen-men-live",
+        "label": "场边逐盘记录：河南对北京男二队",
+        "url": "https://weibo.com/2/detail/5376821253637358",
+        "kind": "independent",
+        "family": "weibo-courtside-monkey"
+      },
+      {
+        "id": "hen-men-card",
+        "label": "终场逐盘记录：北京男二队对河南",
+        "url": "https://weibo.com/2/detail/5376834432929177",
+        "kind": "independent",
+        "family": "weibo-courtside-strawberry"
+      },
+      {
+        "id": "jl-women-live",
+        "label": "场边逐盘记录：吉林银河女队对海南",
+        "url": "https://weibo.com/2/detail/5376733467379102",
+        "kind": "independent",
+        "family": "weibo-courtside-monkey"
+      },
+      {
+        "id": "jl-women-card",
+        "label": "终场逐盘记录：海南对吉林银河女队",
+        "url": "https://weibo.com/2/detail/5376760709383541",
+        "kind": "independent",
+        "family": "weibo-courtside-strawberry"
+      },
+      {
+        "id": "bj-2025-name",
+        "label": "北京市体育局：2025 年北京市青少年乒乓球锦标赛成绩册，核对顼铭浩姓名",
+        "url": "https://tyj.beijing.gov.cn/bjsports/ztzl/qsnty/cjgs/743790834/2025101709320422076.pdf#page=19",
+        "kind": "official",
+        "family": "tyj.beijing.gov.cn"
       }
     ],
     "rules": {
@@ -1694,7 +1806,108 @@
           ],
           "verified_at": "2026-12-16T19:02:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "completed_date": "2026-12-16",
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "fj-p1"
+              ],
+              [
+                "hlj2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                3
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "fj-men-live",
+                "fj-men-card"
+              ],
+              "verified_at": "2026-12-17T09:02:44+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "fj-p2"
+              ],
+              [
+                "hlj2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                12,
+                10
+              ],
+              [
+                12,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "fj-men-live",
+                "fj-men-card"
+              ],
+              "verified_at": "2026-12-17T09:02:44+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "fj-p3"
+              ],
+              [
+                "hlj2-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "fj-men-live",
+                "fj-men-card"
+              ],
+              "verified_at": "2026-12-17T09:02:44+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "men-a-r2-02",
@@ -1809,7 +2022,124 @@
           ],
           "verified_at": "2026-12-16T19:02:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "completed_date": "2026-12-16",
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "hen-p1"
+              ],
+              [
+                "bj2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                3,
+                11
+              ],
+              [
+                12,
+                10
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "hen-men-live",
+                "hen-men-card"
+              ],
+              "verified_at": "2026-12-17T09:02:44+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "hen-p2"
+              ],
+              [
+                "bj2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                10,
+                12
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "hen-men-live",
+                "hen-men-card"
+              ],
+              "verified_at": "2026-12-17T09:02:44+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "hen-p4"
+              ],
+              [
+                "bj2-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                3,
+                11
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                5,
+                11
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                2
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "hen-men-live",
+                "hen-men-card"
+              ],
+              "verified_at": "2026-12-17T09:02:44+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "men-f-r2-07",
@@ -2085,7 +2415,112 @@
           ],
           "verified_at": "2026-12-16T22:32:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "completed_date": "2026-12-16",
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-jl-p1"
+              ],
+              [
+                "w-hai-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                14,
+                12
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jl-women-live",
+                "jl-women-card"
+              ],
+              "verified_at": "2026-12-17T09:02:44+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-jl-p2"
+              ],
+              [
+                "w-hai-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                3
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jl-women-live",
+                "jl-women-card"
+              ],
+              "verified_at": "2026-12-17T09:02:44+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-jl-p3"
+              ],
+              [
+                "w-hai-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                7,
+                11
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "jl-women-live",
+                "jl-women-card"
+              ],
+              "verified_at": "2026-12-17T09:02:44+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "women-d-r1-08",
@@ -2889,6 +3324,36 @@
             "verified_at": "2026-12-16T22:32:00+08:00"
           }
         }
+      },
+      {
+        "id": "men-b-r3-fj-jx",
+        "stage": "men-groups",
+        "round": "第 3 轮",
+        "group": "men-b",
+        "slots": [
+          {
+            "team": "fj"
+          },
+          {
+            "team": "jx"
+          }
+        ],
+        "blocker": "已核实 12 月 17 日对阵，单场开球时间、台号和终场比分待核实。"
+      },
+      {
+        "id": "women-a-r3-w-fj-w-jl",
+        "stage": "women-groups",
+        "round": "第 3 轮",
+        "group": "women-a",
+        "slots": [
+          {
+            "team": "w-fj"
+          },
+          {
+            "team": "w-jl"
+          }
+        ],
+        "blocker": "已核实 12 月 17 日对阵，单场开球时间、台号和终场比分待核实。"
       }
     ]
   }
