@@ -8,17 +8,17 @@
     "end": "2026-12-23"
   },
   "notices": [
-    "本页覆盖 12 月 16 日男团、女团小组赛各 22 场，及 12 月 17 日第三轮已核实的两场福建队对阵。第三轮其余对阵和晋级签位待核实。",
-    "福州市体育局总日程列第三轮为 12 月 17 日 09:00 场次；福建男队对江西银河、福建女队对吉林银河的单场开球时间和台号暂不填。",
-    "赛程表时间为北京时间「不晚于」时间，不是实际开球时间。小组赛按五盘单打、先赢三盘记录；未核实的赛果不填。",
-    "首日男团、女团各已核实 6 场终场；新增福建杰沃男队、河南男队和吉林银河女队的三场逐局比分。",
+    "12 月 18 日男女团 16 场八分之一决赛均已与央视频赛事日程对照，优酷另列 10 场具名预约。09:00 为赛事场次，不代表逐盘实际开球时间；台号与出场阵容待核实。",
+    "12 月 18 日 17:00 为团体四分之一决赛场次。后续对阵及晋级关系待官方资料确认，暂不填入。",
+    "小组赛覆盖首日男团、女团各 22 场，及第三轮福建男女两场对阵和河南男队 3:1 四川丰谷。河南场的逐局得分待核实，其余小组对阵和赛果不完整。",
+    "首日赛程所列时间为北京时间「不晚于」，不是实际开球时间。团体赛五盘单打，先赢三盘结束。",
     "广东对黑龙江女二队原赛程列 9 号台，咪咕终场画面显示实际在 13 号台。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 福州全国乒乓球锦标赛 · 团体",
-      "snapshot_at": "2026-12-17T09:02:44+08:00",
+      "snapshot_at": "2026-12-18T07:03:30+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -245,7 +245,20 @@
         "draw": "men",
         "team": "CHN",
         "name": "四川丰谷男队",
-        "players": []
+        "players": [
+          {
+            "id": "sc-p1",
+            "name": "牛泽乾"
+          },
+          {
+            "id": "sc-p2",
+            "name": "蔡顺航"
+          },
+          {
+            "id": "sc-p3",
+            "name": "康有德"
+          }
+        ]
       },
       {
         "id": "bj2",
@@ -700,6 +713,111 @@
             "name": "阳春子"
           }
         ]
+      },
+      {
+        "id": "bj",
+        "draw": "men",
+        "team": "CHN",
+        "name": "北京男一队",
+        "players": []
+      },
+      {
+        "id": "ln",
+        "draw": "men",
+        "team": "CHN",
+        "name": "辽宁男一队",
+        "players": []
+      },
+      {
+        "id": "zj",
+        "draw": "men",
+        "team": "CHN",
+        "name": "浙江Xuperman男一队",
+        "players": []
+      },
+      {
+        "id": "hlj",
+        "draw": "men",
+        "team": "CHN",
+        "name": "黑龙江银河男一队",
+        "players": []
+      },
+      {
+        "id": "gd",
+        "draw": "men",
+        "team": "CHN",
+        "name": "广东男一队",
+        "players": []
+      },
+      {
+        "id": "heb",
+        "draw": "men",
+        "team": "CHN",
+        "name": "河北男一队",
+        "players": []
+      },
+      {
+        "id": "tj",
+        "draw": "men",
+        "team": "CHN",
+        "name": "天津银河男一队",
+        "players": []
+      },
+      {
+        "id": "sh",
+        "draw": "men",
+        "team": "CHN",
+        "name": "上海地产集团男一队",
+        "players": []
+      },
+      {
+        "id": "w-sd",
+        "draw": "women",
+        "team": "CHN",
+        "name": "山东女一队",
+        "players": []
+      },
+      {
+        "id": "w-hun",
+        "draw": "women",
+        "team": "CHN",
+        "name": "湖南衡钢女一队",
+        "players": []
+      },
+      {
+        "id": "w-hlj",
+        "draw": "women",
+        "team": "CHN",
+        "name": "黑龙江银河女一队",
+        "players": []
+      },
+      {
+        "id": "w-sh",
+        "draw": "women",
+        "team": "CHN",
+        "name": "上海中心女一队",
+        "players": []
+      },
+      {
+        "id": "w-js",
+        "draw": "women",
+        "team": "CHN",
+        "name": "江苏李宁女一队",
+        "players": []
+      },
+      {
+        "id": "w-ln",
+        "draw": "women",
+        "team": "CHN",
+        "name": "辽宁女一队",
+        "players": []
+      },
+      {
+        "id": "w-heb",
+        "draw": "women",
+        "team": "CHN",
+        "name": "河北女一队",
+        "players": []
       }
     ],
     "sources": [
@@ -891,6 +1009,27 @@
         "url": "https://tyj.beijing.gov.cn/bjsports/ztzl/qsnty/cjgs/743790834/2025101709320422076.pdf#page=19",
         "kind": "official",
         "family": "tyj.beijing.gov.cn"
+      },
+      {
+        "id": "yangshipin-r16",
+        "label": "央视频：男女团全部 16 场八分之一决赛及河南对四川终场",
+        "url": "https://m.yangshipin.cn/static/match/schedule_center.html?matchid=ITTFWTTTC2026&subtabid=71juqifwey&tabid=blcs1k0gp7",
+        "kind": "official",
+        "family": "yangshipin"
+      },
+      {
+        "id": "youku-r16",
+        "label": "优酷体育：10 场具名八分之一决赛直播预约",
+        "url": "https://www.youku.com/ku/tiyu?id=8193372",
+        "kind": "official",
+        "family": "youku"
+      },
+      {
+        "id": "r16-draw-order",
+        "label": "团体淘汰赛签表转录：队伍全称与签区顺序",
+        "url": "https://www.sina.cn/news/detail/5377173173044964.html",
+        "kind": "independent",
+        "family": "weibo-courtside-monkey"
       }
     ],
     "rules": {
@@ -940,6 +1079,74 @@
         "draw": "women",
         "name": "女团小组赛",
         "kind": "group",
+        "mode": "first_to_three",
+        "order": [
+          {
+            "name": "第 1 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          },
+          {
+            "name": "第 2 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          },
+          {
+            "name": "第 3 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          },
+          {
+            "name": "第 4 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          },
+          {
+            "name": "第 5 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          }
+        ]
+      },
+      {
+        "id": "men-knockout",
+        "draw": "men",
+        "name": "男团淘汰赛",
+        "kind": "knockout",
+        "mode": "first_to_three",
+        "order": [
+          {
+            "name": "第 1 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          },
+          {
+            "name": "第 2 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          },
+          {
+            "name": "第 3 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          },
+          {
+            "name": "第 4 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          },
+          {
+            "name": "第 5 盘单打",
+            "kind": "singles",
+            "rule": "tt"
+          }
+        ]
+      },
+      {
+        "id": "women-knockout",
+        "draw": "women",
+        "name": "女团淘汰赛",
+        "kind": "knockout",
         "mode": "first_to_three",
         "order": [
           {
@@ -3354,6 +3561,867 @@
           }
         ],
         "blocker": "已核实 12 月 17 日对阵，单场开球时间、台号和终场比分待核实。"
+      },
+      {
+        "id": "men-f-r3-hen-sc",
+        "stage": "men-groups",
+        "round": "第 3 轮",
+        "group": "men-f",
+        "slots": [
+          {
+            "team": "hen"
+          },
+          {
+            "team": "sc"
+          }
+        ],
+        "official_result": {
+          "result_for": [
+            "hen",
+            "sc"
+          ],
+          "score": [
+            3,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "yangshipin-r16"
+            ],
+            "verified_at": "2026-12-18T07:03:30+08:00"
+          }
+        },
+        "completed_date": "2026-12-17",
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "hen-p1"
+              ],
+              [
+                "sc-p1"
+              ]
+            ]
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "hen-p2"
+              ],
+              [
+                "sc-p2"
+              ]
+            ]
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "hen-p3"
+              ],
+              [
+                "sc-p3"
+              ]
+            ]
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "hen-p2"
+              ],
+              [
+                "sc-p1"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "men-r16-01",
+        "stage": "men-knockout",
+        "round": "1/8 决赛",
+        "slots": [
+          {
+            "qualified": "men-knockout-bj"
+          },
+          {
+            "qualified": "men-knockout-gx"
+          }
+        ],
+        "scheduled_at": "2026-12-18T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-r16-02",
+        "stage": "men-knockout",
+        "round": "1/8 决赛",
+        "slots": [
+          {
+            "qualified": "men-knockout-jl"
+          },
+          {
+            "qualified": "men-knockout-ln"
+          }
+        ],
+        "scheduled_at": "2026-12-18T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-r16-03",
+        "stage": "men-knockout",
+        "round": "1/8 决赛",
+        "slots": [
+          {
+            "qualified": "men-knockout-zj"
+          },
+          {
+            "qualified": "men-knockout-js"
+          }
+        ],
+        "scheduled_at": "2026-12-18T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-r16-04",
+        "stage": "men-knockout",
+        "round": "1/8 决赛",
+        "slots": [
+          {
+            "qualified": "men-knockout-hen"
+          },
+          {
+            "qualified": "men-knockout-hlj"
+          }
+        ],
+        "scheduled_at": "2026-12-18T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-r16-05",
+        "stage": "men-knockout",
+        "round": "1/8 决赛",
+        "slots": [
+          {
+            "qualified": "men-knockout-gd"
+          },
+          {
+            "qualified": "men-knockout-sd"
+          }
+        ],
+        "scheduled_at": "2026-12-18T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-r16-06",
+        "stage": "men-knockout",
+        "round": "1/8 决赛",
+        "slots": [
+          {
+            "qualified": "men-knockout-fj"
+          },
+          {
+            "qualified": "men-knockout-heb"
+          }
+        ],
+        "scheduled_at": "2026-12-18T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-r16-07",
+        "stage": "men-knockout",
+        "round": "1/8 决赛",
+        "slots": [
+          {
+            "qualified": "men-knockout-tj"
+          },
+          {
+            "qualified": "men-knockout-qh"
+          }
+        ],
+        "scheduled_at": "2026-12-18T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-r16-08",
+        "stage": "men-knockout",
+        "round": "1/8 决赛",
+        "slots": [
+          {
+            "qualified": "men-knockout-gs"
+          },
+          {
+            "qualified": "men-knockout-sh"
+          }
+        ],
+        "scheduled_at": "2026-12-18T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-r16-01",
+        "stage": "women-knockout",
+        "round": "1/8 决赛",
+        "slots": [
+          {
+            "qualified": "women-knockout-w-sd"
+          },
+          {
+            "qualified": "women-knockout-w-sd2"
+          }
+        ],
+        "scheduled_at": "2026-12-18T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-r16-02",
+        "stage": "women-knockout",
+        "round": "1/8 决赛",
+        "slots": [
+          {
+            "qualified": "women-knockout-w-gs"
+          },
+          {
+            "qualified": "women-knockout-w-fj"
+          }
+        ],
+        "scheduled_at": "2026-12-18T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-r16-03",
+        "stage": "women-knockout",
+        "round": "1/8 决赛",
+        "slots": [
+          {
+            "qualified": "women-knockout-w-hun"
+          },
+          {
+            "qualified": "women-knockout-w-hub"
+          }
+        ],
+        "scheduled_at": "2026-12-18T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-r16-04",
+        "stage": "women-knockout",
+        "round": "1/8 决赛",
+        "slots": [
+          {
+            "qualified": "women-knockout-w-gd"
+          },
+          {
+            "qualified": "women-knockout-w-hlj"
+          }
+        ],
+        "scheduled_at": "2026-12-18T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-r16-05",
+        "stage": "women-knockout",
+        "round": "1/8 决赛",
+        "slots": [
+          {
+            "qualified": "women-knockout-w-sh"
+          },
+          {
+            "qualified": "women-knockout-w-sxi"
+          }
+        ],
+        "scheduled_at": "2026-12-18T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-r16-06",
+        "stage": "women-knockout",
+        "round": "1/8 决赛",
+        "slots": [
+          {
+            "qualified": "women-knockout-w-tj"
+          },
+          {
+            "qualified": "women-knockout-w-js"
+          }
+        ],
+        "scheduled_at": "2026-12-18T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-r16-07",
+        "stage": "women-knockout",
+        "round": "1/8 决赛",
+        "slots": [
+          {
+            "qualified": "women-knockout-w-ln"
+          },
+          {
+            "qualified": "women-knockout-w-sc"
+          }
+        ],
+        "scheduled_at": "2026-12-18T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-r16-08",
+        "stage": "women-knockout",
+        "round": "1/8 决赛",
+        "slots": [
+          {
+            "qualified": "women-knockout-w-hen"
+          },
+          {
+            "qualified": "women-knockout-w-heb"
+          }
+        ],
+        "scheduled_at": "2026-12-18T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      }
+    ],
+    "qualifications": [
+      {
+        "id": "men-knockout-bj",
+        "stage": "men-knockout",
+        "team": "bj",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-knockout-gx",
+        "stage": "men-knockout",
+        "team": "gx",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-knockout-jl",
+        "stage": "men-knockout",
+        "team": "jl",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-knockout-ln",
+        "stage": "men-knockout",
+        "team": "ln",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-knockout-zj",
+        "stage": "men-knockout",
+        "team": "zj",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-knockout-js",
+        "stage": "men-knockout",
+        "team": "js",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-knockout-hen",
+        "stage": "men-knockout",
+        "team": "hen",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-knockout-hlj",
+        "stage": "men-knockout",
+        "team": "hlj",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-knockout-gd",
+        "stage": "men-knockout",
+        "team": "gd",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-knockout-sd",
+        "stage": "men-knockout",
+        "team": "sd",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-knockout-fj",
+        "stage": "men-knockout",
+        "team": "fj",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-knockout-heb",
+        "stage": "men-knockout",
+        "team": "heb",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-knockout-tj",
+        "stage": "men-knockout",
+        "team": "tj",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-knockout-qh",
+        "stage": "men-knockout",
+        "team": "qh",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-knockout-gs",
+        "stage": "men-knockout",
+        "team": "gs",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "men-knockout-sh",
+        "stage": "men-knockout",
+        "team": "sh",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-knockout-w-sd",
+        "stage": "women-knockout",
+        "team": "w-sd",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-knockout-w-sd2",
+        "stage": "women-knockout",
+        "team": "w-sd2",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-knockout-w-gs",
+        "stage": "women-knockout",
+        "team": "w-gs",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-knockout-w-fj",
+        "stage": "women-knockout",
+        "team": "w-fj",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-knockout-w-hun",
+        "stage": "women-knockout",
+        "team": "w-hun",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-knockout-w-hub",
+        "stage": "women-knockout",
+        "team": "w-hub",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-knockout-w-gd",
+        "stage": "women-knockout",
+        "team": "w-gd",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-knockout-w-hlj",
+        "stage": "women-knockout",
+        "team": "w-hlj",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-knockout-w-sh",
+        "stage": "women-knockout",
+        "team": "w-sh",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-knockout-w-sxi",
+        "stage": "women-knockout",
+        "team": "w-sxi",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-knockout-w-tj",
+        "stage": "women-knockout",
+        "team": "w-tj",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-knockout-w-js",
+        "stage": "women-knockout",
+        "team": "w-js",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "youku-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-knockout-w-ln",
+        "stage": "women-knockout",
+        "team": "w-ln",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-knockout-w-sc",
+        "stage": "women-knockout",
+        "team": "w-sc",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-knockout-w-hen",
+        "stage": "women-knockout",
+        "team": "w-hen",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
+      },
+      {
+        "id": "women-knockout-w-heb",
+        "stage": "women-knockout",
+        "team": "w-heb",
+        "label": "八分之一决赛公布签位",
+        "verification": {
+          "source_ids": [
+            "yangshipin-r16",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T07:03:30+08:00"
+        }
       }
     ]
   }
