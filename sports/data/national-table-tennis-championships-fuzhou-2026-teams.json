@@ -21,7 +21,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 福州全国乒乓球锦标赛 · 团体",
-      "snapshot_at": "2026-12-18T14:01:49+08:00",
+      "snapshot_at": "2026-12-18T17:02:00+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -526,7 +526,20 @@
         "draw": "women",
         "team": "CHN",
         "name": "湖北女队",
-        "players": []
+        "players": [
+          {
+            "id": "w-hub-p1",
+            "name": "范姝涵"
+          },
+          {
+            "id": "w-hub-p2",
+            "name": "李益惠"
+          },
+          {
+            "id": "w-hub-p3",
+            "name": "王晓楠"
+          }
+        ]
       },
       {
         "id": "w-zj",
@@ -1062,7 +1075,7 @@
       },
       {
         "id": "yangshipin-qf",
-        "label": "央视频：12 月 18 日 17:00 男女团四分之一决赛具名排期",
+        "label": "央视频：12 月 18 日 17:00 男女团四分之一决赛具名排期及首三盘对阵",
         "url": "https://m.yangshipin.cn/static/match/schedule_center.html?matchid=ITTFWTTTC2026&subtabid=71juqifwey&tabid=blcs1k0gp7",
         "kind": "official",
         "family": "yangshipin"
@@ -4325,7 +4338,8 @@
             "r16-draw-order"
           ],
           "verified_at": "2026-12-18T12:32:29+08:00"
-        }
+        },
+        "blocker": "本轮终场比分待核实。"
       },
       {
         "id": "men-qf-02",
@@ -4346,7 +4360,8 @@
             "r16-draw-order"
           ],
           "verified_at": "2026-12-18T12:32:29+08:00"
-        }
+        },
+        "blocker": "本轮终场比分待核实。"
       },
       {
         "id": "men-qf-03",
@@ -4367,7 +4382,8 @@
             "r16-draw-order"
           ],
           "verified_at": "2026-12-18T12:32:29+08:00"
-        }
+        },
+        "blocker": "本轮终场比分待核实。"
       },
       {
         "id": "men-qf-04",
@@ -4388,7 +4404,43 @@
             "r16-draw-order"
           ],
           "verified_at": "2026-12-18T12:32:29+08:00"
-        }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "qh-p2"
+              ],
+              [
+                "gs-p1"
+              ]
+            ]
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "qh-p1"
+              ],
+              [
+                "gs-p2"
+              ]
+            ]
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "qh-p3"
+              ],
+              [
+                "gs-p3"
+              ]
+            ]
+          }
+        ],
+        "blocker": "本轮终场比分待核实。"
       },
       {
         "id": "women-qf-01",
@@ -4409,7 +4461,8 @@
             "r16-draw-order"
           ],
           "verified_at": "2026-12-18T12:32:29+08:00"
-        }
+        },
+        "blocker": "本轮终场比分待核实。"
       },
       {
         "id": "women-qf-02",
@@ -4417,10 +4470,10 @@
         "round": "1/4 决赛",
         "slots": [
           {
-            "winner": "women-r16-04"
+            "winner": "women-r16-03"
           },
           {
-            "winner": "women-r16-03"
+            "winner": "women-r16-04"
           }
         ],
         "scheduled_at": "2026-12-18T17:00:00+08:00",
@@ -4430,7 +4483,43 @@
             "r16-draw-order"
           ],
           "verified_at": "2026-12-18T12:32:29+08:00"
-        }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-hub-p1"
+              ],
+              [
+                "w-gd-p2"
+              ]
+            ]
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-hub-p2"
+              ],
+              [
+                "w-gd-p1"
+              ]
+            ]
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-hub-p3"
+              ],
+              [
+                "w-gd-p3"
+              ]
+            ]
+          }
+        ],
+        "blocker": "本轮终场比分待核实。"
       },
       {
         "id": "women-qf-03",
@@ -4451,7 +4540,8 @@
             "r16-draw-order"
           ],
           "verified_at": "2026-12-18T12:32:29+08:00"
-        }
+        },
+        "blocker": "本轮终场比分待核实。"
       },
       {
         "id": "women-qf-04",
@@ -4472,7 +4562,8 @@
             "r16-draw-order"
           ],
           "verified_at": "2026-12-18T12:32:29+08:00"
-        }
+        },
+        "blocker": "本轮终场比分待核实。"
       }
     ],
     "qualifications": [
