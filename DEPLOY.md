@@ -1,6 +1,8 @@
 # 赛事页发布
 
-GitHub Actions 从 `main` 读取 `sports/data/`，运行测试，生成独立 HTML 和赛事索引，再把整个 `docs/` 部署到现有 GitHub Pages。赛事页使用原来的 URL，仓库根首页仍由 `docs/index.html` 提供。
+GitHub Actions 从 `main` 读取 `sports/data/`，运行测试，生成独立 HTML 和赛事索引，再把整个 `docs/` 部署到现有 GitHub Pages。赛事详情页和仓库根首页地址不变。
+
+赛事索引固定在 [赛事签表](https://czyhandsome.github.io/html-share/sports/)。发布后检查该地址和[旧入口](https://czyhandsome.github.io/html-share/2026/11/20261104-1042-sports-brackets/index.html)，旧入口应自动跳转到新地址。GitHub Pages 使用静态 HTML 跳转，不是 HTTP 301。
 
 Pages 的发布源应设为 **GitHub Actions**。工作流 `Validate tournaments and publish Pages` 先运行 `build`，成功后由 `deploy` 发布。PR 只验证，只有 `main` 能部署。
 

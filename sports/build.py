@@ -20,7 +20,8 @@ from sports.core.team_bracket import compile_team_record
 from sports.core.teams import validate_entry_teams
 from sports.legacy import KINDS, render_record
 
-INDEX = 'docs/2026/11/20261104-1042-sports-brackets/index.html'
+INDEX = 'docs/sports/index.html'
+OLD_INDEX = 'docs/2026/11/20261104-1042-sports-brackets/index.html'
 
 
 def parse_event_dates(record):
@@ -95,7 +96,7 @@ def output_path(root, value):
     target = (root / value).resolve()
     docs = root / 'docs'
     if (not target.is_relative_to(docs) or target.suffix != '.html'
-            or target in {root / INDEX, docs / 'index.html'}):
+            or target in {root / INDEX, root / OLD_INDEX, docs / 'index.html'}):
         raise ValueError('unsafe output')
     return target
 
@@ -117,6 +118,22 @@ def redirect_page(url):
             f'<link rel="canonical" href="{html.escape(url.split("#", 1)[0], quote=True)}">'
             '<title>赛事签表已合并</title>'
             f'<p>本页已合并。<a href="{safe}">打开合并后的签表</a></p></html>\n')
+
+
+def catalog_redirect(index, old_index):
+    # GitHub Pages serves directory indexes; file: URLs need the filename.
+    directory = relpath(index.parent, old_index.parent) + '/'
+    return f'''<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>赛事签表已迁移</title>
+<link rel="canonical" href="{directory}">
+<script>if (location.protocol === 'file:') location.replace('{directory}index.html');</script>
+<meta http-equiv="refresh" content="0; url={directory}">
+<p>赛事签表已迁移。<a href="{directory}">前往赛事签表</a></p>
+</html>
+'''
 
 
 def build(check=False, root=ROOT):
@@ -156,7 +173,7 @@ def build(check=False, root=ROOT):
             elif record['kind'] in KINDS:
                 if group or old_paths:
                     raise ValueError('page_series and redirects require a bracket')
-                page = render_record(record, root)
+                page = render_record(record, root, index)
             else:
                 raise ValueError('unknown adapter')
             if group:
@@ -198,6 +215,7 @@ def build(check=False, root=ROOT):
             raise ValueError(f'{target.relative_to(root)}: invalid return link {backlink}')
     template = (root / 'sports/templates/index.html').read_text(encoding='utf-8')
     pending[index] = render_catalog(template, links, index.parent)
+    pending[root / OLD_INDEX] = catalog_redirect(index, root / OLD_INDEX)
     # Compile every record and validate navigation before touching the output files.
     for target, page in pending.items():
         if check:

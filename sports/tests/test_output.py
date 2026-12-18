@@ -51,7 +51,7 @@ class OutputTests(unittest.TestCase):
   class Links(HTMLParser):
    def handle_starttag(self,tag,attrs):
     if tag=='a':self.targets.append(dict(attrs)['href'])
-  index=ROOT.parent.parent/'docs/2026/11/20261104-1042-sports-brackets/index.html'
+  index=ROOT.parent.parent/'docs/sports/index.html'
   p=Links();p.targets=[];p.feed(index.read_text())
   self.assertTrue(p.targets)
   for target in p.targets:self.assertTrue((index.parent/target).is_file())
@@ -80,7 +80,8 @@ class OutputTests(unittest.TestCase):
     (root/'sports/data'/f'{ident}.json').write_text(json.dumps(example), encoding='utf-8')
    build(root=root)
    index = (root/INDEX).read_text(encoding='utf-8')
-   links = [f'../../../{page}/index.html' for page in ('example', '1999/later', '2099/earlier', '2099/undated')]
+   self.assertTrue((root/'docs/sports/index.html').is_file())
+   links = [f'../{page}/index.html' for page in ('example', '1999/later', '2099/earlier', '2099/undated')]
    positions = [index.index(f'href="{link}"') for link in links]
    self.assertEqual(positions, sorted(positions))
    self.assertIn('<time datetime="2026-11-10">2026年11月10日</time>–<time datetime="2026-11-15">11月15日</time>', index)
@@ -116,6 +117,8 @@ class OutputTests(unittest.TestCase):
    for key, draw, error in [
       ('docs/old-doubles/index.html', 'absent', 'target a draw'),
       ('docs/../outside.html', 'main', 'unsafe output'),
+      ('docs/sports/index.html', 'main', 'unsafe output'),
+      ('docs/2026/11/20261104-1042-sports-brackets/index.html', 'main', 'unsafe output'),
       ('docs/singles/index.html', 'main', 'duplicate output'),
    ]:
     with self.subTest(key=key, draw=draw):

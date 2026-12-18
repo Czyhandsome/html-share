@@ -4,6 +4,7 @@ No JavaScript is evaluated by the builder. JSON values become script-safe litera
 HTML text nodes are escaped separately. Templates keep original CSS/interaction code.
 """
 from pathlib import Path
+from posixpath import relpath
 import html
 import json
 import re
@@ -85,11 +86,13 @@ def validate_record(record, root):
         raise ValueError('Unknown history game-winner record')
 
 
-def render_record(record, root: Path) -> str:
+def render_record(record, root: Path, index: Path) -> str:
     """Validate and render only. Caller owns writing the approved docs output."""
     root = Path(root)
     validate_record(record, root)
     template = _path(root, record['template'], 'sports/templates').read_text(encoding='utf-8')
+    back_link = relpath(index, (root / record['output']).parent)
+    template = template.replace('{{back_link}}', html.escape(back_link, quote=True))
     def replace(match):
         mode, key = match.groups()
         value = record['data' if mode == 'js' else 'content'][key]

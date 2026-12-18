@@ -7,7 +7,8 @@ const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 
 const root = path.resolve(__dirname, '../..');
-const indexPath = 'docs/2026/11/20261104-1042-sports-brackets/index.html';
+const indexPath = 'docs/sports/index.html';
+const oldIndexPath = 'docs/2026/11/20261104-1042-sports-brackets/index.html';
 const index = pathToFileURL(path.join(root, indexPath)).href;
 
 async function checkBoardGeometry(scope) {
@@ -531,6 +532,31 @@ async function checkIstanbulNavigation(page, links) {
     }
 }
 
+async function checkPublishedCatalog(browser) {
+    // Serve the built files under a project prefix, without a network dependency.
+    const base = 'https://example.test/html-share/';
+    const catalog = base + 'sports/';
+    const old = base + path.relative('docs', oldIndexPath);
+    const page = await browser.newPage();
+    await page.route('**/*', route => {
+        const url = route.request().url();
+        if (url === old || url === new URL('.', old).href) {
+            return route.fulfill({path: path.join(root, oldIndexPath)});
+        }
+        if (url === catalog || url === catalog + 'index.html') {
+            return route.fulfill({path: path.join(root, indexPath)});
+        }
+        return route.abort();
+    });
+    for (const entry of [old, new URL('.', old).href, catalog + 'index.html', catalog]) {
+        await page.goto(entry);
+        await page.waitForURL(catalog);
+        assert.equal(await page.title(), '赛事签表');
+        assert.ok(await page.getByRole('link').count() > 0);
+    }
+    await page.close();
+}
+
 async function checkCatalogYears(browser, scratch) {
     const catalog = path.join(scratch, 'catalog');
     fs.mkdirSync(path.join(catalog, 'sports/data'), {recursive: true});
@@ -574,12 +600,17 @@ async function main() {
     const browser = await chromium.launch({headless: true, executablePath: process.env.CHROMIUM_PATH || undefined});
     const scratch = fs.mkdtempSync(path.join(os.tmpdir(), 'sports-browser-'));
     try {
+        await checkPublishedCatalog(browser);
         await checkCatalogYears(browser, scratch);
         const desktopViewport = {width: 1280, height: 900};
         const page = await browser.newPage({viewport: desktopViewport});
         await page.context().setOffline(true);
         const errors = [];
         page.on('pageerror', error => errors.push(error.message));
+        const oldIndex = pathToFileURL(path.join(root, oldIndexPath)).href;
+        await page.goto(oldIndex);
+        await page.waitForURL(index);
+        assert.equal(await page.title(), '赛事签表');
         await page.goto(index);
         const links = await page.locator('main li a').evaluateAll(anchors => anchors.map(anchor => anchor.href));
         assert.ok(links.length >= 7, 'the tournament index is incomplete');
@@ -606,8 +637,9 @@ async function main() {
             }
             const backLink = page.getByRole('link', {name: '返回赛事', exact: false});
             const back = await backLink.evaluate(anchor => anchor.href);
+            assert.equal(back, index, 'direct return link from ' + link);
             await backLink.click();
-            assert.equal(page.url(), connected || (!hasBracket && !hasTeamBracket) ? index : back);
+            assert.equal(page.url(), index);
         }
         await page.setViewportSize({width: 390, height: 844});
         await checkIstanbulNavigation(page, links);

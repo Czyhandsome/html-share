@@ -4,6 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-{{script_hash}}'; base-uri 'none'">
 <title>赛事签表</title>
+<link rel="canonical" href="./">
 <style>
 body{margin:0;padding:40px 22px;color:#162a29;background:#f0f1e9;font:16px/1.65 system-ui,sans-serif}
 main{max-width:640px;margin:auto}h1{margin:0;font-size:clamp(30px,7vw,44px)}p{color:#4c5c58}
@@ -24,6 +25,10 @@ a:hover,a:focus-visible{border-color:#0e5547;text-decoration:underline}
 {{events}}
 </main>
 <script>
+// Keep explicit file links usable offline, but show the directory URL on Pages.
+if (/^https?:$/.test(location.protocol) && location.pathname.endsWith('/index.html')) {
+    history.replaceState(null, '', './' + location.search + location.hash);
+}
 const currentYear = new Date().getFullYear();
 let nearest;
 let distance = Infinity;
