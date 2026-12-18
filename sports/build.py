@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Build the tournament HTML and catalog from the repository's records."""
 import argparse
+import base64
 from datetime import date
+import hashlib
 import html
 from pathlib import Path
 import re
@@ -61,6 +63,30 @@ def catalog_item(target, title, start, end, snapshot, parent):
         if snapshot is not None:
             dates += f'<span class="snapshot-date">快照 {catalog_date(snapshot)}</span>'
     return f'<li><a href="{quote(relpath(target, parent))}">{title}{dates}</a></li>'
+
+
+def render_catalog(template, links, parent):
+    links.sort(key=lambda link: (link[2] is not None, link[2] or date.min, link[4] or date.min), reverse=True)
+    groups = {}
+    for link in links:
+        start = link[2]
+        year = start.year if start else None
+        groups.setdefault(year, []).append(catalog_item(*link, parent))
+
+    sections = []
+    for year, items in groups.items():
+        label = f'{year} 年' if year else '日期未定'
+        attr = f' data-year="{year}"' if year else (' open' if len(groups) == 1 else '')
+        rows = '\n'.join(items)
+        sections.append(
+            f'<details{attr}>\n<summary>{label} <span>{len(items)} 条</span></summary>\n'
+            f'<ul>\n{rows}\n</ul>\n</details>'
+        )
+
+    # Allow only the fixed initializer, never script content from event records.
+    script = template.split('<script>')[1].split('</script>')[0]
+    digest = base64.b64encode(hashlib.sha256(script.encode()).digest()).decode()
+    return template.replace('{{script_hash}}', digest).replace('{{events}}', '\n'.join(sections))
 
 
 def output_path(root, value):
@@ -170,10 +196,8 @@ def build(check=False, root=ROOT):
         if (not backlink.is_relative_to(docs) or backlink == target or
                 (backlink not in pending and backlink != index and not backlink.is_file())):
             raise ValueError(f'{target.relative_to(root)}: invalid return link {backlink}')
-    links.sort(key=lambda link: (link[2] is not None, link[2] or date.min, link[4] or date.min), reverse=True)
-    items = '\n'.join(catalog_item(*link, index.parent) for link in links)
     template = (root / 'sports/templates/index.html').read_text(encoding='utf-8')
-    pending[index] = template.replace('{{events}}', items)
+    pending[index] = render_catalog(template, links, index.parent)
     # Compile every record and validate navigation before touching the output files.
     for target, page in pending.items():
         if check:

@@ -7,7 +7,8 @@ const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 
 const root = path.resolve(__dirname, '../..');
-const index = pathToFileURL(path.join(root, 'docs/2026/11/20261104-1042-sports-brackets/index.html')).href;
+const indexPath = 'docs/2026/11/20261104-1042-sports-brackets/index.html';
+const index = pathToFileURL(path.join(root, indexPath)).href;
 
 async function checkBoardGeometry(scope) {
     const location = new URL(scope.page().url()).pathname;
@@ -530,10 +531,50 @@ async function checkIstanbulNavigation(page, links) {
     }
 }
 
+async function checkCatalogYears(browser, scratch) {
+    const catalog = path.join(scratch, 'catalog');
+    fs.mkdirSync(path.join(catalog, 'sports/data'), {recursive: true});
+    fs.mkdirSync(path.join(catalog, 'sports/templates'));
+    fs.copyFileSync(path.join(root, 'sports/templates/index.html'), path.join(catalog, 'sports/templates/index.html'));
+    const data = JSON.parse(fs.readFileSync(path.join(root, 'sports/core/examples/knockout.json'), 'utf8'));
+    delete data.event.back_link;
+    for (const [id, start, end] of [
+        ['winter', '2026-12-28', '2027-01-03'], ['spring', '2028-04-01'], ['summer', '2033-06-01'], ['undated'],
+    ]) {
+        data.event.name = id;
+        const record = {id, kind: 'bracket-v1', output: 'docs/' + id + '.html', data};
+        if (start) record.event_dates = {start, end: end || start};
+        fs.writeFileSync(path.join(catalog, 'sports/data', id + '.json'), JSON.stringify(record));
+    }
+    execFileSync(process.env.PYTHON || 'python3', ['-c',
+        'from pathlib import Path; from sports.build import build; import sys; build(root=Path(sys.argv[1]))',
+        catalog], {cwd: root});
+    const url = pathToFileURL(path.join(catalog, indexPath)).href;
+    const page = await browser.newPage({viewport: {width: 390, height: 844}});
+    await page.context().setOffline(true);
+    const visible = () => page.getByRole('link').evaluateAll(links => links.map(a => new URL(a.href).pathname.split('/').pop()));
+    for (const [year, expected] of [[2026, 'winter'], [2030, 'spring'], [2027, 'spring']]) {
+        await page.clock.setFixedTime(new Date(year, 6, 1));
+        await page.goto(url);
+        assert.deepEqual(await visible(), [expected + '.html'], 'default group in ' + year);
+    }
+    assert.equal(await page.title(), '赛事签表');
+    assert.equal(await page.getByRole('heading', {level: 1}).innerText(), '赛事签表');
+    await page.getByText(/^2026 年/).click();
+    assert.deepEqual(await visible(), ['spring.html', 'winter.html']);
+    assert.match(await page.getByRole('link', {name: /winter/}).innerText(), /2026年12月28日–2027年1月3日/);
+    await page.getByText(/^2028 年/).press('Enter');
+    assert.deepEqual(await visible(), ['winter.html']);
+    await page.getByText(/^日期未定/).click();
+    assert.deepEqual(await visible(), ['winter.html', 'undated.html']);
+    await page.close();
+}
+
 async function main() {
     const browser = await chromium.launch({headless: true, executablePath: process.env.CHROMIUM_PATH || undefined});
     const scratch = fs.mkdtempSync(path.join(os.tmpdir(), 'sports-browser-'));
     try {
+        await checkCatalogYears(browser, scratch);
         const desktopViewport = {width: 1280, height: 900};
         const page = await browser.newPage({viewport: desktopViewport});
         await page.context().setOffline(true);
