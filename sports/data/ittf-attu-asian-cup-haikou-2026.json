@@ -1,0 +1,7734 @@
+{
+  "schema_version": 1,
+  "kind": "bracket-v1",
+  "id": "ittf-attu-asian-cup-haikou-2026",
+  "output": "docs/2026/02/ittf-attu-asian-cup-haikou-2026/index.html",
+  "event_dates": {
+    "start": "2026-02-04",
+    "end": "2026-02-08"
+  },
+  "notices": [
+    "海口五源河体育馆，2月4–8日。男女单各32人、8组；小组前两名晋级十六强。",
+    "128 场签位均已核对：124 场有实打逐局，3 场弃权、1 场因伤未打按官方状态列示。",
+    "男单冠军王楚钦，女单冠军孙颖莎。铜牌赛对手按官方签表录入。"
+  ],
+  "data": {
+    "schema_version": 1,
+    "event": {
+      "name": "2026 海口乒乓球亚洲杯",
+      "timezone": "Asia/Shanghai",
+      "venue_timezone": "Asia/Shanghai",
+      "snapshot_at": "2026-12-18T09:01:50+08:00"
+    },
+    "entries": [
+      {
+        "id": "men-204288",
+        "name": "陈俊菘",
+        "team": "CHN"
+      },
+      {
+        "id": "men-121558",
+        "name": "王楚钦",
+        "team": "CHN"
+      },
+      {
+        "id": "men-137237",
+        "name": "林诗栋",
+        "team": "CHN"
+      },
+      {
+        "id": "men-135888",
+        "name": "向鹏",
+        "team": "CHN"
+      },
+      {
+        "id": "men-135050",
+        "name": "陈垣宇",
+        "team": "CHN"
+      },
+      {
+        "id": "men-119533",
+        "name": "周启豪",
+        "team": "CHN"
+      },
+      {
+        "id": "men-112620",
+        "name": "黄镇廷",
+        "team": "HKG"
+      },
+      {
+        "id": "men-115546",
+        "name": "林兆恒",
+        "team": "HKG"
+      },
+      {
+        "id": "men-115545",
+        "name": "KWAN Man Ho",
+        "team": "HKG"
+      },
+      {
+        "id": "men-123690",
+        "name": "何钧杰",
+        "team": "HKG"
+      },
+      {
+        "id": "men-200316",
+        "name": "BHATTACHARJEE Ankur",
+        "team": "IND"
+      },
+      {
+        "id": "men-123680",
+        "name": "SURAVAJJULA Snehit",
+        "team": "IND"
+      },
+      {
+        "id": "men-137242",
+        "name": "PAL Akash",
+        "team": "IND"
+      },
+      {
+        "id": "men-122777",
+        "name": "宇田幸矢",
+        "team": "JPN"
+      },
+      {
+        "id": "men-131375",
+        "name": "田中佑汰",
+        "team": "JPN"
+      },
+      {
+        "id": "men-134442",
+        "name": "篠塚大登",
+        "team": "JPN"
+      },
+      {
+        "id": "men-123980",
+        "name": "张本智和",
+        "team": "JPN"
+      },
+      {
+        "id": "men-133694",
+        "name": "户上隼辅",
+        "team": "JPN"
+      },
+      {
+        "id": "men-131150",
+        "name": "KENZHIGULOV Aidos",
+        "team": "KAZ"
+      },
+      {
+        "id": "men-137568",
+        "name": "KURMANGALIYEV Alan",
+        "team": "KAZ"
+      },
+      {
+        "id": "men-117890",
+        "name": "GERASSIMENKO Kirill",
+        "team": "KAZ"
+      },
+      {
+        "id": "men-114936",
+        "name": "张禹珍",
+        "team": "KOR"
+      },
+      {
+        "id": "men-113376",
+        "name": "ALKHADRAWI Ali",
+        "team": "KSA"
+      },
+      {
+        "id": "men-115118",
+        "name": "BU SHULAYBI Abdulaziz",
+        "team": "KSA"
+      },
+      {
+        "id": "men-136377",
+        "name": "WONG Qi Shen",
+        "team": "MAS"
+      },
+      {
+        "id": "men-131156",
+        "name": "ABDULWAHHAB Mohammed",
+        "team": "QAT"
+      },
+      {
+        "id": "men-131912",
+        "name": "冯耀恩",
+        "team": "SGP"
+      },
+      {
+        "id": "men-133713",
+        "name": "郭勇",
+        "team": "SGP"
+      },
+      {
+        "id": "men-122727",
+        "name": "FENG Yi-Hsin",
+        "team": "TPE"
+      },
+      {
+        "id": "men-119565",
+        "name": "廖振珽",
+        "team": "TPE"
+      },
+      {
+        "id": "men-200044",
+        "name": "KUO Guan-Hong",
+        "team": "TPE"
+      },
+      {
+        "id": "men-135924",
+        "name": "张佑安",
+        "team": "TPE"
+      },
+      {
+        "id": "women-124110",
+        "name": "王艺迪",
+        "team": "CHN"
+      },
+      {
+        "id": "women-132132",
+        "name": "陈熠",
+        "team": "CHN"
+      },
+      {
+        "id": "women-135049",
+        "name": "蒯曼",
+        "team": "CHN"
+      },
+      {
+        "id": "women-121411",
+        "name": "王曼昱",
+        "team": "CHN"
+      },
+      {
+        "id": "women-121403",
+        "name": "陈幸同",
+        "team": "CHN"
+      },
+      {
+        "id": "women-131163",
+        "name": "孙颖莎",
+        "team": "CHN"
+      },
+      {
+        "id": "women-115543",
+        "name": "杜凯琹",
+        "team": "HKG"
+      },
+      {
+        "id": "women-206252",
+        "name": "SU Tsz Tung",
+        "team": "HKG"
+      },
+      {
+        "id": "women-115920",
+        "name": "玛尼卡·巴特拉",
+        "team": "IND"
+      },
+      {
+        "id": "women-133593",
+        "name": "GHOSH Swastika",
+        "team": "IND"
+      },
+      {
+        "id": "women-136309",
+        "name": "赤江夏星",
+        "team": "JPN"
+      },
+      {
+        "id": "women-124591",
+        "name": "长崎美柚",
+        "team": "JPN"
+      },
+      {
+        "id": "women-136711",
+        "name": "张本美和",
+        "team": "JPN"
+      },
+      {
+        "id": "women-123672",
+        "name": "早田希娜",
+        "team": "JPN"
+      },
+      {
+        "id": "women-133000",
+        "name": "桥本帆乃香",
+        "team": "JPN"
+      },
+      {
+        "id": "women-133113",
+        "name": "MIRKADIROVA Sarvinoz",
+        "team": "KAZ"
+      },
+      {
+        "id": "women-123228",
+        "name": "AKASHEVA Zauresh",
+        "team": "KAZ"
+      },
+      {
+        "id": "women-133814",
+        "name": "金娜英",
+        "team": "KOR"
+      },
+      {
+        "id": "women-123977",
+        "name": "申裕斌",
+        "team": "KOR"
+      },
+      {
+        "id": "women-108825",
+        "name": "SAHAKIAN Mariana",
+        "team": "LBN"
+      },
+      {
+        "id": "women-113197",
+        "name": "MOHAMED Aia",
+        "team": "QAT"
+      },
+      {
+        "id": "women-131342",
+        "name": "曾尖",
+        "team": "SGP"
+      },
+      {
+        "id": "women-131966",
+        "name": "TAN Zhao Yun",
+        "team": "SGP"
+      },
+      {
+        "id": "women-132144",
+        "name": "SER Lin Qian",
+        "team": "SGP"
+      },
+      {
+        "id": "women-135310",
+        "name": "亨德·扎扎",
+        "team": "SYR"
+      },
+      {
+        "id": "women-120972",
+        "name": "奥拉万·帕拉南",
+        "team": "THA"
+      },
+      {
+        "id": "women-111833",
+        "name": "素塔西尼·萨维塔布特",
+        "team": "THA"
+      },
+      {
+        "id": "women-124162",
+        "name": "LI Yu-Jhun",
+        "team": "TPE"
+      },
+      {
+        "id": "women-124165",
+        "name": "CHIEN Tung-Chuan",
+        "team": "TPE"
+      },
+      {
+        "id": "women-124584",
+        "name": "HUANG Yu-Jie",
+        "team": "TPE"
+      },
+      {
+        "id": "women-136987",
+        "name": "YEH Yi-Tian",
+        "team": "TPE"
+      },
+      {
+        "id": "women-146298",
+        "name": "KAMALOVA Arujan",
+        "team": "UZB"
+      }
+    ],
+    "sources": [
+      {
+        "id": "ittf-event",
+        "label": "ITTF 官方成绩册",
+        "url": "https://results.ittf.com/ittf-web-results/html/TTE3471/results.html",
+        "kind": "official",
+        "family": "ittf.com"
+      },
+      {
+        "id": "day-4",
+        "label": "ITTF 2月4日逐场赛果",
+        "url": "https://results.ittf.com/ittf-web-results/html/TTE3471/match/d2026-02-04.json",
+        "kind": "official",
+        "family": "ittf.com"
+      },
+      {
+        "id": "day-5",
+        "label": "ITTF 2月5日逐场赛果",
+        "url": "https://results.ittf.com/ittf-web-results/html/TTE3471/match/d2026-02-05.json",
+        "kind": "official",
+        "family": "ittf.com"
+      },
+      {
+        "id": "day-6",
+        "label": "ITTF 2月6日逐场赛果",
+        "url": "https://results.ittf.com/ittf-web-results/html/TTE3471/match/d2026-02-06.json",
+        "kind": "official",
+        "family": "ittf.com"
+      },
+      {
+        "id": "day-7",
+        "label": "ITTF 2月7日逐场赛果",
+        "url": "https://results.ittf.com/ittf-web-results/html/TTE3471/match/d2026-02-07.json",
+        "kind": "official",
+        "family": "ittf.com"
+      },
+      {
+        "id": "day-8",
+        "label": "ITTF 2月8日逐场赛果",
+        "url": "https://results.ittf.com/ittf-web-results/html/TTE3471/match/d2026-02-08.json",
+        "kind": "official",
+        "family": "ittf.com"
+      },
+      {
+        "id": "group-M",
+        "label": "ITTF 男单分组及官方名次",
+        "url": "https://results.ittf.com/ittf-web-results/html/TTE3471/groups/M.SINGLES-----------.json",
+        "kind": "official",
+        "family": "ittf.com"
+      },
+      {
+        "id": "entries-M",
+        "label": "ITTF 男单报名名单",
+        "url": "https://results.ittf.com/ittf-web-results/html/TTE3471/entries/M.SINGLES-----------.json",
+        "kind": "official",
+        "family": "ittf.com"
+      },
+      {
+        "id": "draw-M",
+        "label": "ITTF 男单淘汰签表",
+        "url": "https://results.ittf.com/ittf-web-results/html/TTE3471/brackets/M.SINGLES-----------.json",
+        "kind": "official",
+        "family": "ittf.com"
+      },
+      {
+        "id": "group-W",
+        "label": "ITTF 女单分组及官方名次",
+        "url": "https://results.ittf.com/ittf-web-results/html/TTE3471/groups/W.SINGLES-----------.json",
+        "kind": "official",
+        "family": "ittf.com"
+      },
+      {
+        "id": "entries-W",
+        "label": "ITTF 女单报名名单",
+        "url": "https://results.ittf.com/ittf-web-results/html/TTE3471/entries/W.SINGLES-----------.json",
+        "kind": "official",
+        "family": "ittf.com"
+      },
+      {
+        "id": "draw-W",
+        "label": "ITTF 女单淘汰签表",
+        "url": "https://results.ittf.com/ittf-web-results/html/TTE3471/brackets/W.SINGLES-----------.json",
+        "kind": "official",
+        "family": "ittf.com"
+      }
+    ],
+    "rules": {
+      "bo5": {
+        "best_of": 5,
+        "points": 11,
+        "win_by": 2
+      },
+      "bo7": {
+        "best_of": 7,
+        "points": 11,
+        "win_by": 2
+      }
+    },
+    "draws": [
+      {
+        "id": "men",
+        "name": "男子单打"
+      },
+      {
+        "id": "women",
+        "name": "女子单打"
+      }
+    ],
+    "groups": [
+      {
+        "id": "men-g1",
+        "name": "第1组",
+        "draw": "men",
+        "entries": [
+          "men-121558",
+          "men-122727",
+          "men-137242",
+          "men-131156"
+        ],
+        "ranking": [
+          "wins"
+        ],
+        "adjudication": {
+          "order": [
+            "men-121558",
+            "men-137242",
+            "men-122727",
+            "men-131156"
+          ],
+          "reason": "以 ITTF 官方小组积分榜的名次为准。",
+          "verification": {
+            "source_ids": [
+              "group-M"
+            ],
+            "verified_at": "2026-12-18T09:01:50+08:00"
+          }
+        }
+      },
+      {
+        "id": "men-g2",
+        "name": "第2组",
+        "draw": "men",
+        "entries": [
+          "men-137237",
+          "men-200044",
+          "men-123680",
+          "men-115118"
+        ],
+        "ranking": [
+          "wins"
+        ],
+        "adjudication": {
+          "order": [
+            "men-137237",
+            "men-200044",
+            "men-123680",
+            "men-115118"
+          ],
+          "reason": "以 ITTF 官方小组积分榜的名次为准。",
+          "verification": {
+            "source_ids": [
+              "group-M"
+            ],
+            "verified_at": "2026-12-18T09:01:50+08:00"
+          }
+        }
+      },
+      {
+        "id": "men-g3",
+        "name": "第3组",
+        "draw": "men",
+        "entries": [
+          "men-123980",
+          "men-112620",
+          "men-119565",
+          "men-131150"
+        ],
+        "ranking": [
+          "wins"
+        ],
+        "adjudication": {
+          "order": [
+            "men-112620",
+            "men-123980",
+            "men-119565",
+            "men-131150"
+          ],
+          "reason": "以 ITTF 官方小组积分榜的名次为准。",
+          "verification": {
+            "source_ids": [
+              "group-M"
+            ],
+            "verified_at": "2026-12-18T09:01:50+08:00"
+          }
+        }
+      },
+      {
+        "id": "men-g4",
+        "name": "第4组",
+        "draw": "men",
+        "entries": [
+          "men-135888",
+          "men-117890",
+          "men-135924",
+          "men-113376"
+        ],
+        "ranking": [
+          "wins"
+        ],
+        "adjudication": {
+          "order": [
+            "men-135888",
+            "men-135924",
+            "men-117890",
+            "men-113376"
+          ],
+          "reason": "以 ITTF 官方小组积分榜的名次为准。",
+          "verification": {
+            "source_ids": [
+              "group-M"
+            ],
+            "verified_at": "2026-12-18T09:01:50+08:00"
+          }
+        }
+      },
+      {
+        "id": "men-g5",
+        "name": "第5组",
+        "draw": "men",
+        "entries": [
+          "men-114936",
+          "men-134442",
+          "men-133713",
+          "men-115545"
+        ],
+        "ranking": [
+          "wins"
+        ],
+        "adjudication": {
+          "order": [
+            "men-134442",
+            "men-133713",
+            "men-115545",
+            "men-114936"
+          ],
+          "reason": "以 ITTF 官方小组积分榜的名次为准。",
+          "verification": {
+            "source_ids": [
+              "group-M"
+            ],
+            "verified_at": "2026-12-18T09:01:50+08:00"
+          }
+        }
+      },
+      {
+        "id": "men-g6",
+        "name": "第6组",
+        "draw": "men",
+        "entries": [
+          "men-133694",
+          "men-135050",
+          "men-200316",
+          "men-137568"
+        ],
+        "ranking": [
+          "wins"
+        ],
+        "adjudication": {
+          "order": [
+            "men-133694",
+            "men-137568",
+            "men-135050",
+            "men-200316"
+          ],
+          "reason": "以 ITTF 官方小组积分榜的名次为准。",
+          "verification": {
+            "source_ids": [
+              "group-M"
+            ],
+            "verified_at": "2026-12-18T09:01:50+08:00"
+          }
+        }
+      },
+      {
+        "id": "men-g7",
+        "name": "第7组",
+        "draw": "men",
+        "entries": [
+          "men-119533",
+          "men-131375",
+          "men-131912",
+          "men-123690"
+        ],
+        "ranking": [
+          "wins"
+        ],
+        "adjudication": {
+          "order": [
+            "men-119533",
+            "men-131375",
+            "men-131912",
+            "men-123690"
+          ],
+          "reason": "以 ITTF 官方小组积分榜的名次为准。",
+          "verification": {
+            "source_ids": [
+              "group-M"
+            ],
+            "verified_at": "2026-12-18T09:01:50+08:00"
+          }
+        }
+      },
+      {
+        "id": "men-g8",
+        "name": "第8组",
+        "draw": "men",
+        "entries": [
+          "men-122777",
+          "men-204288",
+          "men-115546",
+          "men-136377"
+        ],
+        "ranking": [
+          "wins"
+        ],
+        "adjudication": {
+          "order": [
+            "men-122777",
+            "men-115546",
+            "men-204288",
+            "men-136377"
+          ],
+          "reason": "以 ITTF 官方小组积分榜的名次为准。",
+          "verification": {
+            "source_ids": [
+              "group-M"
+            ],
+            "verified_at": "2026-12-18T09:01:50+08:00"
+          }
+        }
+      },
+      {
+        "id": "women-g1",
+        "name": "第1组",
+        "draw": "women",
+        "entries": [
+          "women-131163",
+          "women-115920",
+          "women-136987",
+          "women-135310"
+        ],
+        "ranking": [
+          "wins"
+        ],
+        "adjudication": {
+          "order": [
+            "women-131163",
+            "women-136987",
+            "women-115920",
+            "women-135310"
+          ],
+          "reason": "以 ITTF 官方小组积分榜的名次为准。",
+          "verification": {
+            "source_ids": [
+              "group-W"
+            ],
+            "verified_at": "2026-12-18T09:01:50+08:00"
+          }
+        }
+      },
+      {
+        "id": "women-g2",
+        "name": "第2组",
+        "draw": "women",
+        "entries": [
+          "women-121411",
+          "women-136309",
+          "women-124162",
+          "women-113197"
+        ],
+        "ranking": [
+          "wins"
+        ],
+        "adjudication": {
+          "order": [
+            "women-121411",
+            "women-136309",
+            "women-124162",
+            "women-113197"
+          ],
+          "reason": "以 ITTF 官方小组积分榜的名次为准。",
+          "verification": {
+            "source_ids": [
+              "group-W"
+            ],
+            "verified_at": "2026-12-18T09:01:50+08:00"
+          }
+        }
+      },
+      {
+        "id": "women-g3",
+        "name": "第3组",
+        "draw": "women",
+        "entries": [
+          "women-121403",
+          "women-115543",
+          "women-124165",
+          "women-146298"
+        ],
+        "ranking": [
+          "wins"
+        ],
+        "adjudication": {
+          "order": [
+            "women-121403",
+            "women-115543",
+            "women-124165",
+            "women-146298"
+          ],
+          "reason": "以 ITTF 官方小组积分榜的名次为准。",
+          "verification": {
+            "source_ids": [
+              "group-W"
+            ],
+            "verified_at": "2026-12-18T09:01:50+08:00"
+          }
+        }
+      },
+      {
+        "id": "women-g4",
+        "name": "第4组",
+        "draw": "women",
+        "entries": [
+          "women-135049",
+          "women-131342",
+          "women-206252",
+          "women-108825"
+        ],
+        "ranking": [
+          "wins"
+        ],
+        "adjudication": {
+          "order": [
+            "women-135049",
+            "women-206252",
+            "women-131342",
+            "women-108825"
+          ],
+          "reason": "以 ITTF 官方小组积分榜的名次为准。",
+          "verification": {
+            "source_ids": [
+              "group-W"
+            ],
+            "verified_at": "2026-12-18T09:01:50+08:00"
+          }
+        }
+      },
+      {
+        "id": "women-g5",
+        "name": "第5组",
+        "draw": "women",
+        "entries": [
+          "women-124110",
+          "women-124591",
+          "women-132144",
+          "women-133113"
+        ],
+        "ranking": [
+          "wins"
+        ],
+        "adjudication": {
+          "order": [
+            "women-124591",
+            "women-124110",
+            "women-132144",
+            "women-133113"
+          ],
+          "reason": "以 ITTF 官方小组积分榜的名次为准。",
+          "verification": {
+            "source_ids": [
+              "group-W"
+            ],
+            "verified_at": "2026-12-18T09:01:50+08:00"
+          }
+        }
+      },
+      {
+        "id": "women-g6",
+        "name": "第6组",
+        "draw": "women",
+        "entries": [
+          "women-136711",
+          "women-133814",
+          "women-111833",
+          "women-133593"
+        ],
+        "ranking": [
+          "wins"
+        ],
+        "adjudication": {
+          "order": [
+            "women-136711",
+            "women-133814",
+            "women-111833",
+            "women-133593"
+          ],
+          "reason": "以 ITTF 官方小组积分榜的名次为准。",
+          "verification": {
+            "source_ids": [
+              "group-W"
+            ],
+            "verified_at": "2026-12-18T09:01:50+08:00"
+          }
+        }
+      },
+      {
+        "id": "women-g7",
+        "name": "第7组",
+        "draw": "women",
+        "entries": [
+          "women-132132",
+          "women-133000",
+          "women-120972",
+          "women-131966"
+        ],
+        "ranking": [
+          "wins"
+        ],
+        "adjudication": {
+          "order": [
+            "women-133000",
+            "women-132132",
+            "women-120972",
+            "women-131966"
+          ],
+          "reason": "以 ITTF 官方小组积分榜的名次为准。",
+          "verification": {
+            "source_ids": [
+              "group-W"
+            ],
+            "verified_at": "2026-12-18T09:01:50+08:00"
+          }
+        }
+      },
+      {
+        "id": "women-g8",
+        "name": "第8组",
+        "draw": "women",
+        "entries": [
+          "women-123672",
+          "women-123977",
+          "women-124584",
+          "women-123228"
+        ],
+        "ranking": [
+          "wins"
+        ],
+        "adjudication": {
+          "order": [
+            "women-123672",
+            "women-123977",
+            "women-124584",
+            "women-123228"
+          ],
+          "reason": "以 ITTF 官方小组积分榜的名次为准。",
+          "verification": {
+            "source_ids": [
+              "group-W"
+            ],
+            "verified_at": "2026-12-18T09:01:50+08:00"
+          }
+        }
+      }
+    ],
+    "matches": [
+      {
+        "id": "men-g1-m1",
+        "draw": "men",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "men-121558"
+          },
+          {
+            "entry": "men-137242"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-121558",
+          "men-137242"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T19:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g1"
+      },
+      {
+        "id": "men-g1-m2",
+        "draw": "men",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "men-122727"
+          },
+          {
+            "entry": "men-131156"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-122727",
+          "men-131156"
+        ],
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T19:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g1"
+      },
+      {
+        "id": "men-g1-m3",
+        "draw": "men",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "men-121558"
+          },
+          {
+            "entry": "men-122727"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-121558",
+          "men-122727"
+        ],
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T19:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g1"
+      },
+      {
+        "id": "men-g1-m4",
+        "draw": "men",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "men-137242"
+          },
+          {
+            "entry": "men-131156"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-137242",
+          "men-131156"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T20:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g1"
+      },
+      {
+        "id": "men-g1-m5",
+        "draw": "men",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "men-121558"
+          },
+          {
+            "entry": "men-131156"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-121558",
+          "men-131156"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T18:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g1"
+      },
+      {
+        "id": "men-g1-m6",
+        "draw": "men",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "men-122727"
+          },
+          {
+            "entry": "men-137242"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-122727",
+          "men-137242"
+        ],
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g1"
+      },
+      {
+        "id": "men-g2-m1",
+        "draw": "men",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "men-137237"
+          },
+          {
+            "entry": "men-123680"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-137237",
+          "men-123680"
+        ],
+        "games": [
+          [
+            11,
+            1
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T12:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g2"
+      },
+      {
+        "id": "men-g2-m2",
+        "draw": "men",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "men-200044"
+          },
+          {
+            "entry": "men-115118"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-200044",
+          "men-115118"
+        ],
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            14,
+            12
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T11:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g2"
+      },
+      {
+        "id": "men-g2-m3",
+        "draw": "men",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "men-137237"
+          },
+          {
+            "entry": "men-200044"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-137237",
+          "men-200044"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            13,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T12:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g2"
+      },
+      {
+        "id": "men-g2-m4",
+        "draw": "men",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "men-123680"
+          },
+          {
+            "entry": "men-115118"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-123680",
+          "men-115118"
+        ],
+        "games": [
+          [
+            12,
+            14
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T12:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g2"
+      },
+      {
+        "id": "men-g2-m5",
+        "draw": "men",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "men-137237"
+          },
+          {
+            "entry": "men-115118"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-137237",
+          "men-115118"
+        ],
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T13:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g2"
+      },
+      {
+        "id": "men-g2-m6",
+        "draw": "men",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "men-200044"
+          },
+          {
+            "entry": "men-123680"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-200044",
+          "men-123680"
+        ],
+        "games": [
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T12:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g2"
+      },
+      {
+        "id": "men-g3-m1",
+        "draw": "men",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "men-123980"
+          },
+          {
+            "entry": "men-119565"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-123980",
+          "men-119565"
+        ],
+        "games": [
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g3"
+      },
+      {
+        "id": "men-g3-m2",
+        "draw": "men",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "men-112620"
+          },
+          {
+            "entry": "men-131150"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-112620",
+          "men-131150"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g3"
+      },
+      {
+        "id": "men-g3-m3",
+        "draw": "men",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "men-123980"
+          },
+          {
+            "entry": "men-112620"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-123980",
+          "men-112620"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            8,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T19:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g3"
+      },
+      {
+        "id": "men-g3-m4",
+        "draw": "men",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "men-119565"
+          },
+          {
+            "entry": "men-131150"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-119565",
+          "men-131150"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T19:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g3"
+      },
+      {
+        "id": "men-g3-m5",
+        "draw": "men",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "men-123980"
+          },
+          {
+            "entry": "men-131150"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-123980",
+          "men-131150"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            11,
+            2
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g3"
+      },
+      {
+        "id": "men-g3-m6",
+        "draw": "men",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "men-112620"
+          },
+          {
+            "entry": "men-119565"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-112620",
+          "men-119565"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T19:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g3"
+      },
+      {
+        "id": "men-g4-m1",
+        "draw": "men",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "men-135888"
+          },
+          {
+            "entry": "men-135924"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-135888",
+          "men-135924"
+        ],
+        "games": [
+          [
+            4,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            12,
+            10
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T13:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g4"
+      },
+      {
+        "id": "men-g4-m2",
+        "draw": "men",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "men-117890"
+          },
+          {
+            "entry": "men-113376"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-117890",
+          "men-113376"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T13:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g4"
+      },
+      {
+        "id": "men-g4-m3",
+        "draw": "men",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "men-135888"
+          },
+          {
+            "entry": "men-117890"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-135888",
+          "men-117890"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T13:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g4"
+      },
+      {
+        "id": "men-g4-m4",
+        "draw": "men",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "men-135924"
+          },
+          {
+            "entry": "men-113376"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-135924",
+          "men-113376"
+        ],
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T13:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g4"
+      },
+      {
+        "id": "men-g4-m5",
+        "draw": "men",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "men-135888"
+          },
+          {
+            "entry": "men-113376"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-135888",
+          "men-113376"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            3
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T11:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g4"
+      },
+      {
+        "id": "men-g4-m6",
+        "draw": "men",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "men-117890"
+          },
+          {
+            "entry": "men-135924"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-117890",
+          "men-135924"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            13
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T11:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g4"
+      },
+      {
+        "id": "men-g5-m1",
+        "draw": "men",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "men-114936"
+          },
+          {
+            "entry": "men-133713"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-114936",
+          "men-133713"
+        ],
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T12:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g5"
+      },
+      {
+        "id": "men-g5-m2",
+        "draw": "men",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "men-134442"
+          },
+          {
+            "entry": "men-115545"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-134442",
+          "men-115545"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T12:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g5"
+      },
+      {
+        "id": "men-g5-m3",
+        "draw": "men",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "men-114936"
+          },
+          {
+            "entry": "men-134442"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-114936",
+          "men-134442"
+        ],
+        "games": [
+          [
+            13,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            8,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g5"
+      },
+      {
+        "id": "men-g5-m4",
+        "draw": "men",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "men-133713"
+          },
+          {
+            "entry": "men-115545"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-133713",
+          "men-115545"
+        ],
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T11:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g5"
+      },
+      {
+        "id": "men-g5-m5",
+        "draw": "men",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "men-114936"
+          },
+          {
+            "entry": "men-115545"
+          }
+        ],
+        "rule": "bo5",
+        "status": "retired",
+        "result_for": [
+          "men-114936",
+          "men-115545"
+        ],
+        "games": [],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "winner": "men-115545",
+        "reason": "ITTF 官方标注 INJ；3:0 是行政比分，3 局 11:0 不计作实打。",
+        "scheduled_at": "2026-02-06T12:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g5"
+      },
+      {
+        "id": "men-g5-m6",
+        "draw": "men",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "men-134442"
+          },
+          {
+            "entry": "men-133713"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-134442",
+          "men-133713"
+        ],
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            3
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T12:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g5"
+      },
+      {
+        "id": "men-g6-m1",
+        "draw": "men",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "men-133694"
+          },
+          {
+            "entry": "men-200316"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-133694",
+          "men-200316"
+        ],
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            2
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T20:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g6"
+      },
+      {
+        "id": "men-g6-m2",
+        "draw": "men",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "men-135050"
+          },
+          {
+            "entry": "men-137568"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-135050",
+          "men-137568"
+        ],
+        "games": [
+          [
+            3,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T20:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g6"
+      },
+      {
+        "id": "men-g6-m3",
+        "draw": "men",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "men-133694"
+          },
+          {
+            "entry": "men-135050"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-133694",
+          "men-135050"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T18:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g6"
+      },
+      {
+        "id": "men-g6-m4",
+        "draw": "men",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "men-200316"
+          },
+          {
+            "entry": "men-137568"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-200316",
+          "men-137568"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g6"
+      },
+      {
+        "id": "men-g6-m5",
+        "draw": "men",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "men-133694"
+          },
+          {
+            "entry": "men-137568"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-133694",
+          "men-137568"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T20:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g6"
+      },
+      {
+        "id": "men-g6-m6",
+        "draw": "men",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "men-135050"
+          },
+          {
+            "entry": "men-200316"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-135050",
+          "men-200316"
+        ],
+        "games": [
+          [
+            5,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T20:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g6"
+      },
+      {
+        "id": "men-g7-m1",
+        "draw": "men",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "men-119533"
+          },
+          {
+            "entry": "men-131912"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-119533",
+          "men-131912"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            12,
+            10
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T19:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g7"
+      },
+      {
+        "id": "men-g7-m2",
+        "draw": "men",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "men-131375"
+          },
+          {
+            "entry": "men-123690"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-131375",
+          "men-123690"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T18:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g7"
+      },
+      {
+        "id": "men-g7-m3",
+        "draw": "men",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "men-119533"
+          },
+          {
+            "entry": "men-131375"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-119533",
+          "men-131375"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            3
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g7"
+      },
+      {
+        "id": "men-g7-m4",
+        "draw": "men",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "men-131912"
+          },
+          {
+            "entry": "men-123690"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-131912",
+          "men-123690"
+        ],
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            3
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T19:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g7"
+      },
+      {
+        "id": "men-g7-m5",
+        "draw": "men",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "men-119533"
+          },
+          {
+            "entry": "men-123690"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-119533",
+          "men-123690"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T20:55:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g7"
+      },
+      {
+        "id": "men-g7-m6",
+        "draw": "men",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "men-131375"
+          },
+          {
+            "entry": "men-131912"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-131375",
+          "men-131912"
+        ],
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            13,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T19:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g7"
+      },
+      {
+        "id": "men-g8-m1",
+        "draw": "men",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "men-122777"
+          },
+          {
+            "entry": "men-115546"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-122777",
+          "men-115546"
+        ],
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T11:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g8"
+      },
+      {
+        "id": "men-g8-m2",
+        "draw": "men",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "men-204288"
+          },
+          {
+            "entry": "men-136377"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-204288",
+          "men-136377"
+        ],
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g8"
+      },
+      {
+        "id": "men-g8-m3",
+        "draw": "men",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "men-122777"
+          },
+          {
+            "entry": "men-204288"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-122777",
+          "men-204288"
+        ],
+        "games": [
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            10
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T11:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g8"
+      },
+      {
+        "id": "men-g8-m4",
+        "draw": "men",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "men-115546"
+          },
+          {
+            "entry": "men-136377"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-115546",
+          "men-136377"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T12:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g8"
+      },
+      {
+        "id": "men-g8-m5",
+        "draw": "men",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "men-122777"
+          },
+          {
+            "entry": "men-136377"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-122777",
+          "men-136377"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g8"
+      },
+      {
+        "id": "men-g8-m6",
+        "draw": "men",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "men-204288"
+          },
+          {
+            "entry": "men-115546"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-204288",
+          "men-115546"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            13,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "men-g8"
+      },
+      {
+        "id": "men-r16-1",
+        "draw": "men",
+        "round": "十六强",
+        "slots": [
+          {
+            "group_rank": [
+              "men-g1",
+              1
+            ]
+          },
+          {
+            "group_rank": [
+              "men-g5",
+              2
+            ]
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-121558",
+          "men-133713"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T12:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "men-r16-2",
+        "draw": "men",
+        "round": "十六强",
+        "slots": [
+          {
+            "group_rank": [
+              "men-g6",
+              2
+            ]
+          },
+          {
+            "group_rank": [
+              "men-g7",
+              1
+            ]
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-137568",
+          "men-119533"
+        ],
+        "games": [
+          [
+            4,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            8,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T11:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "men-r16-3",
+        "draw": "men",
+        "round": "十六强",
+        "slots": [
+          {
+            "group_rank": [
+              "men-g8",
+              1
+            ]
+          },
+          {
+            "group_rank": [
+              "men-g2",
+              2
+            ]
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-122777",
+          "men-200044"
+        ],
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "men-r16-4",
+        "draw": "men",
+        "round": "十六强",
+        "slots": [
+          {
+            "group_rank": [
+              "men-g4",
+              2
+            ]
+          },
+          {
+            "group_rank": [
+              "men-g3",
+              1
+            ]
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-135924",
+          "men-112620"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "men-r16-5",
+        "draw": "men",
+        "round": "十六强",
+        "slots": [
+          {
+            "group_rank": [
+              "men-g4",
+              1
+            ]
+          },
+          {
+            "group_rank": [
+              "men-g8",
+              2
+            ]
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-135888",
+          "men-115546"
+        ],
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            13
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T12:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "men-r16-6",
+        "draw": "men",
+        "round": "十六强",
+        "slots": [
+          {
+            "group_rank": [
+              "men-g3",
+              2
+            ]
+          },
+          {
+            "group_rank": [
+              "men-g5",
+              1
+            ]
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-123980",
+          "men-134442"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T12:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "men-r16-7",
+        "draw": "men",
+        "round": "十六强",
+        "slots": [
+          {
+            "group_rank": [
+              "men-g6",
+              1
+            ]
+          },
+          {
+            "group_rank": [
+              "men-g7",
+              2
+            ]
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-133694",
+          "men-131375"
+        ],
+        "games": [
+          [
+            17,
+            15
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T13:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "men-r16-8",
+        "draw": "men",
+        "round": "十六强",
+        "slots": [
+          {
+            "group_rank": [
+              "men-g1",
+              2
+            ]
+          },
+          {
+            "group_rank": [
+              "men-g2",
+              1
+            ]
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "men-137242",
+          "men-137237"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T13:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "men-qf-1",
+        "draw": "men",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "men-r16-1"
+          },
+          {
+            "winner": "men-r16-2"
+          }
+        ],
+        "rule": "bo7",
+        "status": "completed",
+        "result_for": [
+          "men-121558",
+          "men-119533"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T18:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "men-qf-2",
+        "draw": "men",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "men-r16-3"
+          },
+          {
+            "winner": "men-r16-4"
+          }
+        ],
+        "rule": "bo7",
+        "status": "completed",
+        "result_for": [
+          "men-122777",
+          "men-135924"
+        ],
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T18:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "men-qf-3",
+        "draw": "men",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "men-r16-5"
+          },
+          {
+            "winner": "men-r16-6"
+          }
+        ],
+        "rule": "bo7",
+        "status": "completed",
+        "result_for": [
+          "men-115546",
+          "men-123980"
+        ],
+        "games": [
+          [
+            5,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            4,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T20:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "men-qf-4",
+        "draw": "men",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "men-r16-7"
+          },
+          {
+            "winner": "men-r16-8"
+          }
+        ],
+        "rule": "bo7",
+        "status": "completed",
+        "result_for": [
+          "men-133694",
+          "men-137237"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T20:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "men-sf-1",
+        "draw": "men",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "men-qf-1"
+          },
+          {
+            "winner": "men-qf-2"
+          }
+        ],
+        "rule": "bo7",
+        "status": "completed",
+        "result_for": [
+          "men-121558",
+          "men-135924"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "completed_date": "2026-02-08",
+        "verification": {
+          "source_ids": [
+            "day-8",
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-08T11:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "men-sf-2",
+        "draw": "men",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "men-qf-3"
+          },
+          {
+            "winner": "men-qf-4"
+          }
+        ],
+        "rule": "bo7",
+        "status": "completed",
+        "result_for": [
+          "men-123980",
+          "men-133694"
+        ],
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "completed_date": "2026-02-08",
+        "verification": {
+          "source_ids": [
+            "day-8",
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-08T13:15:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "men-final-1",
+        "draw": "men",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "men-sf-1"
+          },
+          {
+            "winner": "men-sf-2"
+          }
+        ],
+        "rule": "bo7",
+        "status": "completed",
+        "result_for": [
+          "men-121558",
+          "men-123980"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "completed_date": "2026-02-08",
+        "verification": {
+          "source_ids": [
+            "day-8",
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-08T20:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "men-bronze-1",
+        "draw": "men",
+        "round": "铜牌赛",
+        "slots": [
+          {
+            "entry": "men-135924"
+          },
+          {
+            "entry": "men-133694"
+          }
+        ],
+        "rule": "bo7",
+        "status": "completed",
+        "result_for": [
+          "men-135924",
+          "men-133694"
+        ],
+        "games": [
+          [
+            3,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            4,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-08",
+        "verification": {
+          "source_ids": [
+            "day-8",
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-08T18:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-M"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "women-g1-m1",
+        "draw": "women",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "women-131163"
+          },
+          {
+            "entry": "women-136987"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-131163",
+          "women-136987"
+        ],
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g1"
+      },
+      {
+        "id": "women-g1-m2",
+        "draw": "women",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "women-115920"
+          },
+          {
+            "entry": "women-135310"
+          }
+        ],
+        "rule": "bo5",
+        "status": "walkover",
+        "result_for": [
+          "women-115920",
+          "women-135310"
+        ],
+        "games": [],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "winner": "women-115920",
+        "reason": "ITTF 官方标注 WO；不计入实际逐局比分。",
+        "scheduled_at": "2026-02-04T13:55:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g1"
+      },
+      {
+        "id": "women-g1-m3",
+        "draw": "women",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "women-131163"
+          },
+          {
+            "entry": "women-115920"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-131163",
+          "women-115920"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T12:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g1"
+      },
+      {
+        "id": "women-g1-m4",
+        "draw": "women",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "women-136987"
+          },
+          {
+            "entry": "women-135310"
+          }
+        ],
+        "rule": "bo5",
+        "status": "walkover",
+        "result_for": [
+          "women-136987",
+          "women-135310"
+        ],
+        "games": [],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "winner": "women-136987",
+        "reason": "ITTF 官方标注 WO；不计入实际逐局比分。",
+        "scheduled_at": "2026-02-05T13:55:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g1"
+      },
+      {
+        "id": "women-g1-m5",
+        "draw": "women",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "women-131163"
+          },
+          {
+            "entry": "women-135310"
+          }
+        ],
+        "rule": "bo5",
+        "status": "walkover",
+        "result_for": [
+          "women-131163",
+          "women-135310"
+        ],
+        "games": [],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "winner": "women-131163",
+        "reason": "ITTF 官方标注 WO；不计入实际逐局比分。",
+        "scheduled_at": "2026-02-06T13:55:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g1"
+      },
+      {
+        "id": "women-g1-m6",
+        "draw": "women",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "women-115920"
+          },
+          {
+            "entry": "women-136987"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-115920",
+          "women-136987"
+        ],
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            13
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T13:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g1"
+      },
+      {
+        "id": "women-g2-m1",
+        "draw": "women",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "women-121411"
+          },
+          {
+            "entry": "women-124162"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-121411",
+          "women-124162"
+        ],
+        "games": [
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T19:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g2"
+      },
+      {
+        "id": "women-g2-m2",
+        "draw": "women",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "women-136309"
+          },
+          {
+            "entry": "women-113197"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-136309",
+          "women-113197"
+        ],
+        "games": [
+          [
+            11,
+            1
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T19:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g2"
+      },
+      {
+        "id": "women-g2-m3",
+        "draw": "women",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "women-121411"
+          },
+          {
+            "entry": "women-136309"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-121411",
+          "women-136309"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T19:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g2"
+      },
+      {
+        "id": "women-g2-m4",
+        "draw": "women",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "women-124162"
+          },
+          {
+            "entry": "women-113197"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-124162",
+          "women-113197"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g2"
+      },
+      {
+        "id": "women-g2-m5",
+        "draw": "women",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "women-121411"
+          },
+          {
+            "entry": "women-113197"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-121411",
+          "women-113197"
+        ],
+        "games": [
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            2
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T19:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g2"
+      },
+      {
+        "id": "women-g2-m6",
+        "draw": "women",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "women-136309"
+          },
+          {
+            "entry": "women-124162"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-136309",
+          "women-124162"
+        ],
+        "games": [
+          [
+            10,
+            12
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T19:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g2"
+      },
+      {
+        "id": "women-g3-m1",
+        "draw": "women",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "women-121403"
+          },
+          {
+            "entry": "women-124165"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-121403",
+          "women-124165"
+        ],
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T12:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g3"
+      },
+      {
+        "id": "women-g3-m2",
+        "draw": "women",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "women-115543"
+          },
+          {
+            "entry": "women-146298"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-115543",
+          "women-146298"
+        ],
+        "games": [
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g3"
+      },
+      {
+        "id": "women-g3-m3",
+        "draw": "women",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "women-121403"
+          },
+          {
+            "entry": "women-115543"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-121403",
+          "women-115543"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g3"
+      },
+      {
+        "id": "women-g3-m4",
+        "draw": "women",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "women-124165"
+          },
+          {
+            "entry": "women-146298"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-124165",
+          "women-146298"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T12:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g3"
+      },
+      {
+        "id": "women-g3-m5",
+        "draw": "women",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "women-121403"
+          },
+          {
+            "entry": "women-146298"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-121403",
+          "women-146298"
+        ],
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T12:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g3"
+      },
+      {
+        "id": "women-g3-m6",
+        "draw": "women",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "women-115543"
+          },
+          {
+            "entry": "women-124165"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-115543",
+          "women-124165"
+        ],
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T11:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g3"
+      },
+      {
+        "id": "women-g4-m1",
+        "draw": "women",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "women-135049"
+          },
+          {
+            "entry": "women-206252"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-135049",
+          "women-206252"
+        ],
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T12:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g4"
+      },
+      {
+        "id": "women-g4-m2",
+        "draw": "women",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "women-131342"
+          },
+          {
+            "entry": "women-108825"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-131342",
+          "women-108825"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            3
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T11:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g4"
+      },
+      {
+        "id": "women-g4-m3",
+        "draw": "women",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "women-135049"
+          },
+          {
+            "entry": "women-131342"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-135049",
+          "women-131342"
+        ],
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T13:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g4"
+      },
+      {
+        "id": "women-g4-m4",
+        "draw": "women",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "women-206252"
+          },
+          {
+            "entry": "women-108825"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-206252",
+          "women-108825"
+        ],
+        "games": [
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T12:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g4"
+      },
+      {
+        "id": "women-g4-m5",
+        "draw": "women",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "women-135049"
+          },
+          {
+            "entry": "women-108825"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-135049",
+          "women-108825"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            2
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T13:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g4"
+      },
+      {
+        "id": "women-g4-m6",
+        "draw": "women",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "women-131342"
+          },
+          {
+            "entry": "women-206252"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-131342",
+          "women-206252"
+        ],
+        "games": [
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T12:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g4"
+      },
+      {
+        "id": "women-g5-m1",
+        "draw": "women",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "women-124110"
+          },
+          {
+            "entry": "women-132144"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-124110",
+          "women-132144"
+        ],
+        "games": [
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T13:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g5"
+      },
+      {
+        "id": "women-g5-m2",
+        "draw": "women",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "women-124591"
+          },
+          {
+            "entry": "women-133113"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-124591",
+          "women-133113"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T12:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g5"
+      },
+      {
+        "id": "women-g5-m3",
+        "draw": "women",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "women-124110"
+          },
+          {
+            "entry": "women-124591"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-124110",
+          "women-124591"
+        ],
+        "games": [
+          [
+            3,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            3,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T11:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g5"
+      },
+      {
+        "id": "women-g5-m4",
+        "draw": "women",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "women-132144"
+          },
+          {
+            "entry": "women-133113"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-132144",
+          "women-133113"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g5"
+      },
+      {
+        "id": "women-g5-m5",
+        "draw": "women",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "women-124110"
+          },
+          {
+            "entry": "women-133113"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-124110",
+          "women-133113"
+        ],
+        "games": [
+          [
+            11,
+            1
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T12:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g5"
+      },
+      {
+        "id": "women-g5-m6",
+        "draw": "women",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "women-124591"
+          },
+          {
+            "entry": "women-132144"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-124591",
+          "women-132144"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g5"
+      },
+      {
+        "id": "women-g6-m1",
+        "draw": "women",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "women-136711"
+          },
+          {
+            "entry": "women-111833"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-136711",
+          "women-111833"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T18:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g6"
+      },
+      {
+        "id": "women-g6-m2",
+        "draw": "women",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "women-133814"
+          },
+          {
+            "entry": "women-133593"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-133814",
+          "women-133593"
+        ],
+        "games": [
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T19:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g6"
+      },
+      {
+        "id": "women-g6-m3",
+        "draw": "women",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "women-136711"
+          },
+          {
+            "entry": "women-133814"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-136711",
+          "women-133814"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T20:55:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g6"
+      },
+      {
+        "id": "women-g6-m4",
+        "draw": "women",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "women-111833"
+          },
+          {
+            "entry": "women-133593"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-111833",
+          "women-133593"
+        ],
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T20:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g6"
+      },
+      {
+        "id": "women-g6-m5",
+        "draw": "women",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "women-136711"
+          },
+          {
+            "entry": "women-133593"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-136711",
+          "women-133593"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T19:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g6"
+      },
+      {
+        "id": "women-g6-m6",
+        "draw": "women",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "women-133814"
+          },
+          {
+            "entry": "women-111833"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-133814",
+          "women-111833"
+        ],
+        "games": [
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T19:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g6"
+      },
+      {
+        "id": "women-g7-m1",
+        "draw": "women",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "women-132132"
+          },
+          {
+            "entry": "women-120972"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-132132",
+          "women-120972"
+        ],
+        "games": [
+          [
+            11,
+            2
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T18:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g7"
+      },
+      {
+        "id": "women-g7-m2",
+        "draw": "women",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "women-133000"
+          },
+          {
+            "entry": "women-131966"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-133000",
+          "women-131966"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g7"
+      },
+      {
+        "id": "women-g7-m3",
+        "draw": "women",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "women-132132"
+          },
+          {
+            "entry": "women-133000"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-132132",
+          "women-133000"
+        ],
+        "games": [
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T20:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g7"
+      },
+      {
+        "id": "women-g7-m4",
+        "draw": "women",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "women-120972"
+          },
+          {
+            "entry": "women-131966"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-120972",
+          "women-131966"
+        ],
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T19:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g7"
+      },
+      {
+        "id": "women-g7-m5",
+        "draw": "women",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "women-132132"
+          },
+          {
+            "entry": "women-131966"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-132132",
+          "women-131966"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g7"
+      },
+      {
+        "id": "women-g7-m6",
+        "draw": "women",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "women-133000"
+          },
+          {
+            "entry": "women-120972"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-133000",
+          "women-120972"
+        ],
+        "games": [
+          [
+            15,
+            13
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T18:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g7"
+      },
+      {
+        "id": "women-g8-m1",
+        "draw": "women",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "women-123672"
+          },
+          {
+            "entry": "women-124584"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-123672",
+          "women-124584"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T20:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g8"
+      },
+      {
+        "id": "women-g8-m2",
+        "draw": "women",
+        "round": "小组赛第1轮",
+        "slots": [
+          {
+            "entry": "women-123977"
+          },
+          {
+            "entry": "women-123228"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-123977",
+          "women-123228"
+        ],
+        "games": [
+          [
+            11,
+            2
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-02-04",
+        "verification": {
+          "source_ids": [
+            "day-4",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-04T20:55:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g8"
+      },
+      {
+        "id": "women-g8-m3",
+        "draw": "women",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "women-123672"
+          },
+          {
+            "entry": "women-123977"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-123672",
+          "women-123977"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            3
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T18:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g8"
+      },
+      {
+        "id": "women-g8-m4",
+        "draw": "women",
+        "round": "小组赛第2轮",
+        "slots": [
+          {
+            "entry": "women-124584"
+          },
+          {
+            "entry": "women-123228"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-124584",
+          "women-123228"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "completed_date": "2026-02-05",
+        "verification": {
+          "source_ids": [
+            "day-5",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-05T18:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g8"
+      },
+      {
+        "id": "women-g8-m5",
+        "draw": "women",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "women-123672"
+          },
+          {
+            "entry": "women-123228"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-123672",
+          "women-123228"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T20:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g8"
+      },
+      {
+        "id": "women-g8-m6",
+        "draw": "women",
+        "round": "小组赛第3轮",
+        "slots": [
+          {
+            "entry": "women-123977"
+          },
+          {
+            "entry": "women-124584"
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-123977",
+          "women-124584"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-02-06",
+        "verification": {
+          "source_ids": [
+            "day-6",
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-06T18:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "group": "women-g8"
+      },
+      {
+        "id": "women-r16-1",
+        "draw": "women",
+        "round": "十六强",
+        "slots": [
+          {
+            "group_rank": [
+              "women-g1",
+              1
+            ]
+          },
+          {
+            "group_rank": [
+              "women-g6",
+              2
+            ]
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-131163",
+          "women-133814"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T11:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "women-r16-2",
+        "draw": "women",
+        "round": "十六强",
+        "slots": [
+          {
+            "group_rank": [
+              "women-g7",
+              2
+            ]
+          },
+          {
+            "group_rank": [
+              "women-g8",
+              1
+            ]
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-132132",
+          "women-123672"
+        ],
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "women-r16-3",
+        "draw": "women",
+        "round": "十六强",
+        "slots": [
+          {
+            "group_rank": [
+              "women-g5",
+              1
+            ]
+          },
+          {
+            "group_rank": [
+              "women-g2",
+              2
+            ]
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-124591",
+          "women-136309"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            8
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T13:20:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "women-r16-4",
+        "draw": "women",
+        "round": "十六强",
+        "slots": [
+          {
+            "group_rank": [
+              "women-g3",
+              2
+            ]
+          },
+          {
+            "group_rank": [
+              "women-g4",
+              1
+            ]
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-115543",
+          "women-135049"
+        ],
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            13
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T12:10:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "women-r16-5",
+        "draw": "women",
+        "round": "十六强",
+        "slots": [
+          {
+            "group_rank": [
+              "women-g3",
+              1
+            ]
+          },
+          {
+            "group_rank": [
+              "women-g4",
+              2
+            ]
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-121403",
+          "women-206252"
+        ],
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            5
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T12:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "women-r16-6",
+        "draw": "women",
+        "round": "十六强",
+        "slots": [
+          {
+            "group_rank": [
+              "women-g1",
+              2
+            ]
+          },
+          {
+            "group_rank": [
+              "women-g6",
+              1
+            ]
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-136987",
+          "women-136711"
+        ],
+        "games": [
+          [
+            3,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T13:55:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "women-r16-7",
+        "draw": "women",
+        "round": "十六强",
+        "slots": [
+          {
+            "group_rank": [
+              "women-g7",
+              1
+            ]
+          },
+          {
+            "group_rank": [
+              "women-g8",
+              2
+            ]
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-133000",
+          "women-123977"
+        ],
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T11:35:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "women-r16-8",
+        "draw": "women",
+        "round": "十六强",
+        "slots": [
+          {
+            "group_rank": [
+              "women-g5",
+              2
+            ]
+          },
+          {
+            "group_rank": [
+              "women-g2",
+              1
+            ]
+          }
+        ],
+        "rule": "bo5",
+        "status": "completed",
+        "result_for": [
+          "women-124110",
+          "women-121411"
+        ],
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T12:45:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "women-qf-1",
+        "draw": "women",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "women-r16-1"
+          },
+          {
+            "winner": "women-r16-2"
+          }
+        ],
+        "rule": "bo7",
+        "status": "completed",
+        "result_for": [
+          "women-131163",
+          "women-132132"
+        ],
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "women-qf-2",
+        "draw": "women",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "women-r16-3"
+          },
+          {
+            "winner": "women-r16-4"
+          }
+        ],
+        "rule": "bo7",
+        "status": "completed",
+        "result_for": [
+          "women-124591",
+          "women-135049"
+        ],
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            4,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "women-qf-3",
+        "draw": "women",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "women-r16-5"
+          },
+          {
+            "winner": "women-r16-6"
+          }
+        ],
+        "rule": "bo7",
+        "status": "completed",
+        "result_for": [
+          "women-121403",
+          "women-136711"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "women-qf-4",
+        "draw": "women",
+        "round": "四分之一决赛",
+        "slots": [
+          {
+            "winner": "women-r16-7"
+          },
+          {
+            "winner": "women-r16-8"
+          }
+        ],
+        "rule": "bo7",
+        "status": "completed",
+        "result_for": [
+          "women-123977",
+          "women-121411"
+        ],
+        "games": [
+          [
+            1,
+            11
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-07",
+        "verification": {
+          "source_ids": [
+            "day-7",
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-07T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "women-sf-1",
+        "draw": "women",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "women-qf-1"
+          },
+          {
+            "winner": "women-qf-2"
+          }
+        ],
+        "rule": "bo7",
+        "status": "completed",
+        "result_for": [
+          "women-131163",
+          "women-135049"
+        ],
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "completed_date": "2026-02-08",
+        "verification": {
+          "source_ids": [
+            "day-8",
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-08T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "women-sf-2",
+        "draw": "women",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "women-qf-3"
+          },
+          {
+            "winner": "women-qf-4"
+          }
+        ],
+        "rule": "bo7",
+        "status": "completed",
+        "result_for": [
+          "women-136711",
+          "women-121411"
+        ],
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            8,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-08",
+        "verification": {
+          "source_ids": [
+            "day-8",
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-08T12:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "women-final-1",
+        "draw": "women",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "women-sf-1"
+          },
+          {
+            "winner": "women-sf-2"
+          }
+        ],
+        "rule": "bo7",
+        "status": "completed",
+        "result_for": [
+          "women-131163",
+          "women-121411"
+        ],
+        "games": [
+          [
+            11,
+            2
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            13,
+            11
+          ]
+        ],
+        "completed_date": "2026-02-08",
+        "verification": {
+          "source_ids": [
+            "day-8",
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-08T19:30:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      },
+      {
+        "id": "women-bronze-1",
+        "draw": "women",
+        "round": "铜牌赛",
+        "slots": [
+          {
+            "entry": "women-135049"
+          },
+          {
+            "entry": "women-136711"
+          }
+        ],
+        "rule": "bo7",
+        "status": "completed",
+        "result_for": [
+          "women-135049",
+          "women-136711"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "completed_date": "2026-02-08",
+        "verification": {
+          "source_ids": [
+            "day-8",
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        },
+        "scheduled_at": "2026-02-08T18:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "draw-W"
+          ],
+          "verified_at": "2026-12-18T09:01:50+08:00"
+        }
+      }
+    ],
+    "layout": {
+      "men": {
+        "rounds": {
+          "main": [
+            [
+              "men-r16-1",
+              "men-r16-2",
+              "men-r16-3",
+              "men-r16-4",
+              "men-r16-5",
+              "men-r16-6",
+              "men-r16-7",
+              "men-r16-8"
+            ],
+            [
+              "men-qf-1",
+              "men-qf-2",
+              "men-qf-3",
+              "men-qf-4"
+            ],
+            [
+              "men-sf-1",
+              "men-sf-2"
+            ],
+            [
+              "men-final-1"
+            ]
+          ],
+          "placement": [
+            [
+              "men-bronze-1"
+            ]
+          ]
+        },
+        "sections": {
+          "men-bronze-1": "placement"
+        }
+      },
+      "women": {
+        "rounds": {
+          "main": [
+            [
+              "women-r16-1",
+              "women-r16-2",
+              "women-r16-3",
+              "women-r16-4",
+              "women-r16-5",
+              "women-r16-6",
+              "women-r16-7",
+              "women-r16-8"
+            ],
+            [
+              "women-qf-1",
+              "women-qf-2",
+              "women-qf-3",
+              "women-qf-4"
+            ],
+            [
+              "women-sf-1",
+              "women-sf-2"
+            ],
+            [
+              "women-final-1"
+            ]
+          ],
+          "placement": [
+            [
+              "women-bronze-1"
+            ]
+          ]
+        },
+        "sections": {
+          "women-bronze-1": "placement"
+        }
+      }
+    }
+  }
+}

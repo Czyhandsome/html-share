@@ -196,6 +196,10 @@
       "name": "科威特",
       "flag": "4x3/kw.svg"
     },
+    "LBN": {
+      "name": "黎巴嫩",
+      "flag": "4x3/lb.svg"
+    },
     "LTU": {
       "name": "立陶宛",
       "flag": "4x3/lt.svg"
@@ -331,6 +335,10 @@
     "SWE": {
       "name": "瑞典",
       "flag": "4x3/se.svg"
+    },
+    "SYR": {
+      "name": "叙利亚",
+      "flag": "4x3/sy.svg"
     },
     "THA": {
       "name": "泰国",
