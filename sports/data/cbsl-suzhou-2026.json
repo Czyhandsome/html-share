@@ -11,13 +11,14 @@
     "苏州奥体中心体育馆 · 常规赛第 8–10 轮。本页只覆盖苏州站 12 场团体对阵，不作全季积分排名。",
     "时间为北京时间；同一时段有两场团体赛，场地号、项目和出场以官方临场公告为准。常规赛打满五场，单场采用三局两胜、每局 15 分，14 平后需净胜两分，21 分封顶。",
     "12 月 18 日首日四场已有优酷预约入口，见各场详情或下方来源；开赛前未验证播放。",
-    "12 月 18 日 18:30 晚场官方已公布出场：1 号场瑞昌–青岛、2 号场江苏–浙江。顺序为女双、女单、混双、男单、男双，名单为赛前公布，实际出场及比分待核。"
+    "12 月 18 日 18:30 晚场官方已公布出场：1 号场瑞昌–青岛、2 号场江苏–浙江。顺序为女双、女单、混双、男单、男双，名单为赛前公布，实际出场及比分待核。",
+    "12 月 18 日 13:30 午场亦已按联赛赛前对阵表录入：1 号场湖南–厦门、2 号场深圳–辽宁；实际出场和比分仍待核实。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026–2027 中国羽毛球俱乐部超级联赛 · 苏州站",
-      "snapshot_at": "2026-12-18T14:04:20+08:00",
+      "snapshot_at": "2026-12-18T14:31:21+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -33,28 +34,152 @@
         "name": "深圳李宁羽众",
         "draw": "mixed-team",
         "team": "CHN",
-        "players": []
+        "players": [
+          {
+            "id": "shenzhen-p1",
+            "name": "罗意"
+          },
+          {
+            "id": "shenzhen-p2",
+            "name": "谭可萱"
+          },
+          {
+            "id": "shenzhen-p3",
+            "name": "邬洛愉"
+          },
+          {
+            "id": "shenzhen-p4",
+            "name": "刘阳"
+          },
+          {
+            "id": "shenzhen-p5",
+            "name": "朱轩辰"
+          },
+          {
+            "id": "shenzhen-p6",
+            "name": "吴拓斌"
+          },
+          {
+            "id": "shenzhen-p7",
+            "name": "石嘉俊"
+          }
+        ]
       },
       {
         "id": "liaoning",
         "name": "辽宁",
         "draw": "mixed-team",
         "team": "CHN",
-        "players": []
+        "players": [
+          {
+            "id": "liaoning-p1",
+            "name": "李华洲"
+          },
+          {
+            "id": "liaoning-p2",
+            "name": "张煜晗"
+          },
+          {
+            "id": "liaoning-p3",
+            "name": "刘雨馨"
+          },
+          {
+            "id": "liaoning-p4",
+            "name": "林诗博"
+          },
+          {
+            "id": "liaoning-p5",
+            "name": "徐佳妮"
+          },
+          {
+            "id": "liaoning-p6",
+            "name": "牛渤然"
+          },
+          {
+            "id": "liaoning-p7",
+            "name": "郭睿阳"
+          },
+          {
+            "id": "liaoning-p8",
+            "name": "冯子峻"
+          }
+        ]
       },
       {
         "id": "hunan",
         "name": "湖南羽辉",
         "draw": "mixed-team",
         "team": "CHN",
-        "players": []
+        "players": [
+          {
+            "id": "hunan-p1",
+            "name": "张芷涵"
+          },
+          {
+            "id": "hunan-p2",
+            "name": "向芋锦"
+          },
+          {
+            "id": "hunan-p3",
+            "name": "涂依娜"
+          },
+          {
+            "id": "hunan-p4",
+            "name": "夏昊亮"
+          },
+          {
+            "id": "hunan-p5",
+            "name": "张芷睿"
+          },
+          {
+            "id": "hunan-p6",
+            "name": "高博帅"
+          },
+          {
+            "id": "hunan-p7",
+            "name": "彭家琦"
+          }
+        ]
       },
       {
         "id": "xiamen",
         "name": "厦门银行",
         "draw": "mixed-team",
         "team": "CHN",
-        "players": []
+        "players": [
+          {
+            "id": "xiamen-p1",
+            "name": "谭宁"
+          },
+          {
+            "id": "xiamen-p2",
+            "name": "魏玥玥"
+          },
+          {
+            "id": "xiamen-p3",
+            "name": "瓦尔达尼"
+          },
+          {
+            "id": "xiamen-p4",
+            "name": "冯彦哲"
+          },
+          {
+            "id": "xiamen-p5",
+            "name": "黄东萍"
+          },
+          {
+            "id": "xiamen-p6",
+            "name": "董天尧"
+          },
+          {
+            "id": "xiamen-p7",
+            "name": "何济霆"
+          },
+          {
+            "id": "xiamen-p8",
+            "name": "胡珂源"
+          }
+        ]
       },
       {
         "id": "ruichang",
@@ -282,6 +407,13 @@
         "url": "https://wx3.sinaimg.cn/middle/e340b5bagy1ik459uwuzoj20xr10k7dt.jpg",
         "kind": "official",
         "family": "cbsl"
+      },
+      {
+        "id": "cbsl-r8-afternoon-lineup",
+        "label": "羽超联赛官方：12 月 18 日午场出场对阵表（XT29、XT30）",
+        "url": "https://wx2.sinaimg.cn/cmw960/e340b5bagy1ik458v17djj20yf11o7d1.jpg",
+        "kind": "official",
+        "family": "cbsl"
       }
     ],
     "rules": {
@@ -364,11 +496,106 @@
           "source_ids": [
             "cbsl-suzhou-official",
             "cn-suzhou-18",
-            "youku-shenzhen-liaoning"
+            "youku-shenzhen-liaoning",
+            "cbsl-r8-afternoon-lineup"
           ],
-          "verified_at": "2026-12-14T10:04:56+08:00"
+          "verified_at": "2026-12-18T14:31:21+08:00"
         },
-        "blocker": "终场比分待核实。"
+        "blocker": "终场比分待核实。",
+        "court": 2,
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "shenzhen-p1",
+                "shenzhen-p2"
+              ],
+              [
+                "liaoning-p1",
+                "liaoning-p2"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-afternoon-lineup"
+              ],
+              "verified_at": "2026-12-18T14:31:21+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "shenzhen-p3"
+              ],
+              [
+                "liaoning-p3"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-afternoon-lineup"
+              ],
+              "verified_at": "2026-12-18T14:31:21+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "shenzhen-p4",
+                "shenzhen-p2"
+              ],
+              [
+                "liaoning-p4",
+                "liaoning-p5"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-afternoon-lineup"
+              ],
+              "verified_at": "2026-12-18T14:31:21+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "shenzhen-p5"
+              ],
+              [
+                "liaoning-p6"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-afternoon-lineup"
+              ],
+              "verified_at": "2026-12-18T14:31:21+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "shenzhen-p6",
+                "shenzhen-p7"
+              ],
+              [
+                "liaoning-p7",
+                "liaoning-p8"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-afternoon-lineup"
+              ],
+              "verified_at": "2026-12-18T14:31:21+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "r8-hunan-xiamen",
@@ -388,11 +615,106 @@
           "source_ids": [
             "cbsl-suzhou-official",
             "cn-suzhou-18",
-            "youku-hunan-xiamen"
+            "youku-hunan-xiamen",
+            "cbsl-r8-afternoon-lineup"
           ],
-          "verified_at": "2026-12-14T10:04:56+08:00"
+          "verified_at": "2026-12-18T14:31:21+08:00"
         },
-        "blocker": "终场比分待核实。"
+        "blocker": "终场比分待核实。",
+        "court": 1,
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "hunan-p1",
+                "hunan-p2"
+              ],
+              [
+                "xiamen-p1",
+                "xiamen-p2"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-afternoon-lineup"
+              ],
+              "verified_at": "2026-12-18T14:31:21+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "hunan-p3"
+              ],
+              [
+                "xiamen-p3"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-afternoon-lineup"
+              ],
+              "verified_at": "2026-12-18T14:31:21+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "hunan-p4",
+                "hunan-p5"
+              ],
+              [
+                "xiamen-p4",
+                "xiamen-p5"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-afternoon-lineup"
+              ],
+              "verified_at": "2026-12-18T14:31:21+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "hunan-p6"
+              ],
+              [
+                "xiamen-p6"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-afternoon-lineup"
+              ],
+              "verified_at": "2026-12-18T14:31:21+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "hunan-p7",
+                "hunan-p6"
+              ],
+              [
+                "xiamen-p7",
+                "xiamen-p8"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-afternoon-lineup"
+              ],
+              "verified_at": "2026-12-18T14:31:21+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "r8-ruichang-qingdao",
