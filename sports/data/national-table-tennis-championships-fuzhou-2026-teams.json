@@ -19,13 +19,14 @@
     "福州市体育局公布 12 月 19 日女团半决赛 10:00、男团半决赛 17:00（北京时间），具名对阵及台号待赛程确认。男团四分之一决赛还缺浙江对河南的终场确认。",
     "小组赛覆盖首日男团、女团各 22 场，及第三轮福建男女两场对阵和河南男队 3:1 四川丰谷。河南场的逐局得分待核实，其余小组对阵和赛果不完整。",
     "首日赛程所列时间为北京时间「不晚于」，不是实际开球时间。团体赛五盘单打，先赢三盘结束。",
-    "广东对黑龙江女二队原赛程列 9 号台，咪咕终场画面显示实际在 13 号台。"
+    "广东对黑龙江女二队原赛程列 9 号台，咪咕终场画面显示实际在 13 号台。",
+    "央视频已公布 12 月 19 日团体半决赛（北京时间）：10:00 女团，甘肃 vs 湖北、江苏女一 vs 河南；17:00 男团，北京男一 vs 浙江男一、广东男一 vs 青海米粒。下方赛卡保留原签表晋级引用，部分上轮比分未完整核验，签位暂显示上轮胜者。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 福州全国乒乓球锦标赛 · 团体",
-      "snapshot_at": "2026-12-18T20:32:30+08:00",
+      "snapshot_at": "2026-12-18T22:01:00+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -1188,6 +1189,20 @@
         "url": "https://tyj.fuzhou.gov.cn/zwgk/gzdt/202612/t20261211_5402761.htm",
         "kind": "official",
         "family": "fuzhou-sports"
+      },
+      {
+        "id": "yangshipin-semifinals-1219",
+        "label": "央视频：12 月 19 日全锦赛男、女团体半决赛四组对阵",
+        "url": "https://m.yangshipin.cn/static/match/schedule_center.html?matchid=ITTFWTTTC2026&subtabid=71juqifwey&tabid=blcs1k0gp7",
+        "kind": "official",
+        "family": "yangshipin"
+      },
+      {
+        "id": "sina-zj-hen-qf-1218",
+        "label": "新浪体育 12 月 18 日比分板：浙江男团对河南男团",
+        "url": "https://match.sports.sina.com.cn/livecast/show_date.php?date=2026-12-18",
+        "kind": "independent",
+        "family": "sina"
       }
     ],
     "rules": {
@@ -4439,7 +4454,7 @@
           ],
           "verified_at": "2026-12-18T12:32:29+08:00"
         },
-        "blocker": "本轮终场比分待核实。"
+        "blocker": "央视频半决赛赛程已确认浙江男一晋级。新浪比分板报浙江 3:2 河南，团体比分仍待第二来源或官方终场核验。"
       },
       {
         "id": "men-qf-03",
@@ -4712,6 +4727,94 @@
           }
         },
         "completed_date": "2026-12-18"
+      },
+      {
+        "id": "women-sf-01",
+        "stage": "women-knockout",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "women-qf-01"
+          },
+          {
+            "winner": "women-qf-02"
+          }
+        ],
+        "scheduled_at": "2026-12-19T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-semifinals-1219",
+            "fuzhou-sports-knockout-times"
+          ],
+          "verified_at": "2026-12-18T22:01:00+08:00"
+        },
+        "blocker": "央视频已确认：甘肃女队 vs 湖北女队。"
+      },
+      {
+        "id": "women-sf-02",
+        "stage": "women-knockout",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "women-qf-03"
+          },
+          {
+            "winner": "women-qf-04"
+          }
+        ],
+        "scheduled_at": "2026-12-19T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-semifinals-1219",
+            "fuzhou-sports-knockout-times"
+          ],
+          "verified_at": "2026-12-18T22:01:00+08:00"
+        },
+        "blocker": "央视频已确认：江苏女一队 vs 河南女队。"
+      },
+      {
+        "id": "men-sf-01",
+        "stage": "men-knockout",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "men-qf-01"
+          },
+          {
+            "winner": "men-qf-02"
+          }
+        ],
+        "scheduled_at": "2026-12-19T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-semifinals-1219",
+            "fuzhou-sports-knockout-times"
+          ],
+          "verified_at": "2026-12-18T22:01:00+08:00"
+        },
+        "blocker": "央视频已确认：北京男一队 vs 浙江男一队。"
+      },
+      {
+        "id": "men-sf-02",
+        "stage": "men-knockout",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "men-qf-03"
+          },
+          {
+            "winner": "men-qf-04"
+          }
+        ],
+        "scheduled_at": "2026-12-19T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-semifinals-1219",
+            "fuzhou-sports-knockout-times"
+          ],
+          "verified_at": "2026-12-18T22:01:00+08:00"
+        },
+        "blocker": "央视频已确认：广东男一队 vs 青海米粒男队。"
       }
     ],
     "qualifications": [
