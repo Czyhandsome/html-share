@@ -14,6 +14,7 @@
     "男团八强：北京男一队对辽宁男一队、浙江男一队对河南男队、广东男一队对福建杰沃男队、青海米粒男队对甘肃男队。",
     "女团八强：山东女一队对甘肃女队、湖北女队对广东女队、上海女一队对江苏女一队、四川女队对河南女队。",
     "央视频已确认团体八强赛三场终场：男团青海米粒 3:1 甘肃、北京男一队 3:1 辽宁男一队，女团甘肃 3:0 山东女一队。北京及甘肃女队的八分之一决赛终场比分仍待核实，暂保留八强签位的原晋级引用。青海场四盘依次为罗铮 0:3 赛林威、陈恒达 3:2 刘夜泊、陈磊欣 3:1 蔡伟、陈恒达 3:1 赛林威；逐局得分待核实。",
+    "央视频随后确认：湖北女队 3:1 广东女队，范姝涵第四盘 3:2 胜纵歌曼；广东男一队 3:1 福建杰沃男队，周启豪两盘分别 3:1 胜陈俊菘、3:0 胜马特。广东男团的八分之一决赛终场仍待官方来源确认，八强结果先列于此。",
     "小组赛覆盖首日男团、女团各 22 场，及第三轮福建男女两场对阵和河南男队 3:1 四川丰谷。河南场的逐局得分待核实，其余小组对阵和赛果不完整。",
     "首日赛程所列时间为北京时间「不晚于」，不是实际开球时间。团体赛五盘单打，先赢三盘结束。",
     "广东对黑龙江女二队原赛程列 9 号台，咪咕终场画面显示实际在 13 号台。"
@@ -22,7 +23,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 福州全国乒乓球锦标赛 · 团体",
-      "snapshot_at": "2026-12-18T19:33:00+08:00",
+      "snapshot_at": "2026-12-18T20:02:00+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -1161,6 +1162,13 @@
       {
         "id": "yangshipin-qf-final-1933",
         "label": "央视频：12 月 18 日全锦赛团体四分之一决赛终场及分盘赛果",
+        "url": "https://m.yangshipin.cn/static/match/schedule_center.html?matchid=ITTFWTTTC2026&subtabid=71juqifwey&tabid=blcs1k0gp7",
+        "kind": "official",
+        "family": "yangshipin"
+      },
+      {
+        "id": "yangshipin-qf-final-2002",
+        "label": "央视频：12 月 18 日女团湖北 3:1 广东、男团广东 3:1 福建，终场及分盘结果",
         "url": "https://m.yangshipin.cn/static/match/schedule_center.html?matchid=ITTFWTTTC2026&subtabid=71juqifwey&tabid=blcs1k0gp7",
         "kind": "official",
         "family": "yangshipin"
@@ -4437,7 +4445,7 @@
           ],
           "verified_at": "2026-12-18T12:32:29+08:00"
         },
-        "blocker": "本轮终场比分待核实。"
+        "blocker": "央视频已确认广东男一队 3:1 福建杰沃男队。广东对山东的上轮终场尚未取得可绑定签位的官方结果，暂保留晋级引用。"
       },
       {
         "id": "men-qf-04",
@@ -4598,9 +4606,36 @@
                 "w-gd-p3"
               ]
             ]
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "w-hub-p1"
+              ],
+              [
+                "w-gd-p1"
+              ]
+            ]
           }
         ],
-        "blocker": "本轮终场比分待核实。"
+        "official_result": {
+          "result_for": [
+            "w-hub",
+            "w-gd"
+          ],
+          "score": [
+            3,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "yangshipin-qf-final-2002"
+            ],
+            "verified_at": "2026-12-18T20:02:00+08:00"
+          }
+        },
+        "completed_date": "2026-12-18"
       },
       {
         "id": "women-qf-03",
