@@ -12,13 +12,14 @@
     "时间为北京时间；同一时段有两场团体赛，场地号、项目和出场以官方临场公告为准。常规赛打满五场，单场采用三局两胜、每局 15 分，14 平后需净胜两分，21 分封顶。",
     "12 月 18 日首日四场已有优酷预约入口，见各场详情或下方来源；开赛前未验证播放。",
     "12 月 18 日 18:30 晚场官方已公布出场：1 号场瑞昌–青岛、2 号场江苏–浙江。顺序为女双、女单、混双、男单、男双，名单为赛前公布，实际出场及比分待核。",
-    "12 月 18 日 13:30 午场亦已按联赛赛前对阵表录入：1 号场湖南–厦门、2 号场深圳–辽宁；实际出场和比分仍待核实。"
+    "12 月 18 日 13:30 午场亦已按联赛赛前对阵表录入：1 号场湖南–厦门、2 号场深圳–辽宁；实际出场和比分仍待核实。",
+    "第 8 轮下午两场总比分经优酷体育全场回放标题确认；逐局比分另行核实。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026–2027 中国羽毛球俱乐部超级联赛 · 苏州站",
-      "snapshot_at": "2026-12-18T14:31:21+08:00",
+      "snapshot_at": "2026-12-18T19:02:00+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -414,6 +415,20 @@
         "url": "https://wx2.sinaimg.cn/cmw960/e340b5bagy1ik458v17djj20yf11o7d1.jpg",
         "kind": "official",
         "family": "cbsl"
+      },
+      {
+        "id": "youku-final-r8-hunan-xiamen",
+        "label": "优酷体育 12 月 18 日第 8 轮全场回放：湖南羽辉 0:5 厦门银行",
+        "url": "https://v.youku.com/v_show/id_XNjU5NTQ5MzczMg==.html",
+        "kind": "official",
+        "family": "youku"
+      },
+      {
+        "id": "youku-final-r8-shenzhen-liaoning",
+        "label": "优酷体育 12 月 18 日第 8 轮全场回放：深圳羽众 3:2 辽宁",
+        "url": "https://v.youku.com/v_show/id_XNjU5NTQ4Nzc4NA==.html",
+        "kind": "official",
+        "family": "youku"
       }
     ],
     "rules": {
@@ -501,7 +516,6 @@
           ],
           "verified_at": "2026-12-18T14:31:21+08:00"
         },
-        "blocker": "终场比分待核实。",
         "court": 2,
         "matches": [
           {
@@ -595,7 +609,24 @@
               "verified_at": "2026-12-18T14:31:21+08:00"
             }
           }
-        ]
+        ],
+        "official_result": {
+          "result_for": [
+            "shenzhen",
+            "liaoning"
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "youku-final-r8-shenzhen-liaoning"
+            ],
+            "verified_at": "2026-12-18T19:02:00+08:00"
+          }
+        },
+        "completed_date": "2026-12-18"
       },
       {
         "id": "r8-hunan-xiamen",
@@ -620,7 +651,6 @@
           ],
           "verified_at": "2026-12-18T14:31:21+08:00"
         },
-        "blocker": "终场比分待核实。",
         "court": 1,
         "matches": [
           {
@@ -714,7 +744,24 @@
               "verified_at": "2026-12-18T14:31:21+08:00"
             }
           }
-        ]
+        ],
+        "official_result": {
+          "result_for": [
+            "hunan",
+            "xiamen"
+          ],
+          "score": [
+            0,
+            5
+          ],
+          "verification": {
+            "source_ids": [
+              "youku-final-r8-hunan-xiamen"
+            ],
+            "verified_at": "2026-12-18T19:02:00+08:00"
+          }
+        },
+        "completed_date": "2026-12-18"
       },
       {
         "id": "r8-ruichang-qingdao",
@@ -832,7 +879,8 @@
               "verified_at": "2026-12-18T14:04:20+08:00"
             }
           }
-        ]
+        ],
+        "blocker": "晚场终场比分待核实。"
       },
       {
         "id": "r8-jiangsu-zhejiang",
@@ -950,7 +998,8 @@
               "verified_at": "2026-12-18T14:04:20+08:00"
             }
           }
-        ]
+        ],
+        "blocker": "晚场终场比分待核实。"
       },
       {
         "id": "r9-shenzhen-xiamen",
