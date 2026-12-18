@@ -9,14 +9,15 @@
   },
   "notices": [
     "苏州奥体中心体育馆 · 常规赛第 8–10 轮。本页只覆盖苏州站 12 场团体对阵，不作全季积分排名。",
-    "时间为北京时间；同一时段有两场团体赛，场地号、单场项目和出场阵容待官方当日确认。常规赛打满五场，单场采用三局两胜、每局 15 分，14 平后需净胜两分，21 分封顶。",
-    "12 月 18 日首日四场已有优酷预约入口，见各场详情或下方来源；开赛前未验证播放。"
+    "时间为北京时间；同一时段有两场团体赛，场地号、项目和出场以官方临场公告为准。常规赛打满五场，单场采用三局两胜、每局 15 分，14 平后需净胜两分，21 分封顶。",
+    "12 月 18 日首日四场已有优酷预约入口，见各场详情或下方来源；开赛前未验证播放。",
+    "12 月 18 日 18:30 晚场官方已公布出场：1 号场瑞昌–青岛、2 号场江苏–浙江。顺序为女双、女单、混双、男单、男双，名单为赛前公布，实际出场及比分待核。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026–2027 中国羽毛球俱乐部超级联赛 · 苏州站",
-      "snapshot_at": "2026-12-15T08:01:08+08:00",
+      "snapshot_at": "2026-12-18T14:04:20+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -60,28 +61,148 @@
         "name": "瑞昌李宁羽球学院",
         "draw": "mixed-team",
         "team": "CHN",
-        "players": []
+        "players": [
+          {
+            "id": "ruichang-p1",
+            "name": "张殊贤"
+          },
+          {
+            "id": "ruichang-p2",
+            "name": "罗徐敏"
+          },
+          {
+            "id": "ruichang-p3",
+            "name": "王祉怡"
+          },
+          {
+            "id": "ruichang-p4",
+            "name": "高家炫"
+          },
+          {
+            "id": "ruichang-p5",
+            "name": "黄可欣"
+          },
+          {
+            "id": "ruichang-p6",
+            "name": "廖汉琦"
+          },
+          {
+            "id": "ruichang-p7",
+            "name": "吴世飞"
+          },
+          {
+            "id": "ruichang-p8",
+            "name": "伊祖丁"
+          }
+        ]
       },
       {
         "id": "qingdao",
         "name": "青岛仁洲",
         "draw": "mixed-team",
         "team": "CHN",
-        "players": []
+        "players": [
+          {
+            "id": "qingdao-p1",
+            "name": "王子萌"
+          },
+          {
+            "id": "qingdao-p2",
+            "name": "唐睿芝"
+          },
+          {
+            "id": "qingdao-p3",
+            "name": "李文珊"
+          },
+          {
+            "id": "qingdao-p4",
+            "name": "蒋振邦"
+          },
+          {
+            "id": "qingdao-p5",
+            "name": "张驰"
+          },
+          {
+            "id": "qingdao-p6",
+            "name": "李卓耀"
+          },
+          {
+            "id": "qingdao-p7",
+            "name": "梁伟铿"
+          }
+        ]
       },
       {
         "id": "jiangsu",
         "name": "江苏羽超",
         "draw": "mixed-team",
         "team": "CHN",
-        "players": []
+        "players": [
+          {
+            "id": "jiangsu-p1",
+            "name": "鲍骊婧"
+          },
+          {
+            "id": "jiangsu-p2",
+            "name": "史思宸"
+          },
+          {
+            "id": "jiangsu-p3",
+            "name": "孙俪元"
+          },
+          {
+            "id": "jiangsu-p4",
+            "name": "郑惟罡"
+          },
+          {
+            "id": "jiangsu-p5",
+            "name": "徐跻宁"
+          },
+          {
+            "id": "jiangsu-p6",
+            "name": "徐满文天"
+          }
+        ]
       },
       {
         "id": "zhejiang",
         "name": "浙江竞体",
         "draw": "mixed-team",
         "team": "CHN",
-        "players": []
+        "players": [
+          {
+            "id": "zhejiang-p1",
+            "name": "覃诗洋"
+          },
+          {
+            "id": "zhejiang-p2",
+            "name": "刘嘉悦"
+          },
+          {
+            "id": "zhejiang-p3",
+            "name": "陈奕诺"
+          },
+          {
+            "id": "zhejiang-p4",
+            "name": "朱一珺"
+          },
+          {
+            "id": "zhejiang-p5",
+            "name": "章文筱"
+          },
+          {
+            "id": "zhejiang-p6",
+            "name": "孙超"
+          },
+          {
+            "id": "zhejiang-p7",
+            "name": "谢浩南"
+          },
+          {
+            "id": "zhejiang-p8",
+            "name": "陈旭君"
+          }
+        ]
       }
     ],
     "sources": [
@@ -154,6 +275,13 @@
         "url": "https://vku.youku.com/live/ilproom?id=8221588",
         "kind": "official",
         "family": "youku"
+      },
+      {
+        "id": "cbsl-r8-evening-lineup",
+        "label": "羽超联赛官方：12 月 18 日晚场出场对阵表（XT31、XT32）",
+        "url": "https://wx3.sinaimg.cn/middle/e340b5bagy1ik459uwuzoj20xr10k7dt.jpg",
+        "kind": "official",
+        "family": "cbsl"
       }
     ],
     "rules": {
@@ -239,7 +367,8 @@
             "youku-shenzhen-liaoning"
           ],
           "verified_at": "2026-12-14T10:04:56+08:00"
-        }
+        },
+        "blocker": "终场比分待核实。"
       },
       {
         "id": "r8-hunan-xiamen",
@@ -262,7 +391,8 @@
             "youku-hunan-xiamen"
           ],
           "verified_at": "2026-12-14T10:04:56+08:00"
-        }
+        },
+        "blocker": "终场比分待核实。"
       },
       {
         "id": "r8-ruichang-qingdao",
@@ -282,10 +412,105 @@
           "source_ids": [
             "cbsl-suzhou-official",
             "cn-suzhou-18",
-            "youku-ruichang-qingdao"
+            "youku-ruichang-qingdao",
+            "cbsl-r8-evening-lineup"
           ],
-          "verified_at": "2026-12-14T10:04:56+08:00"
-        }
+          "verified_at": "2026-12-18T14:04:20+08:00"
+        },
+        "court": 1,
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "ruichang-p1",
+                "ruichang-p2"
+              ],
+              [
+                "qingdao-p1",
+                "qingdao-p2"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-evening-lineup"
+              ],
+              "verified_at": "2026-12-18T14:04:20+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "ruichang-p3"
+              ],
+              [
+                "qingdao-p3"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-evening-lineup"
+              ],
+              "verified_at": "2026-12-18T14:04:20+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "ruichang-p4",
+                "ruichang-p5"
+              ],
+              [
+                "qingdao-p4",
+                "qingdao-p5"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-evening-lineup"
+              ],
+              "verified_at": "2026-12-18T14:04:20+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "ruichang-p6"
+              ],
+              [
+                "qingdao-p6"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-evening-lineup"
+              ],
+              "verified_at": "2026-12-18T14:04:20+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "ruichang-p7",
+                "ruichang-p8"
+              ],
+              [
+                "qingdao-p7",
+                "qingdao-p4"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-evening-lineup"
+              ],
+              "verified_at": "2026-12-18T14:04:20+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "r8-jiangsu-zhejiang",
@@ -305,10 +530,105 @@
           "source_ids": [
             "cbsl-suzhou-official",
             "cn-suzhou-18",
-            "youku-jiangsu-zhejiang"
+            "youku-jiangsu-zhejiang",
+            "cbsl-r8-evening-lineup"
           ],
-          "verified_at": "2026-12-14T10:04:56+08:00"
-        }
+          "verified_at": "2026-12-18T14:04:20+08:00"
+        },
+        "court": 2,
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "jiangsu-p1",
+                "jiangsu-p2"
+              ],
+              [
+                "zhejiang-p1",
+                "zhejiang-p2"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-evening-lineup"
+              ],
+              "verified_at": "2026-12-18T14:04:20+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "jiangsu-p3"
+              ],
+              [
+                "zhejiang-p3"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-evening-lineup"
+              ],
+              "verified_at": "2026-12-18T14:04:20+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "jiangsu-p4",
+                "jiangsu-p2"
+              ],
+              [
+                "zhejiang-p4",
+                "zhejiang-p5"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-evening-lineup"
+              ],
+              "verified_at": "2026-12-18T14:04:20+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "jiangsu-p5"
+              ],
+              [
+                "zhejiang-p6"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-evening-lineup"
+              ],
+              "verified_at": "2026-12-18T14:04:20+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "jiangsu-p4",
+                "jiangsu-p6"
+              ],
+              [
+                "zhejiang-p7",
+                "zhejiang-p8"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-r8-evening-lineup"
+              ],
+              "verified_at": "2026-12-18T14:04:20+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "r9-shenzhen-xiamen",
