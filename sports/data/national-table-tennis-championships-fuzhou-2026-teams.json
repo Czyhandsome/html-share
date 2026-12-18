@@ -10,7 +10,9 @@
   "notices": [
     "12 月 18 日男女团 16 场八分之一决赛均已与央视频赛事日程对照，优酷另列 10 场具名预约。09:00 为赛事场次，不代表逐盘实际开球时间；台号及其余场次出场阵容待核实。",
     "央视频终场：青海米粒男队 3:1 天津银河男一队。按天津在前，四盘依次为王楷博 1:3 陈恒达、高杨 3:1 罗铮、蒋世辉 1:3 陈磊欣、高杨 1:3 陈恒达；逐局得分待核实。",
-    "12 月 18 日 17:00 为团体四分之一决赛场次。后续对阵及晋级关系待官方资料确认，暂不填入。",
+    "12 月 18 日 17:00，央视频已公布 8 场团体四分之一决赛。签表保留八分之一决赛的胜者引用；上轮总比分未核实的签位暂显示待定，下列已公布对阵可用于观赛。",
+    "男团八强：北京男一队对辽宁男一队、浙江男一队对河南男队、广东男一队对福建杰沃男队、青海米粒男队对甘肃男队。",
+    "女团八强：山东队对甘肃女队、湖北女队对广东女队、上海女一队对江苏女一队、四川女队对河南女队。央视频未注明晋级的山东队是一队还是二队，暂不区分。",
     "小组赛覆盖首日男团、女团各 22 场，及第三轮福建男女两场对阵和河南男队 3:1 四川丰谷。河南场的逐局得分待核实，其余小组对阵和赛果不完整。",
     "首日赛程所列时间为北京时间「不晚于」，不是实际开球时间。团体赛五盘单打，先赢三盘结束。",
     "广东对黑龙江女二队原赛程列 9 号台，咪咕终场画面显示实际在 13 号台。"
@@ -19,7 +21,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 福州全国乒乓球锦标赛 · 团体",
-      "snapshot_at": "2026-12-18T11:59:43+08:00",
+      "snapshot_at": "2026-12-18T12:32:29+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -1057,6 +1059,13 @@
         "url": "https://www.sina.cn/news/detail/5377173173044964.html",
         "kind": "independent",
         "family": "weibo-courtside-monkey"
+      },
+      {
+        "id": "yangshipin-qf",
+        "label": "央视频：12 月 18 日 17:00 男女团四分之一决赛具名排期",
+        "url": "https://m.yangshipin.cn/static/match/schedule_center.html?matchid=ITTFWTTTC2026&subtabid=71juqifwey&tabid=blcs1k0gp7",
+        "kind": "official",
+        "family": "yangshipin"
       }
     ],
     "rules": {
@@ -4089,6 +4098,174 @@
           "verified_at": "2026-12-18T07:03:30+08:00"
         },
         "blocker": "已过公布场次时间，终场比分待核实。"
+      },
+      {
+        "id": "men-qf-01",
+        "stage": "men-knockout",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "winner": "men-r16-01"
+          },
+          {
+            "winner": "men-r16-02"
+          }
+        ],
+        "scheduled_at": "2026-12-18T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-qf",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T12:32:29+08:00"
+        }
+      },
+      {
+        "id": "men-qf-02",
+        "stage": "men-knockout",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "winner": "men-r16-03"
+          },
+          {
+            "winner": "men-r16-04"
+          }
+        ],
+        "scheduled_at": "2026-12-18T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-qf",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T12:32:29+08:00"
+        }
+      },
+      {
+        "id": "men-qf-03",
+        "stage": "men-knockout",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "winner": "men-r16-05"
+          },
+          {
+            "winner": "men-r16-06"
+          }
+        ],
+        "scheduled_at": "2026-12-18T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-qf",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T12:32:29+08:00"
+        }
+      },
+      {
+        "id": "men-qf-04",
+        "stage": "men-knockout",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "winner": "men-r16-07"
+          },
+          {
+            "winner": "men-r16-08"
+          }
+        ],
+        "scheduled_at": "2026-12-18T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-qf",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T12:32:29+08:00"
+        }
+      },
+      {
+        "id": "women-qf-01",
+        "stage": "women-knockout",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "winner": "women-r16-01"
+          },
+          {
+            "winner": "women-r16-02"
+          }
+        ],
+        "scheduled_at": "2026-12-18T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-qf",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T12:32:29+08:00"
+        }
+      },
+      {
+        "id": "women-qf-02",
+        "stage": "women-knockout",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "winner": "women-r16-04"
+          },
+          {
+            "winner": "women-r16-03"
+          }
+        ],
+        "scheduled_at": "2026-12-18T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-qf",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T12:32:29+08:00"
+        }
+      },
+      {
+        "id": "women-qf-03",
+        "stage": "women-knockout",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "winner": "women-r16-05"
+          },
+          {
+            "winner": "women-r16-06"
+          }
+        ],
+        "scheduled_at": "2026-12-18T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-qf",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T12:32:29+08:00"
+        }
+      },
+      {
+        "id": "women-qf-04",
+        "stage": "women-knockout",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "winner": "women-r16-07"
+          },
+          {
+            "winner": "women-r16-08"
+          }
+        ],
+        "scheduled_at": "2026-12-18T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "yangshipin-qf",
+            "r16-draw-order"
+          ],
+          "verified_at": "2026-12-18T12:32:29+08:00"
+        }
       }
     ],
     "qualifications": [
