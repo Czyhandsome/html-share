@@ -19,7 +19,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026–2027 中国羽毛球俱乐部超级联赛 · 苏州站",
-      "snapshot_at": "2026-12-18T19:02:00+08:00",
+      "snapshot_at": "2026-12-18T21:31:00+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -427,6 +427,20 @@
         "id": "youku-final-r8-shenzhen-liaoning",
         "label": "优酷体育 12 月 18 日第 8 轮全场回放：深圳羽众 3:2 辽宁",
         "url": "https://v.youku.com/v_show/id_XNjU5NTQ4Nzc4NA==.html",
+        "kind": "official",
+        "family": "youku"
+      },
+      {
+        "id": "youku-final-r8-ruichang-qingdao",
+        "label": "优酷体育 12 月 18 日第 8 轮全场回放：瑞昌学院 4:1 青岛仁洲",
+        "url": "https://v.youku.com/video?vid=XNjU5NTQ4OTA3Ng==&scm=20140719.manual.48558.native",
+        "kind": "official",
+        "family": "youku"
+      },
+      {
+        "id": "youku-final-r8-jiangsu-zhejiang",
+        "label": "优酷体育 12 月 18 日第 8 轮全场回放：江苏羽超 2:3 浙江竞体",
+        "url": "https://v.youku.com/video?vid=XNjU4NTk3MDIyOA==&scm=20140719.manual.48558.native",
         "kind": "official",
         "family": "youku"
       }
@@ -880,7 +894,23 @@
             }
           }
         ],
-        "blocker": "晚场终场比分待核实。"
+        "blocker": "晚场终场比分待核实。",
+        "official_result": {
+          "result_for": [
+            "ruichang",
+            "qingdao"
+          ],
+          "score": [
+            4,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "youku-final-r8-ruichang-qingdao"
+            ],
+            "verified_at": "2026-12-18T21:31:00+08:00"
+          }
+        }
       },
       {
         "id": "r8-jiangsu-zhejiang",
@@ -999,7 +1029,23 @@
             }
           }
         ],
-        "blocker": "晚场终场比分待核实。"
+        "blocker": "晚场终场比分待核实。",
+        "official_result": {
+          "result_for": [
+            "jiangsu",
+            "zhejiang"
+          ],
+          "score": [
+            2,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "youku-final-r8-jiangsu-zhejiang"
+            ],
+            "verified_at": "2026-12-18T21:31:00+08:00"
+          }
+        }
       },
       {
         "id": "r9-shenzhen-xiamen",
