@@ -10,7 +10,7 @@
   "notices": [
     "12 月 18 日男女团 16 场八分之一决赛均已与央视频赛事日程对照，优酷另列 10 场具名预约。09:00 为赛事场次，不代表逐盘实际开球时间；台号及其余场次出场阵容待核实。",
     "央视频终场：青海米粒男队 3:1 天津银河男一队。按天津在前，四盘依次为王楷博 1:3 陈恒达、高杨 3:1 罗铮、蒋世辉 1:3 陈磊欣、高杨 1:3 陈恒达；逐局得分待核实。",
-    "12 月 18 日 17:00，央视频已公布 8 场团体四分之一决赛。签表保留八分之一决赛的胜者引用；上轮总比分未核实的签位暂显示待定，下列已公布对阵可用于观赛。十六强已核实 10 场团体总比分（央视频 1 场、优酷官方集锦 9 场），其余 6 场待核实。",
+    "12 月 18 日 17:00，央视频已公布 8 场团体四分之一决赛。签表保留八分之一决赛的胜者引用；上轮总比分未核实的签位暂显示待定，下列已公布对阵可用于观赛。十六强已核实 12 场团体总比分（央视频 1 场、优酷官方集锦 11 场），其余 4 场待核实。",
     "男团八强：北京男一队对辽宁男一队、浙江男一队对河南男队、广东男一队对福建杰沃男队、青海米粒男队对甘肃男队。",
     "女团八强：山东女一队对甘肃女队、湖北女队对广东女队、上海女一队对江苏女一队、四川女队对河南女队。",
     "小组赛覆盖首日男团、女团各 22 场，及第三轮福建男女两场对阵和河南男队 3:1 四川丰谷。河南场的逐局得分待核实，其余小组对阵和赛果不完整。",
@@ -21,7 +21,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 福州全国乒乓球锦标赛 · 团体",
-      "snapshot_at": "2026-12-18T17:02:00+08:00",
+      "snapshot_at": "2026-12-18T18:01:00+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -1140,6 +1140,20 @@
         "id": "youku-final-women-r16-08",
         "label": "优酷官方赛事集锦：河南女队 3:1 河北女一队",
         "url": "https://v.youku.com/v_show/id_XNjYxOTQ2MTE1Ng==.html",
+        "kind": "official",
+        "family": "youku"
+      },
+      {
+        "id": "youku-final-men-r16-06",
+        "label": "优酷体育早场全场集锦：11 号桌 福建杰沃男队 3:2 河北男一队",
+        "url": "https://v.youku.com/v_show/id_XNjYyOTQ4MjYyOA==.html?scm=20140719.manual.48558.native",
+        "kind": "official",
+        "family": "youku"
+      },
+      {
+        "id": "youku-final-women-r16-07",
+        "label": "优酷体育早场全场集锦：14 号桌 辽宁女一队 0:3 四川女队",
+        "url": "https://v.youku.com/v_show/id_XNjYyOTQ3ODM2MA==.html?scm=20140719.manual.48558.native",
         "kind": "official",
         "family": "youku"
       }
@@ -3934,7 +3948,23 @@
           ],
           "verified_at": "2026-12-18T07:03:30+08:00"
         },
-        "blocker": "已过公布场次时间，终场比分待核实。"
+        "official_result": {
+          "result_for": [
+            "fj",
+            "heb"
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "youku-final-men-r16-06"
+            ],
+            "verified_at": "2026-12-18T18:01:00+08:00"
+          }
+        },
+        "completed_date": "2026-12-18"
       },
       {
         "id": "men-r16-07",
@@ -4279,7 +4309,23 @@
           ],
           "verified_at": "2026-12-18T07:03:30+08:00"
         },
-        "blocker": "已过公布场次时间，终场比分待核实。"
+        "official_result": {
+          "result_for": [
+            "w-ln",
+            "w-sc"
+          ],
+          "score": [
+            0,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "youku-final-women-r16-07"
+            ],
+            "verified_at": "2026-12-18T18:01:00+08:00"
+          }
+        },
+        "completed_date": "2026-12-18"
       },
       {
         "id": "women-r16-08",
