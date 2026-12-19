@@ -20,13 +20,14 @@
     "小组赛覆盖首日男团、女团各 22 场，及第三轮福建男女两场对阵和河南男队 3:1 四川丰谷。河南场的逐局得分待核实，其余小组对阵和赛果不完整。",
     "首日赛程所列时间为北京时间「不晚于」，不是实际开球时间。团体赛五盘单打，先赢三盘结束。",
     "广东对黑龙江女二队原赛程列 9 号台，咪咕终场画面显示实际在 13 号台。",
-    "央视频已公布 12 月 19 日团体半决赛（北京时间）：10:00 女团，甘肃 vs 湖北、江苏女一 vs 河南；17:00 男团，北京男一 vs 浙江男一、广东男一 vs 青海米粒。下方赛卡保留原签表晋级引用，部分上轮比分未完整核验，签位暂显示上轮胜者。"
+    "央视频已公布 12 月 19 日团体半决赛（北京时间）：10:00 女团，甘肃 vs 湖北、江苏女一 vs 河南；17:00 男团，北京男一 vs 浙江男一、广东男一 vs 青海米粒。下方赛卡保留原签表晋级引用，部分上轮比分未完整核验，签位暂显示上轮胜者。",
+    "女团决赛：12 月 20 日 10:00（北京时间），甘肃女队 vs 江苏李宁女一队。央视频确认两队半决赛均以 3:0 晋级，分盘比分见赛卡。早轮部分结果尚未完成签位绑定，决赛卡保留半决赛胜者引用。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 福州全国乒乓球锦标赛 · 团体",
-      "snapshot_at": "2026-12-19T10:30:00+08:00",
+      "snapshot_at": "2026-12-19T12:00:00+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -1210,6 +1211,13 @@
         "url": "https://match.sports.sina.com.cn/livecast/show_date.php?date=2026-12-18",
         "kind": "independent",
         "family": "sina"
+      },
+      {
+        "id": "yangshipin-women-sf-final-1219",
+        "label": "央视频：12 月 19 日女团半决赛两场终场及分盘比分",
+        "url": "https://m.yangshipin.cn/static/match/schedule_center.html?matchid=ITTFWTTTC2026&subtabid=71juqifwey&tabid=blcs1k0gp7",
+        "kind": "official",
+        "family": "yangshipin"
       }
     ],
     "rules": {
@@ -4755,7 +4763,7 @@
           ],
           "verified_at": "2026-12-18T22:01:00+08:00"
         },
-        "blocker": "央视频列出的前三盘：赵尚 vs 李益惠、刘高阳 vs 范姝涵、迟歌 vs 王晓楠。两队为甘肃女队、湖北女队，团体终场待核实。"
+        "blocker": "央视频终场：甘肃女队 3:0 湖北女队。赵尚 3:0 李益惠、刘高阳 3:1 范姝涵、迟歌 3:2 王晓楠。逐局得分待核实。"
       },
       {
         "id": "women-sf-02",
@@ -4777,7 +4785,7 @@
           ],
           "verified_at": "2026-12-18T22:01:00+08:00"
         },
-        "blocker": "央视频列出的前三盘：石洵瑶 vs 郭芮辰、蒯曼 vs 袁雪娇、赵王琪 vs 金梦妍。两队为江苏女一队、河南女队，团体终场待核实。"
+        "blocker": "央视频终场：江苏李宁女一队 3:0 河南女队。石洵瑶 3:0 郭芮辰、蒯曼 3:0 袁雪娇、赵王琪 3:2 金梦妍。逐局得分待核实。"
       },
       {
         "id": "men-sf-01",
@@ -4822,6 +4830,28 @@
           "verified_at": "2026-12-18T22:01:00+08:00"
         },
         "blocker": "央视频已确认：广东男一队 vs 青海米粒男队。"
+      },
+      {
+        "id": "women-final",
+        "stage": "women-knockout",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "women-sf-01"
+          },
+          {
+            "winner": "women-sf-02"
+          }
+        ],
+        "scheduled_at": "2026-12-20T10:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "fuzhou-sports-knockout-times",
+            "yangshipin-women-sf-final-1219"
+          ],
+          "verified_at": "2026-12-19T12:00:00+08:00"
+        },
+        "blocker": "甘肃女队 vs 江苏李宁女一队。两场半决赛已确认终场；部分早轮结果仍待绑定到签位。"
       }
     ],
     "qualifications": [
