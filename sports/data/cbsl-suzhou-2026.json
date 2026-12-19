@@ -13,13 +13,14 @@
     "12 月 18 日首日四场已有优酷预约入口，见各场详情或下方来源；开赛前未验证播放。",
     "12 月 18 日 18:30 晚场官方已公布出场：1 号场瑞昌–青岛、2 号场江苏–浙江。顺序为女双、女单、混双、男单、男双，名单为赛前公布；女单王祉怡 2:1 李文珊的逐局比分已由联赛确认。",
     "12 月 18 日 13:30 午场亦已按联赛赛前对阵表录入：1 号场湖南–厦门、2 号场深圳–辽宁；团体总比分已核实，逐局比分待核实。",
-    "第 8 轮四场总比分经优酷体育全场回放标题确认；除王祉怡对李文珊外，其余逐局比分待核实。"
+    "第 8 轮四场总比分经优酷体育全场回放标题确认；除王祉怡对李文珊外，其余逐局比分待核实。",
+    "12 月 19 日第 9 轮场地已核对：13:30 深圳–厦门 1 号场、湖南–瑞昌 2 号场；18:30 浙江–青岛 1 号场、江苏–辽宁 2 号场。午场首盘出场已见现场计分牌，其余阵容和赛果待核。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026–2027 中国羽毛球俱乐部超级联赛 · 苏州站",
-      "snapshot_at": "2026-12-19T11:00:00+08:00",
+      "snapshot_at": "2026-12-19T13:31:00+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -179,6 +180,10 @@
           {
             "id": "xiamen-p8",
             "name": "胡珂源"
+          },
+          {
+            "id": "xiamen-p9",
+            "name": "任翔宇"
           }
         ]
       },
@@ -450,6 +455,13 @@
         "url": "https://weibo.com/2/detail/5377582457422893",
         "kind": "official",
         "family": "cbsl"
+      },
+      {
+        "id": "cbsl-suzhou-live-score",
+        "label": "苏州站现场计分牌：第 9 轮场地及开场对阵",
+        "url": "https://jcxxsport.com/badminton/MainScore2018.action?col=2&competitionId=866&row=2&zoom=100",
+        "kind": "independent",
+        "family": "jcxxsport"
       }
     ],
     "rules": {
@@ -1085,10 +1097,35 @@
         "schedule_verification": {
           "source_ids": [
             "cbsl-suzhou-official",
-            "cn-suzhou-19"
+            "cn-suzhou-19",
+            "cbsl-suzhou-live-score"
           ],
-          "verified_at": "2026-12-14T10:04:56+08:00"
-        }
+          "verified_at": "2026-12-19T13:31:00+08:00"
+        },
+        "court": 1,
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "shenzhen-p6",
+                "shenzhen-p7"
+              ],
+              [
+                "xiamen-p7",
+                "xiamen-p9"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-suzhou-live-score",
+                "cn-suzhou-19"
+              ],
+              "verified_at": "2026-12-19T13:31:00+08:00"
+            }
+          }
+        ],
+        "blocker": "团体赛果与其余场次的阵容待现场核验。"
       },
       {
         "id": "r9-hunan-ruichang",
@@ -1107,10 +1144,35 @@
         "schedule_verification": {
           "source_ids": [
             "cbsl-suzhou-official",
-            "cn-suzhou-19"
+            "cn-suzhou-19",
+            "cbsl-suzhou-live-score"
           ],
-          "verified_at": "2026-12-14T10:04:56+08:00"
-        }
+          "verified_at": "2026-12-19T13:31:00+08:00"
+        },
+        "court": 2,
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "hunan-p7",
+                "hunan-p4"
+              ],
+              [
+                "ruichang-p7",
+                "ruichang-p8"
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cbsl-suzhou-live-score",
+                "cn-suzhou-19"
+              ],
+              "verified_at": "2026-12-19T13:31:00+08:00"
+            }
+          }
+        ],
+        "blocker": "团体赛果与其余场次的阵容待现场核验。"
       },
       {
         "id": "r9-jiangsu-liaoning",
@@ -1129,10 +1191,12 @@
         "schedule_verification": {
           "source_ids": [
             "cbsl-suzhou-official",
-            "cn-suzhou-19"
+            "cn-suzhou-19",
+            "cbsl-suzhou-live-score"
           ],
-          "verified_at": "2026-12-14T10:04:56+08:00"
-        }
+          "verified_at": "2026-12-19T13:31:00+08:00"
+        },
+        "court": 2
       },
       {
         "id": "r9-zhejiang-qingdao",
@@ -1151,10 +1215,12 @@
         "schedule_verification": {
           "source_ids": [
             "cbsl-suzhou-official",
-            "cn-suzhou-19"
+            "cn-suzhou-19",
+            "cbsl-suzhou-live-score"
           ],
-          "verified_at": "2026-12-14T10:04:56+08:00"
-        }
+          "verified_at": "2026-12-19T13:31:00+08:00"
+        },
+        "court": 1
       },
       {
         "id": "r10-qingdao-liaoning",
