@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "kind": "team-bracket-v1",
+  "id": "cttsl-guangzhou-finals-2026",
+  "output": "docs/2026/12/cttsl-guangzhou-finals-2026/index.html",
+  "event_dates": {
+    "start": "2026-12-25",
+    "end": "2026-12-27"
+  },
+  "notices": [
+    "比赛地点：宝能广州国际体育演艺中心。页面覆盖 4 场半决赛及 2 场冠军赛，不含国少选拔赛；出场阵容待赛前确认。",
+    "12 月 27 日 16:00（北京时间）为女团、男团决赛共同赛段的公布时间，单场实际开球时间待确认。",
+    "团体总分按局累计，先赢 8 局即结束。出场顺序为双打、单打、单打、双打、单打。"
+  ],
+  "data": {
+    "schema_version": 1,
+    "event": {
+      "name": "2026 广州乒超联赛总决赛",
+      "snapshot_at": "2026-12-19T09:02:32+08:00",
+      "timezone": "Asia/Shanghai",
+      "venue_timezone": "Asia/Shanghai"
+    },
+    "draws": [
+      {
+        "id": "women",
+        "name": "女团"
+      },
+      {
+        "id": "men",
+        "name": "男团"
+      }
+    ],
+    "teams": [
+      {
+        "id": "women-sd-ln",
+        "draw": "women",
+        "team": "CHN",
+        "name": "山东鲁能",
+        "players": []
+      },
+      {
+        "id": "women-hs-dc",
+        "draw": "women",
+        "team": "CHN",
+        "name": "黄石东楚",
+        "players": []
+      },
+      {
+        "id": "women-sd-wq",
+        "draw": "women",
+        "team": "CHN",
+        "name": "山东魏桥·向尚运动",
+        "players": []
+      },
+      {
+        "id": "women-sh-center",
+        "draw": "women",
+        "team": "CHN",
+        "name": "上海中心",
+        "players": []
+      },
+      {
+        "id": "men-bj-ydxd",
+        "draw": "men",
+        "team": "CHN",
+        "name": "北京一点心动",
+        "players": []
+      },
+      {
+        "id": "men-sh-realestate",
+        "draw": "men",
+        "team": "CHN",
+        "name": "上海地产集团",
+        "players": []
+      },
+      {
+        "id": "men-sd-wq",
+        "draw": "men",
+        "team": "CHN",
+        "name": "山东魏桥·向尚运动",
+        "players": []
+      },
+      {
+        "id": "men-hs-dc",
+        "draw": "men",
+        "team": "CHN",
+        "name": "黄石东楚",
+        "players": []
+      }
+    ],
+    "sources": [
+      {
+        "id": "schedule",
+        "label": "广东体育频道发布的广州乒超总决赛竞赛日程图",
+        "url": "https://img2-cloud.itouchtv.cn/priv/tvtouchtv/image/20261218/touchtv1797579757-1797579752677005-483.png",
+        "kind": "official",
+        "family": "guangdong-sports"
+      },
+      {
+        "id": "schedule-context",
+        "label": "广东体育频道：决赛合并赛段、竞赛日程与参赛球队",
+        "url": "https://m.itouchtv.cn/article/dff55054c0d3dfb7bf37a4193d537bcc",
+        "kind": "official",
+        "family": "guangdong-sports"
+      },
+      {
+        "id": "league-format",
+        "label": "中国体育报（中华全国体育总会刊载）：15 局 8 胜及出场顺序",
+        "url": "https://www.sport.org.cn/shouye/jjty/2026/0722/702916.html",
+        "kind": "official",
+        "family": "sport-cn"
+      },
+      {
+        "id": "league-qualifiers",
+        "label": "新华社：乒超常规赛收官及男女团四强",
+        "url": "https://www.xinhuanet.com/sports/20260803/d31c80ed12524003a555565d49a8123c/c.html",
+        "kind": "independent",
+        "family": "xinhua"
+      }
+    ],
+    "rules": {
+      "tt-3-games": {
+        "best_of": 3,
+        "points": 11,
+        "win_by": 2
+      }
+    },
+    "stages": [
+      {
+        "id": "women-knockout",
+        "draw": "women",
+        "name": "女团总决赛",
+        "kind": "knockout",
+        "mode": "first_to_eight_games",
+        "order": [
+          {
+            "name": "第 1 盘·双打",
+            "kind": "doubles",
+            "rule": "tt-3-games"
+          },
+          {
+            "name": "第 2 盘·单打",
+            "kind": "singles",
+            "rule": "tt-3-games"
+          },
+          {
+            "name": "第 3 盘·单打",
+            "kind": "singles",
+            "rule": "tt-3-games"
+          },
+          {
+            "name": "第 4 盘·双打",
+            "kind": "doubles",
+            "rule": "tt-3-games"
+          },
+          {
+            "name": "第 5 盘·单打",
+            "kind": "singles",
+            "rule": "tt-3-games"
+          }
+        ]
+      },
+      {
+        "id": "men-knockout",
+        "draw": "men",
+        "name": "男团总决赛",
+        "kind": "knockout",
+        "mode": "first_to_eight_games",
+        "order": [
+          {
+            "name": "第 1 盘·双打",
+            "kind": "doubles",
+            "rule": "tt-3-games"
+          },
+          {
+            "name": "第 2 盘·单打",
+            "kind": "singles",
+            "rule": "tt-3-games"
+          },
+          {
+            "name": "第 3 盘·单打",
+            "kind": "singles",
+            "rule": "tt-3-games"
+          },
+          {
+            "name": "第 4 盘·双打",
+            "kind": "doubles",
+            "rule": "tt-3-games"
+          },
+          {
+            "name": "第 5 盘·单打",
+            "kind": "singles",
+            "rule": "tt-3-games"
+          }
+        ]
+      }
+    ],
+    "ties": [
+      {
+        "id": "women-sf-1",
+        "stage": "women-knockout",
+        "round": "半决赛",
+        "slots": [
+          {
+            "team": "women-sd-ln"
+          },
+          {
+            "team": "women-hs-dc"
+          }
+        ],
+        "scheduled_at": "2026-12-25T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "schedule"
+          ],
+          "verified_at": "2026-12-19T09:02:32+08:00"
+        }
+      },
+      {
+        "id": "women-sf-2",
+        "stage": "women-knockout",
+        "round": "半决赛",
+        "slots": [
+          {
+            "team": "women-sd-wq"
+          },
+          {
+            "team": "women-sh-center"
+          }
+        ],
+        "scheduled_at": "2026-12-25T19:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "schedule"
+          ],
+          "verified_at": "2026-12-19T09:02:32+08:00"
+        }
+      },
+      {
+        "id": "women-final",
+        "stage": "women-knockout",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "women-sf-1"
+          },
+          {
+            "winner": "women-sf-2"
+          }
+        ],
+        "scheduled_at": "2026-12-27T16:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "schedule"
+          ],
+          "verified_at": "2026-12-19T09:02:32+08:00"
+        }
+      },
+      {
+        "id": "men-sf-1",
+        "stage": "men-knockout",
+        "round": "半决赛",
+        "slots": [
+          {
+            "team": "men-bj-ydxd"
+          },
+          {
+            "team": "men-sh-realestate"
+          }
+        ],
+        "scheduled_at": "2026-12-26T11:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "schedule"
+          ],
+          "verified_at": "2026-12-19T09:02:32+08:00"
+        }
+      },
+      {
+        "id": "men-sf-2",
+        "stage": "men-knockout",
+        "round": "半决赛",
+        "slots": [
+          {
+            "team": "men-sd-wq"
+          },
+          {
+            "team": "men-hs-dc"
+          }
+        ],
+        "scheduled_at": "2026-12-26T19:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "schedule"
+          ],
+          "verified_at": "2026-12-19T09:02:32+08:00"
+        }
+      },
+      {
+        "id": "men-final",
+        "stage": "men-knockout",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "men-sf-1"
+          },
+          {
+            "winner": "men-sf-2"
+          }
+        ],
+        "scheduled_at": "2026-12-27T16:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "schedule"
+          ],
+          "verified_at": "2026-12-19T09:02:32+08:00"
+        }
+      }
+    ]
+  }
+}
