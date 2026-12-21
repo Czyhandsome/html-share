@@ -21,13 +21,15 @@
     "首日赛程所列时间为北京时间「不晚于」，不是实际开球时间。团体赛五盘单打，先赢三盘结束。",
     "广东对黑龙江女二队原赛程列 9 号台，咪咕终场画面显示实际在 13 号台。",
     "央视频已公布 12 月 19 日团体半决赛（北京时间）：10:00 女团，甘肃 vs 湖北、江苏女一 vs 河南；17:00 男团，北京男一 vs 浙江男一、广东男一 vs 青海米粒。下方赛卡保留原签表晋级引用，部分上轮比分未完整核验，签位暂显示上轮胜者。",
-    "女团决赛：12 月 20 日 10:00（北京时间），甘肃女队 vs 江苏李宁女一队。央视频确认两队半决赛均以 3:0 晋级，分盘比分见赛卡。早轮部分结果尚未完成签位绑定，决赛卡保留半决赛胜者引用。"
+    "女团决赛：12 月 20 日 10:00（北京时间），甘肃女队 vs 江苏李宁女一队。央视频确认两队半决赛均以 3:0 晋级，分盘比分见赛卡。早轮部分结果尚未完成签位绑定，决赛卡保留半决赛胜者引用。",
+    "团体赛已于 12 月 20 日结束。女团：江苏李宁女一队 3:0 甘肃女队，三连冠。男团：浙江男一队 3:0 广东男一队，队史首冠。为保留原签表晋级关系，早轮数据尚未绑定的赛卡在详情中列出已核实赛果。",
+    "12 月 21 日（北京时间）继续进行男女单打。正赛第二轮上午开打，32 强时段为 18:00，具体对阵以当天官方赛程为准。团体页不把单打直播列表当作完整签表。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 福州全国乒乓球锦标赛 · 团体",
-      "snapshot_at": "2026-12-19T12:00:00+08:00",
+      "snapshot_at": "2026-12-21T10:08:00+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -1218,6 +1220,34 @@
         "url": "https://m.yangshipin.cn/static/match/schedule_center.html?matchid=ITTFWTTTC2026&subtabid=71juqifwey&tabid=blcs1k0gp7",
         "kind": "official",
         "family": "yangshipin"
+      },
+      {
+        "id": "fz-sport-dec19-finals",
+        "label": "福州体育：男女团半决赛成绩与决赛对阵",
+        "url": "https://news.fznews.com.cn/fzyw/20261219/3dT195nOx0.shtml",
+        "kind": "official",
+        "family": "fuzhou-sports"
+      },
+      {
+        "id": "xinhua-dec20-champs",
+        "label": "新华社：浙江、江苏夺冠和决赛分盘",
+        "url": "https://www.bjnews.com.cn/detail/1797773346129363.html",
+        "kind": "independent",
+        "family": "xinhua"
+      },
+      {
+        "id": "cctv-dec20-women-final",
+        "label": "央视体育：江苏女团三连冠",
+        "url": "https://tv.cctv.com/2026/12/20/VIDEtHY6kaUIkamYmOZ2IAQ2261220.shtml",
+        "kind": "official",
+        "family": "cctv"
+      },
+      {
+        "id": "paper-dec20-men-final",
+        "label": "澎湃新闻：男团决赛逐局得分",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34748369",
+        "kind": "independent",
+        "family": "thepaper"
       }
     ],
     "rules": {
@@ -4807,7 +4837,7 @@
           ],
           "verified_at": "2026-12-18T22:01:00+08:00"
         },
-        "blocker": "央视频已确认：北京男一队 vs 浙江男一队。"
+        "blocker": "福州体育终场：北京男一队 1:3 浙江男一队。上游赛果仍有待绑定，保留原晋级引用。"
       },
       {
         "id": "men-sf-02",
@@ -4829,7 +4859,7 @@
           ],
           "verified_at": "2026-12-18T22:01:00+08:00"
         },
-        "blocker": "央视频已确认：广东男一队 vs 青海米粒男队。"
+        "blocker": "福州体育终场：广东男一队 3:2 青海米粒男队。上游赛果仍有待绑定，保留原晋级引用。"
       },
       {
         "id": "women-final",
@@ -4851,7 +4881,28 @@
           ],
           "verified_at": "2026-12-19T12:00:00+08:00"
         },
-        "blocker": "甘肃女队 vs 江苏李宁女一队。两场半决赛已确认终场；部分早轮结果仍待绑定到签位。"
+        "blocker": "终场：甘肃女队 0:3 江苏李宁女一队，江苏三连冠。石洵瑶 3:0 刘高阳、蒯曼 3:0 车晓曦、赵王琪 3:0 迟歌。逐局得分待核，上游未绑定赛果仍保留原晋级引用。"
+      },
+      {
+        "id": "men-final",
+        "stage": "men-knockout",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "men-sf-01"
+          },
+          {
+            "winner": "men-sf-02"
+          }
+        ],
+        "scheduled_at": "2026-12-20T17:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "fz-sport-dec19-finals"
+          ],
+          "verified_at": "2026-12-21T10:08:00+08:00"
+        },
+        "blocker": "终场：浙江男一队 3:0 广东男一队，浙江队史首个全锦赛男团冠军。按浙江在前，于继宁 3:0 周启豪（12:10、11:9、13:11），向鹏 3:1 林高远（8:11、11:9、11:9、11:3），夏易正 3:1 黄旭男（5:11、11:8、11:8、11:6）。按原晋级引用展示，两支决赛队伍以官方公布为准。"
       }
     ],
     "qualifications": [

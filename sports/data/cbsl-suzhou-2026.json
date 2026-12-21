@@ -14,13 +14,14 @@
     "12 月 18 日 18:30 晚场官方已公布出场：1 号场瑞昌–青岛、2 号场江苏–浙江。顺序为女双、女单、混双、男单、男双，名单为赛前公布；女单王祉怡 2:1 李文珊的逐局比分已由联赛确认。",
     "12 月 18 日 13:30 午场亦已按联赛赛前对阵表录入：1 号场湖南–厦门、2 号场深圳–辽宁；团体总比分已核实，逐局比分待核实。",
     "第 8 轮四场总比分经优酷体育全场回放标题确认；除王祉怡对李文珊外，其余逐局比分待核实。",
-    "12 月 19 日第 9 轮：13:30 深圳–厦门 1 号场、湖南–瑞昌 2 号场，18:30 浙江–青岛 1 号场、江苏–辽宁 2 号场。午场已核对前 3 盘出场；厦门、瑞昌各拿下前两盘，男单董天尧 2:0 陶羽飞，李诗沣 2:1 高博帅。逐局比分和团体终场待核。"
+    "苏州站已结束。第 8–10 轮全部 12 场团体总比分均已根据优酷体育回放标题核实；阵容及逐局比分仍有缺口。",
+    "焦点场：第 10 轮厦门银行 3:2 瑞昌学院。瑞昌的吴世飞/魏雅欣拿下混双，魏雅欣/张殊贤赢下女双；厦门的瓦尔达尼、何济霆/任翔宇、董天尧分别拿下女单、男双、男单。中羽在线分盘记录显示黄可欣退赛，未确认原因，不录作正常打完两局。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026–2027 中国羽毛球俱乐部超级联赛 · 苏州站",
-      "snapshot_at": "2026-12-19T15:00:00+08:00",
+      "snapshot_at": "2026-12-21T10:08:00+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -470,6 +471,69 @@
         "url": "https://jcxxsport.com/badminton/MainScore2018.action?col=2&competitionId=866&row=2&zoom=100",
         "kind": "independent",
         "family": "jcxxsport"
+      },
+      {
+        "id": "youku-final-r9-shenzhen-xiamen",
+        "label": "优酷体育回放：深圳李宁羽众 0:5 厦门银行",
+        "url": "https://v.youku.com/video?s=afdb0f5c68b740c580c6",
+        "kind": "official",
+        "family": "youku"
+      },
+      {
+        "id": "youku-final-r9-hunan-ruichang",
+        "label": "优酷体育回放：湖南羽辉 0:5 瑞昌李宁羽球学院",
+        "url": "https://v.youku.com/video?s=ccbb1242aff4434bbaed",
+        "kind": "official",
+        "family": "youku"
+      },
+      {
+        "id": "youku-final-r9-jiangsu-liaoning",
+        "label": "优酷体育回放：江苏羽超 5:0 辽宁",
+        "url": "https://v.youku.com/video?s=baadbc7061cb46678f50",
+        "kind": "official",
+        "family": "youku"
+      },
+      {
+        "id": "youku-final-r9-zhejiang-qingdao",
+        "label": "优酷体育回放：浙江竞体 2:3 青岛仁洲",
+        "url": "https://v.youku.com/video?s=cfab9338ab3d4cbdbf50",
+        "kind": "official",
+        "family": "youku"
+      },
+      {
+        "id": "youku-final-r10-qingdao-liaoning",
+        "label": "优酷体育回放：青岛仁洲 5:0 辽宁",
+        "url": "https://v.youku.com/video?vid=XNjU5NTQ5MjI0OA==",
+        "kind": "official",
+        "family": "youku"
+      },
+      {
+        "id": "youku-final-r10-ruichang-xiamen",
+        "label": "优酷体育回放：瑞昌李宁羽球学院 2:3 厦门银行",
+        "url": "https://v.youku.com/video?vid=XNjU4NTk2NzE1Ng==",
+        "kind": "official",
+        "family": "youku"
+      },
+      {
+        "id": "youku-final-r10-hunan-zhejiang",
+        "label": "优酷体育回放：湖南羽辉 1:4 浙江竞体",
+        "url": "https://v.youku.com/video?vid=XNjU5NTQ5Mzc0MA==",
+        "kind": "official",
+        "family": "youku"
+      },
+      {
+        "id": "youku-final-r10-shenzhen-jiangsu",
+        "label": "优酷体育回放：深圳李宁羽众 2:3 江苏羽超",
+        "url": "https://v.youku.com/video?vid=XNjU4NTk2NTU0OA==",
+        "kind": "official",
+        "family": "youku"
+      },
+      {
+        "id": "sina-cbsl-dec20",
+        "label": "新浪体育：12 月 20 日羽超赛果与分盘",
+        "url": "https://match.sports.sina.com.cn/livecast/show_date.php?date=2026-12-20",
+        "kind": "independent",
+        "family": "sina-sports"
       }
     ],
     "rules": {
@@ -1106,9 +1170,10 @@
           "source_ids": [
             "cbsl-suzhou-official",
             "cn-suzhou-19",
-            "cbsl-suzhou-live-score"
+            "cbsl-suzhou-live-score",
+            "youku-final-r9-shenzhen-xiamen"
           ],
-          "verified_at": "2026-12-19T13:31:00+08:00"
+          "verified_at": "2026-12-21T10:08:00+08:00"
         },
         "court": 1,
         "matches": [
@@ -1171,7 +1236,22 @@
             }
           }
         ],
-        "blocker": "前两盘均由厦门银行拿下；逐局比分待独立核对，团体赛仍进行中。"
+        "official_result": {
+          "result_for": [
+            "shenzhen",
+            "xiamen"
+          ],
+          "score": [
+            0,
+            5
+          ],
+          "verification": {
+            "source_ids": [
+              "youku-final-r9-shenzhen-xiamen"
+            ],
+            "verified_at": "2026-12-21T10:08:00+08:00"
+          }
+        }
       },
       {
         "id": "r9-hunan-ruichang",
@@ -1191,9 +1271,10 @@
           "source_ids": [
             "cbsl-suzhou-official",
             "cn-suzhou-19",
-            "cbsl-suzhou-live-score"
+            "cbsl-suzhou-live-score",
+            "youku-final-r9-hunan-ruichang"
           ],
-          "verified_at": "2026-12-19T13:31:00+08:00"
+          "verified_at": "2026-12-21T10:08:00+08:00"
         },
         "court": 2,
         "matches": [
@@ -1256,7 +1337,22 @@
             }
           }
         ],
-        "blocker": "瑞昌已拿下前两盘，男单李诗沣 2:1 高博帅；逐局比分待完整复核，团体赛仍进行中。"
+        "official_result": {
+          "result_for": [
+            "hunan",
+            "ruichang"
+          ],
+          "score": [
+            0,
+            5
+          ],
+          "verification": {
+            "source_ids": [
+              "youku-final-r9-hunan-ruichang"
+            ],
+            "verified_at": "2026-12-21T10:08:00+08:00"
+          }
+        }
       },
       {
         "id": "r9-jiangsu-liaoning",
@@ -1276,11 +1372,28 @@
           "source_ids": [
             "cbsl-suzhou-official",
             "cn-suzhou-19",
-            "cbsl-suzhou-live-score"
+            "cbsl-suzhou-live-score",
+            "youku-final-r9-jiangsu-liaoning"
           ],
-          "verified_at": "2026-12-19T13:31:00+08:00"
+          "verified_at": "2026-12-21T10:08:00+08:00"
         },
-        "court": 2
+        "court": 2,
+        "official_result": {
+          "result_for": [
+            "jiangsu",
+            "liaoning"
+          ],
+          "score": [
+            5,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "youku-final-r9-jiangsu-liaoning"
+            ],
+            "verified_at": "2026-12-21T10:08:00+08:00"
+          }
+        }
       },
       {
         "id": "r9-zhejiang-qingdao",
@@ -1300,11 +1413,28 @@
           "source_ids": [
             "cbsl-suzhou-official",
             "cn-suzhou-19",
-            "cbsl-suzhou-live-score"
+            "cbsl-suzhou-live-score",
+            "youku-final-r9-zhejiang-qingdao"
           ],
-          "verified_at": "2026-12-19T13:31:00+08:00"
+          "verified_at": "2026-12-21T10:08:00+08:00"
         },
-        "court": 1
+        "court": 1,
+        "official_result": {
+          "result_for": [
+            "zhejiang",
+            "qingdao"
+          ],
+          "score": [
+            2,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "youku-final-r9-zhejiang-qingdao"
+            ],
+            "verified_at": "2026-12-21T10:08:00+08:00"
+          }
+        }
       },
       {
         "id": "r10-qingdao-liaoning",
@@ -1323,10 +1453,28 @@
         "schedule_verification": {
           "source_ids": [
             "cbsl-suzhou-official",
-            "cn-suzhou-20"
+            "cn-suzhou-20",
+            "youku-final-r10-qingdao-liaoning"
           ],
-          "verified_at": "2026-12-14T10:04:56+08:00"
-        }
+          "verified_at": "2026-12-21T10:08:00+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "qingdao",
+            "liaoning"
+          ],
+          "score": [
+            5,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "youku-final-r10-qingdao-liaoning"
+            ],
+            "verified_at": "2026-12-21T10:08:00+08:00"
+          }
+        },
+        "court": 1
       },
       {
         "id": "r10-ruichang-xiamen",
@@ -1345,10 +1493,28 @@
         "schedule_verification": {
           "source_ids": [
             "cbsl-suzhou-official",
-            "cn-suzhou-20"
+            "cn-suzhou-20",
+            "youku-final-r10-ruichang-xiamen"
           ],
-          "verified_at": "2026-12-14T10:04:56+08:00"
-        }
+          "verified_at": "2026-12-21T10:08:00+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "ruichang",
+            "xiamen"
+          ],
+          "score": [
+            2,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "youku-final-r10-ruichang-xiamen"
+            ],
+            "verified_at": "2026-12-21T10:08:00+08:00"
+          }
+        },
+        "court": 2
       },
       {
         "id": "r10-hunan-zhejiang",
@@ -1367,10 +1533,28 @@
         "schedule_verification": {
           "source_ids": [
             "cbsl-suzhou-official",
-            "cn-suzhou-20"
+            "cn-suzhou-20",
+            "youku-final-r10-hunan-zhejiang"
           ],
-          "verified_at": "2026-12-14T10:04:56+08:00"
-        }
+          "verified_at": "2026-12-21T10:08:00+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "hunan",
+            "zhejiang"
+          ],
+          "score": [
+            1,
+            4
+          ],
+          "verification": {
+            "source_ids": [
+              "youku-final-r10-hunan-zhejiang"
+            ],
+            "verified_at": "2026-12-21T10:08:00+08:00"
+          }
+        },
+        "court": 1
       },
       {
         "id": "r10-shenzhen-jiangsu",
@@ -1389,10 +1573,28 @@
         "schedule_verification": {
           "source_ids": [
             "cbsl-suzhou-official",
-            "cn-suzhou-20"
+            "cn-suzhou-20",
+            "youku-final-r10-shenzhen-jiangsu"
           ],
-          "verified_at": "2026-12-14T10:04:56+08:00"
-        }
+          "verified_at": "2026-12-21T10:08:00+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "shenzhen",
+            "jiangsu"
+          ],
+          "score": [
+            2,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "youku-final-r10-shenzhen-jiangsu"
+            ],
+            "verified_at": "2026-12-21T10:08:00+08:00"
+          }
+        },
+        "court": 2
       }
     ]
   }
