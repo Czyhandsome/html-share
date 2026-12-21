@@ -15,13 +15,13 @@
     "12 月 18 日 13:30 午场亦已按联赛赛前对阵表录入：1 号场湖南–厦门、2 号场深圳–辽宁；团体总比分已核实，逐局比分待核实。",
     "第 8 轮四场总比分经优酷体育全场回放标题确认；除王祉怡对李文珊外，其余逐局比分待核实。",
     "苏州站已结束。第 8–10 轮全部 12 场团体总比分均已根据优酷体育回放标题核实；阵容及逐局比分仍有缺口。",
-    "焦点场：第 10 轮厦门银行 3:2 瑞昌学院。瑞昌的吴世飞/魏雅欣拿下混双，魏雅欣/张殊贤赢下女双；厦门的瓦尔达尼、何济霆/任翔宇、董天尧分别拿下女单、男双、男单。中羽在线分盘记录显示黄可欣退赛，未确认原因，不录作正常打完两局。"
+    "第 9 轮江苏对辽宁的五盘阵容及比分、第 10 轮瑞昌对厦门的四盘正常完赛逐局比分已补录。瑞昌对厦门女单：中羽在线记黄可欣首局 4:15 不敌瓦尔达尼，随后标注弃权；原因未核实，不录作正常打完两局。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026–2027 中国羽毛球俱乐部超级联赛 · 苏州站",
-      "snapshot_at": "2026-12-21T10:08:00+08:00",
+      "snapshot_at": "2026-12-21T19:58:44+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -109,6 +109,10 @@
           {
             "id": "liaoning-p8",
             "name": "冯子峻"
+          },
+          {
+            "id": "liaoning-p9",
+            "name": "冮子渔"
           }
         ]
       },
@@ -189,6 +193,10 @@
           {
             "id": "xiamen-p9",
             "name": "任翔宇"
+          },
+          {
+            "id": "xiamen-p10",
+            "name": "志田千阳"
           }
         ]
       },
@@ -233,6 +241,10 @@
           {
             "id": "ruichang-p9",
             "name": "李诗沣"
+          },
+          {
+            "id": "ruichang-p10",
+            "name": "魏雅欣"
           }
         ]
       },
@@ -301,6 +313,14 @@
           {
             "id": "jiangsu-p6",
             "name": "徐满文天"
+          },
+          {
+            "id": "jiangsu-p7",
+            "name": "黄荻"
+          },
+          {
+            "id": "jiangsu-p8",
+            "name": "陆光祖"
           }
         ]
       },
@@ -532,6 +552,20 @@
         "id": "sina-cbsl-dec20",
         "label": "新浪体育：12 月 20 日羽超赛果与分盘",
         "url": "https://match.sports.sina.com.cn/livecast/show_date.php?date=2026-12-20",
+        "kind": "independent",
+        "family": "sina-sports"
+      },
+      {
+        "id": "suzhou-daily-r9-jiangsu-liaoning",
+        "label": "苏州日报社引力播：江苏对辽宁五盘及逐局比分",
+        "url": "https://app.suzhou-news.cn/news/300812796",
+        "kind": "independent",
+        "family": "suzhou-daily"
+      },
+      {
+        "id": "sina-cbsl-dec19",
+        "label": "新浪体育：12 月 19 日羽超赛果及对阵",
+        "url": "https://match.sports.sina.com.cn/livecast/show_date.php?date=2026-12-19",
         "kind": "independent",
         "family": "sina-sports"
       }
@@ -1393,7 +1427,168 @@
             ],
             "verified_at": "2026-12-21T10:08:00+08:00"
           }
-        }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "jiangsu-p7",
+                "jiangsu-p4"
+              ],
+              [
+                "liaoning-p9",
+                "liaoning-p4"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                15,
+                9
+              ],
+              [
+                15,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "suzhou-daily-r9-jiangsu-liaoning",
+                "sina-cbsl-dec19"
+              ],
+              "verified_at": "2026-12-21T19:58:44+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "jiangsu-p8"
+              ],
+              [
+                "liaoning-p7"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                15,
+                9
+              ],
+              [
+                15,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "suzhou-daily-r9-jiangsu-liaoning",
+                "sina-cbsl-dec19"
+              ],
+              "verified_at": "2026-12-21T19:58:44+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "jiangsu-p1",
+                "jiangsu-p2"
+              ],
+              [
+                "liaoning-p1",
+                "liaoning-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                7,
+                15
+              ],
+              [
+                15,
+                4
+              ],
+              [
+                15,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "suzhou-daily-r9-jiangsu-liaoning",
+                "sina-cbsl-dec19"
+              ],
+              "verified_at": "2026-12-21T19:58:44+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "jiangsu-p3"
+              ],
+              [
+                "liaoning-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                10,
+                15
+              ],
+              [
+                15,
+                11
+              ],
+              [
+                15,
+                13
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "suzhou-daily-r9-jiangsu-liaoning",
+                "sina-cbsl-dec19"
+              ],
+              "verified_at": "2026-12-21T19:58:44+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "jiangsu-p6",
+                "jiangsu-p2"
+              ],
+              [
+                "liaoning-p8",
+                "liaoning-p5"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                15,
+                9
+              ],
+              [
+                15,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "suzhou-daily-r9-jiangsu-liaoning",
+                "sina-cbsl-dec19"
+              ],
+              "verified_at": "2026-12-21T19:58:44+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "r9-zhejiang-qingdao",
@@ -1514,7 +1709,139 @@
             "verified_at": "2026-12-21T10:08:00+08:00"
           }
         },
-        "court": 2
+        "court": 2,
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "ruichang-p7",
+                "ruichang-p10"
+              ],
+              [
+                "xiamen-p4",
+                "xiamen-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                15,
+                11
+              ],
+              [
+                15,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-suzhou-20",
+                "sina-cbsl-dec20"
+              ],
+              "verified_at": "2026-12-21T19:58:44+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "ruichang-p7",
+                "ruichang-p8"
+              ],
+              [
+                "xiamen-p7",
+                "xiamen-p9"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                15
+              ],
+              [
+                11,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-suzhou-20",
+                "sina-cbsl-dec20"
+              ],
+              "verified_at": "2026-12-21T19:58:44+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "ruichang-p9"
+              ],
+              [
+                "xiamen-p6"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                15,
+                9
+              ],
+              [
+                11,
+                15
+              ],
+              [
+                12,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-suzhou-20",
+                "sina-cbsl-dec20"
+              ],
+              "verified_at": "2026-12-21T19:58:44+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "ruichang-p10",
+                "ruichang-p1"
+              ],
+              [
+                "xiamen-p10",
+                "xiamen-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                12,
+                15
+              ],
+              [
+                15,
+                13
+              ],
+              [
+                15,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-suzhou-20",
+                "sina-cbsl-dec20"
+              ],
+              "verified_at": "2026-12-21T19:58:44+08:00"
+            }
+          }
+        ]
       },
       {
         "id": "r10-hunan-zhejiang",
