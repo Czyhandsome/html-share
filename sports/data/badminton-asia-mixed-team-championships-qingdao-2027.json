@@ -1,0 +1,704 @@
+{
+  "schema_version": 1,
+  "id": "badminton-asia-mixed-team-championships-qingdao-2027",
+  "kind": "team-bracket-v1",
+  "output": "docs/2027/01/badminton-asia-mixed-team-championships-qingdao-2027/index.html",
+  "event_dates": {
+    "start": "2027-01-12",
+    "end": "2027-01-17"
+  },
+  "notices": [
+    "青岛体育中心国信体育馆 · 中国队与印度、中国香港同在 A 组。15 支队伍分 4 组单循环，各组前两名晋级。小组赛结束后重新抽签，同组队伍在 1/4 决赛回避。",
+    "北京时间：1 月 12–14 日小组赛每日 10:00、14:30、19:00；15 日 1/4 决赛、16 日半决赛均为 13:30 和 19:00 两场次；17 日 15:00 决赛。以上为暂定日程，具体对阵的时段和场地以官方排期为准。",
+    "小组赛打满五盘，淘汰赛先赢三盘晋级。每盘三局两胜，每局 15 分，14 平后须净胜两分，21 分封顶。下方小组对阵按签表列出，不代表比赛顺序；各盘出场顺序及阵容待定。"
+  ],
+  "data": {
+    "schema_version": 1,
+    "event": {
+      "name": "2027 亚洲羽毛球混合团体锦标赛 · 青岛",
+      "snapshot_at": "2026-12-22T19:12:19+08:00",
+      "timezone": "Asia/Shanghai",
+      "venue_timezone": "Asia/Shanghai"
+    },
+    "draws": [
+      {
+        "id": "mixed-team",
+        "name": "混合团体"
+      }
+    ],
+    "teams": [
+      {
+        "id": "chn",
+        "draw": "mixed-team",
+        "team": "CHN",
+        "players": []
+      },
+      {
+        "id": "ind",
+        "draw": "mixed-team",
+        "team": "IND",
+        "players": []
+      },
+      {
+        "id": "hkg",
+        "draw": "mixed-team",
+        "team": "HKG",
+        "players": []
+      },
+      {
+        "id": "ina",
+        "draw": "mixed-team",
+        "team": "INA",
+        "players": []
+      },
+      {
+        "id": "mas",
+        "draw": "mixed-team",
+        "team": "MAS",
+        "players": []
+      },
+      {
+        "id": "phi",
+        "draw": "mixed-team",
+        "team": "PHI",
+        "players": []
+      },
+      {
+        "id": "kaz",
+        "draw": "mixed-team",
+        "team": "KAZ",
+        "players": []
+      },
+      {
+        "id": "jpn",
+        "draw": "mixed-team",
+        "team": "JPN",
+        "players": []
+      },
+      {
+        "id": "tha",
+        "draw": "mixed-team",
+        "team": "THA",
+        "players": []
+      },
+      {
+        "id": "uae",
+        "draw": "mixed-team",
+        "team": "UAE",
+        "players": []
+      },
+      {
+        "id": "mya",
+        "draw": "mixed-team",
+        "team": "MYA",
+        "players": []
+      },
+      {
+        "id": "kor",
+        "draw": "mixed-team",
+        "team": "KOR",
+        "players": []
+      },
+      {
+        "id": "tpe",
+        "draw": "mixed-team",
+        "team": "TPE",
+        "players": []
+      },
+      {
+        "id": "sgp",
+        "draw": "mixed-team",
+        "team": "SGP",
+        "players": []
+      },
+      {
+        "id": "mac",
+        "draw": "mixed-team",
+        "team": "MAC",
+        "players": []
+      }
+    ],
+    "sources": [
+      {
+        "id": "draw",
+        "label": "亚羽联：小组抽签结果",
+        "url": "https://badmintonasia.org/wp-content/uploads/2026/08/TSINGTAO-Badminton-Asia-Mixed-Team-Championship-2027-Group-Draw-Results.pdf",
+        "kind": "official",
+        "family": "badminton-asia"
+      },
+      {
+        "id": "members",
+        "label": "亚羽联：参赛协会名单",
+        "url": "https://badmintonasia.org/wp-content/uploads/2026/08/TSINGTAO-Badminton-Asia-Mixed-Team-Championship-2027-Participating-Members.pdf",
+        "kind": "official",
+        "family": "badminton-asia"
+      },
+      {
+        "id": "prospectus",
+        "label": "亚羽联：竞赛规程、赛制与暂定日程（12 月 2 日版）",
+        "url": "https://badmintonasia.org/wp-content/uploads/2026/08/TSINGTAO-Badminton-Asia-Mixed-Team-Championship-2027-Tournaments-Prospectus2nd-Dec.pdf",
+        "kind": "official",
+        "family": "badminton-asia"
+      },
+      {
+        "id": "event",
+        "label": "亚羽联：青岛混团亚锦赛官网",
+        "url": "https://badmintonasia.org/calendar/badminton-asia-mixed-team-championship-2027/",
+        "kind": "official",
+        "family": "badminton-asia"
+      },
+      {
+        "id": "bwf",
+        "label": "世界羽联：赛程与赛果",
+        "url": "https://bwfbadminton.com/tournament/6029/badminton-asia-mixed-team-championships-2027/info",
+        "kind": "official",
+        "family": "bwf"
+      }
+    ],
+    "rules": {
+      "badminton-15": {
+        "best_of": 3,
+        "points": 15,
+        "win_by": 2,
+        "cap": 21
+      }
+    },
+    "stages": [
+      {
+        "id": "groups",
+        "draw": "mixed-team",
+        "name": "小组赛",
+        "kind": "group",
+        "mode": "play_all",
+        "order": [
+          {
+            "name": "男单",
+            "kind": "singles",
+            "rule": "badminton-15"
+          },
+          {
+            "name": "女单",
+            "kind": "singles",
+            "rule": "badminton-15"
+          },
+          {
+            "name": "男双",
+            "kind": "doubles",
+            "rule": "badminton-15"
+          },
+          {
+            "name": "女双",
+            "kind": "doubles",
+            "rule": "badminton-15"
+          },
+          {
+            "name": "混双",
+            "kind": "doubles",
+            "rule": "badminton-15"
+          }
+        ]
+      },
+      {
+        "id": "knockout",
+        "draw": "mixed-team",
+        "name": "淘汰赛",
+        "kind": "knockout",
+        "mode": "first_to_three",
+        "order": [
+          {
+            "name": "男单",
+            "kind": "singles",
+            "rule": "badminton-15"
+          },
+          {
+            "name": "女单",
+            "kind": "singles",
+            "rule": "badminton-15"
+          },
+          {
+            "name": "男双",
+            "kind": "doubles",
+            "rule": "badminton-15"
+          },
+          {
+            "name": "女双",
+            "kind": "doubles",
+            "rule": "badminton-15"
+          },
+          {
+            "name": "混双",
+            "kind": "doubles",
+            "rule": "badminton-15"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "id": "group-a",
+        "stage": "groups",
+        "name": "A组",
+        "teams": [
+          "chn",
+          "ind",
+          "hkg"
+        ]
+      },
+      {
+        "id": "group-b",
+        "stage": "groups",
+        "name": "B组",
+        "teams": [
+          "ina",
+          "mas",
+          "phi",
+          "kaz"
+        ]
+      },
+      {
+        "id": "group-c",
+        "stage": "groups",
+        "name": "C组",
+        "teams": [
+          "jpn",
+          "tha",
+          "uae",
+          "mya"
+        ]
+      },
+      {
+        "id": "group-d",
+        "stage": "groups",
+        "name": "D组",
+        "teams": [
+          "kor",
+          "tpe",
+          "sgp",
+          "mac"
+        ]
+      }
+    ],
+    "ties": [
+      {
+        "id": "group-a-chn-ind",
+        "stage": "groups",
+        "group": "group-a",
+        "round": "A组",
+        "slots": [
+          {
+            "team": "chn"
+          },
+          {
+            "team": "ind"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-a-chn-hkg",
+        "stage": "groups",
+        "group": "group-a",
+        "round": "A组",
+        "slots": [
+          {
+            "team": "chn"
+          },
+          {
+            "team": "hkg"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-a-ind-hkg",
+        "stage": "groups",
+        "group": "group-a",
+        "round": "A组",
+        "slots": [
+          {
+            "team": "ind"
+          },
+          {
+            "team": "hkg"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-b-ina-mas",
+        "stage": "groups",
+        "group": "group-b",
+        "round": "B组",
+        "slots": [
+          {
+            "team": "ina"
+          },
+          {
+            "team": "mas"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-b-ina-phi",
+        "stage": "groups",
+        "group": "group-b",
+        "round": "B组",
+        "slots": [
+          {
+            "team": "ina"
+          },
+          {
+            "team": "phi"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-b-ina-kaz",
+        "stage": "groups",
+        "group": "group-b",
+        "round": "B组",
+        "slots": [
+          {
+            "team": "ina"
+          },
+          {
+            "team": "kaz"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-b-mas-phi",
+        "stage": "groups",
+        "group": "group-b",
+        "round": "B组",
+        "slots": [
+          {
+            "team": "mas"
+          },
+          {
+            "team": "phi"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-b-mas-kaz",
+        "stage": "groups",
+        "group": "group-b",
+        "round": "B组",
+        "slots": [
+          {
+            "team": "mas"
+          },
+          {
+            "team": "kaz"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-b-phi-kaz",
+        "stage": "groups",
+        "group": "group-b",
+        "round": "B组",
+        "slots": [
+          {
+            "team": "phi"
+          },
+          {
+            "team": "kaz"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-c-jpn-tha",
+        "stage": "groups",
+        "group": "group-c",
+        "round": "C组",
+        "slots": [
+          {
+            "team": "jpn"
+          },
+          {
+            "team": "tha"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-c-jpn-uae",
+        "stage": "groups",
+        "group": "group-c",
+        "round": "C组",
+        "slots": [
+          {
+            "team": "jpn"
+          },
+          {
+            "team": "uae"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-c-jpn-mya",
+        "stage": "groups",
+        "group": "group-c",
+        "round": "C组",
+        "slots": [
+          {
+            "team": "jpn"
+          },
+          {
+            "team": "mya"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-c-tha-uae",
+        "stage": "groups",
+        "group": "group-c",
+        "round": "C组",
+        "slots": [
+          {
+            "team": "tha"
+          },
+          {
+            "team": "uae"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-c-tha-mya",
+        "stage": "groups",
+        "group": "group-c",
+        "round": "C组",
+        "slots": [
+          {
+            "team": "tha"
+          },
+          {
+            "team": "mya"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-c-uae-mya",
+        "stage": "groups",
+        "group": "group-c",
+        "round": "C组",
+        "slots": [
+          {
+            "team": "uae"
+          },
+          {
+            "team": "mya"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-d-kor-tpe",
+        "stage": "groups",
+        "group": "group-d",
+        "round": "D组",
+        "slots": [
+          {
+            "team": "kor"
+          },
+          {
+            "team": "tpe"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-d-kor-sgp",
+        "stage": "groups",
+        "group": "group-d",
+        "round": "D组",
+        "slots": [
+          {
+            "team": "kor"
+          },
+          {
+            "team": "sgp"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-d-kor-mac",
+        "stage": "groups",
+        "group": "group-d",
+        "round": "D组",
+        "slots": [
+          {
+            "team": "kor"
+          },
+          {
+            "team": "mac"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-d-tpe-sgp",
+        "stage": "groups",
+        "group": "group-d",
+        "round": "D组",
+        "slots": [
+          {
+            "team": "tpe"
+          },
+          {
+            "team": "sgp"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-d-tpe-mac",
+        "stage": "groups",
+        "group": "group-d",
+        "round": "D组",
+        "slots": [
+          {
+            "team": "tpe"
+          },
+          {
+            "team": "mac"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "group-d-sgp-mac",
+        "stage": "groups",
+        "group": "group-d",
+        "round": "D组",
+        "slots": [
+          {
+            "team": "sgp"
+          },
+          {
+            "team": "mac"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "qf1",
+        "stage": "knockout",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "tbd": "待抽签"
+          },
+          {
+            "tbd": "待抽签"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "qf2",
+        "stage": "knockout",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "tbd": "待抽签"
+          },
+          {
+            "tbd": "待抽签"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "qf3",
+        "stage": "knockout",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "tbd": "待抽签"
+          },
+          {
+            "tbd": "待抽签"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "qf4",
+        "stage": "knockout",
+        "round": "1/4 决赛",
+        "slots": [
+          {
+            "tbd": "待抽签"
+          },
+          {
+            "tbd": "待抽签"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "sf1",
+        "stage": "knockout",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "qf1"
+          },
+          {
+            "winner": "qf2"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "sf2",
+        "stage": "knockout",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "qf3"
+          },
+          {
+            "winner": "qf4"
+          }
+        ],
+        "matches": []
+      },
+      {
+        "id": "final",
+        "stage": "knockout",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "sf1"
+          },
+          {
+            "winner": "sf2"
+          }
+        ],
+        "scheduled_at": "2027-01-17T15:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "prospectus"
+          ],
+          "verified_at": "2026-12-22T19:12:19+08:00"
+        },
+        "matches": []
+      }
+    ]
+  }
+}
