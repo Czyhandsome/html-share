@@ -9,13 +9,14 @@
   },
   "notices": [
     "厦门工人体育馆 · 常规赛第 11–14 轮。本页只覆盖厦门站 16 场团体对阵，不作全季积分排名。",
-    "时间为北京时间；同一时段有两场团体赛，场地号、单场项目和出场阵容待官方当日确认。常规赛打满五场，单场采用三局两胜、每局 15 分，14 平后需净胜两分，21 分封顶。"
+    "时间为北京时间；同一时段有两场团体赛，场地号、单场项目和出场阵容待官方当日确认。常规赛打满五场，单场采用三局两胜、每局 15 分，14 平后需净胜两分，21 分封顶。",
+    "12 月 24 日第 11 轮的优酷预约入口见各场详情「赛程」；开赛后能否播放以平台为准。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026–2027 中国羽毛球俱乐部超级联赛 · 厦门站",
-      "snapshot_at": "2026-12-15T08:01:08+08:00",
+      "snapshot_at": "2026-12-22T10:04:41+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -139,6 +140,34 @@
         "url": "https://www.badmintoncn.com/tournament_match.php?date=2026-12-27&tid=2334&zone=28",
         "kind": "independent",
         "family": "badmintoncn"
+      },
+      {
+        "id": "youku-8221597",
+        "label": "优酷预约：深圳羽众对青岛仁洲",
+        "url": "https://vku.youku.com/live/ilproom?id=8221597",
+        "kind": "independent",
+        "family": "youku"
+      },
+      {
+        "id": "youku-8221598",
+        "label": "优酷预约：湖南羽辉对辽宁",
+        "url": "https://vku.youku.com/live/ilproom?id=8221598",
+        "kind": "independent",
+        "family": "youku"
+      },
+      {
+        "id": "youku-8221599",
+        "label": "优酷预约：瑞昌学院对浙江竞体",
+        "url": "https://vku.youku.com/live/ilproom?id=8221599",
+        "kind": "independent",
+        "family": "youku"
+      },
+      {
+        "id": "youku-8221600",
+        "label": "优酷预约：江苏羽超对厦门银行",
+        "url": "https://vku.youku.com/live/ilproom?id=8221600",
+        "kind": "independent",
+        "family": "youku"
       }
     ],
     "rules": {
@@ -220,9 +249,10 @@
         "schedule_verification": {
           "source_ids": [
             "cbsl-xiamen-poster",
-            "cn-xiamen-24"
+            "cn-xiamen-24",
+            "youku-8221597"
           ],
-          "verified_at": "2026-12-15T08:01:08+08:00"
+          "verified_at": "2026-12-22T10:04:41+08:00"
         }
       },
       {
@@ -242,9 +272,10 @@
         "schedule_verification": {
           "source_ids": [
             "cbsl-xiamen-poster",
-            "cn-xiamen-24"
+            "cn-xiamen-24",
+            "youku-8221598"
           ],
-          "verified_at": "2026-12-15T08:01:08+08:00"
+          "verified_at": "2026-12-22T10:04:41+08:00"
         }
       },
       {
@@ -264,9 +295,10 @@
         "schedule_verification": {
           "source_ids": [
             "cbsl-xiamen-poster",
-            "cn-xiamen-24"
+            "cn-xiamen-24",
+            "youku-8221599"
           ],
-          "verified_at": "2026-12-15T08:01:08+08:00"
+          "verified_at": "2026-12-22T10:04:41+08:00"
         }
       },
       {
@@ -286,9 +318,10 @@
         "schedule_verification": {
           "source_ids": [
             "cbsl-xiamen-poster",
-            "cn-xiamen-24"
+            "cn-xiamen-24",
+            "youku-8221600"
           ],
-          "verified_at": "2026-12-15T08:01:08+08:00"
+          "verified_at": "2026-12-22T10:04:41+08:00"
         }
       },
       {
