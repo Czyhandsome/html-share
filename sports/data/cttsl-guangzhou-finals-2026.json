@@ -10,13 +10,14 @@
   "notices": [
     "比赛地点：宝能广州国际体育演艺中心。页面覆盖 4 场半决赛及 2 场冠军赛，不含国少选拔赛；出场阵容待赛前确认。",
     "12 月 27 日 16:00（北京时间）为女团、男团决赛共同赛段的公布时间，单场实际开球时间待确认。",
-    "团体总分按局累计，先赢 8 局即结束。出场顺序为双打、单打、单打、双打、单打。"
+    "团体总分按局累计，先赢 8 局即结束。出场顺序为双打、单打、单打、双打、单打。",
+    "咪咕体育节目表已列出四场半决赛与 12 月 27 日男女团决赛合场预约；单场直播间和实际播放尚待核验。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 广州乒超联赛总决赛",
-      "snapshot_at": "2026-12-19T09:02:32+08:00",
+      "snapshot_at": "2026-12-24T09:00:00+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -116,6 +117,20 @@
         "url": "https://www.xinhuanet.com/sports/20260803/d31c80ed12524003a555565d49a8123c/c.html",
         "kind": "independent",
         "family": "xinhua"
+      },
+      {
+        "id": "migu-schedule",
+        "label": "咪咕体育官方节目表（预约，实际播放待核验）",
+        "url": "https://www.miguvideo.com/p/schedule",
+        "kind": "independent",
+        "family": "migu"
+      },
+      {
+        "id": "migu-home",
+        "label": "咪咕体育官方预告：四场半决赛与男女团决赛合场",
+        "url": "https://m.miguvideo.com/",
+        "kind": "independent",
+        "family": "migu"
       }
     ],
     "rules": {
@@ -211,9 +226,10 @@
         "scheduled_at": "2026-12-25T11:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
-            "schedule"
+            "schedule",
+            "migu-schedule"
           ],
-          "verified_at": "2026-12-19T09:02:32+08:00"
+          "verified_at": "2026-12-24T09:00:00+08:00"
         }
       },
       {
@@ -231,9 +247,10 @@
         "scheduled_at": "2026-12-25T19:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
-            "schedule"
+            "schedule",
+            "migu-schedule"
           ],
-          "verified_at": "2026-12-19T09:02:32+08:00"
+          "verified_at": "2026-12-24T09:00:00+08:00"
         }
       },
       {
@@ -251,9 +268,10 @@
         "scheduled_at": "2026-12-27T16:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
-            "schedule"
+            "schedule",
+            "migu-home"
           ],
-          "verified_at": "2026-12-19T09:02:32+08:00"
+          "verified_at": "2026-12-24T09:00:00+08:00"
         }
       },
       {
@@ -271,9 +289,10 @@
         "scheduled_at": "2026-12-26T11:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
-            "schedule"
+            "schedule",
+            "migu-schedule"
           ],
-          "verified_at": "2026-12-19T09:02:32+08:00"
+          "verified_at": "2026-12-24T09:00:00+08:00"
         }
       },
       {
@@ -291,9 +310,10 @@
         "scheduled_at": "2026-12-26T19:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
-            "schedule"
+            "schedule",
+            "migu-schedule"
           ],
-          "verified_at": "2026-12-19T09:02:32+08:00"
+          "verified_at": "2026-12-24T09:00:00+08:00"
         }
       },
       {
@@ -311,9 +331,10 @@
         "scheduled_at": "2026-12-27T16:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
-            "schedule"
+            "schedule",
+            "migu-home"
           ],
-          "verified_at": "2026-12-19T09:02:32+08:00"
+          "verified_at": "2026-12-24T09:00:00+08:00"
         }
       }
     ]
