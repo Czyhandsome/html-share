@@ -11,13 +11,14 @@
     "比赛地点：宝能广州国际体育演艺中心。页面覆盖 4 场半决赛及 2 场冠军赛，不含国少选拔赛；出场阵容待赛前确认。",
     "12 月 27 日 16:00（北京时间）为女团、男团决赛共同赛段的公布时间，单场实际开球时间待确认。",
     "团体总分按局累计，先赢 8 局即结束。出场顺序为双打、单打、单打、双打、单打。",
-    "咪咕体育节目表已列出四场半决赛与 12 月 27 日男女团决赛合场预约；单场直播间和实际播放尚待核验。"
+    "咪咕体育节目表已列出四场半决赛与 12 月 27 日男女团决赛合场预约；单场直播间和实际播放尚待核验。",
+    "女团首场半决赛：山东鲁能 8:3 黄石东楚，第四盘打成 1:1 时团体赛结束，第五盘未打；逐局分据赛后战报，新浪体育总比分和局数交叉核对。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 广州乒超联赛总决赛",
-      "snapshot_at": "2026-12-24T09:00:00+08:00",
+      "snapshot_at": "2026-12-25T13:30:00+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -37,14 +38,52 @@
         "draw": "women",
         "team": "CHN",
         "name": "山东鲁能",
-        "players": []
+        "players": [
+          {
+            "id": "women-sd-ln-p1",
+            "name": "李仁思佳"
+          },
+          {
+            "id": "women-sd-ln-p2",
+            "name": "胡一"
+          },
+          {
+            "id": "women-sd-ln-p3",
+            "name": "蒯曼"
+          },
+          {
+            "id": "women-sd-ln-p4",
+            "name": "陈幸同"
+          }
+        ]
       },
       {
         "id": "women-hs-dc",
         "draw": "women",
         "team": "CHN",
         "name": "黄石东楚",
-        "players": []
+        "players": [
+          {
+            "id": "women-hs-dc-p1",
+            "name": "杨惠泽"
+          },
+          {
+            "id": "women-hs-dc-p2",
+            "name": "李益惠"
+          },
+          {
+            "id": "women-hs-dc-p3",
+            "name": "韩菲儿"
+          },
+          {
+            "id": "women-hs-dc-p4",
+            "name": "范姝涵"
+          },
+          {
+            "id": "women-hs-dc-p5",
+            "name": "王添艺"
+          }
+        ]
       },
       {
         "id": "women-sd-wq",
@@ -131,6 +170,41 @@
         "url": "https://m.miguvideo.com/",
         "kind": "independent",
         "family": "migu"
+      },
+      {
+        "id": "migu-sf1-lineup",
+        "label": "咪咕体育12月25日女团半决赛赛前出场顺序",
+        "url": "https://kandian.sina.cn/article_6320391439_178b9850f04001dzj7.html",
+        "kind": "independent",
+        "family": "migu"
+      },
+      {
+        "id": "sina-cttsl-dec25",
+        "label": "新浪体育12月25日终局及各盘局数",
+        "url": "https://match.sports.sina.com.cn/livecast/show_date.php?date=2026-12-25",
+        "kind": "independent",
+        "family": "sina"
+      },
+      {
+        "id": "sf1-points-report",
+        "label": "二郎神侃球（体育先锋眼转载）：四盘逐局战报",
+        "url": "https://kandian.sina.cn/article_7879995911_1d5af320702703bqfu.html",
+        "kind": "independent",
+        "family": "erlangshen"
+      },
+      {
+        "id": "sf1-final-report",
+        "label": "篮球殿堂：终结盘逐局分和四盘局数",
+        "url": "https://kandian.sina.cn/article_2195648472_82deefd800103e8ja.html?from=sports&subch=pingpang",
+        "kind": "independent",
+        "family": "basketball-hall"
+      },
+      {
+        "id": "sf1-kuai-report",
+        "label": "篮球殿堂：蒯曼对韩菲儿逐局战报",
+        "url": "https://kandian.sina.cn/article_2195648472_82deefd800103e8ik.html",
+        "kind": "independent",
+        "family": "basketball-hall"
       }
     ],
     "rules": {
@@ -230,7 +304,146 @@
             "migu-schedule"
           ],
           "verified_at": "2026-12-24T09:00:00+08:00"
-        }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-sd-ln-p1",
+                "women-sd-ln-p2"
+              ],
+              [
+                "women-hs-dc-p1",
+                "women-hs-dc-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                6,
+                11
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec25",
+                "sf1-points-report",
+                "sf1-final-report"
+              ],
+              "verified_at": "2026-12-25T13:30:00+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-sd-ln-p3"
+              ],
+              [
+                "women-hs-dc-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec25",
+                "sf1-points-report",
+                "sf1-kuai-report"
+              ],
+              "verified_at": "2026-12-25T13:30:00+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-sd-ln-p4"
+              ],
+              [
+                "women-hs-dc-p4"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                10,
+                12
+              ],
+              [
+                11,
+                4
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec25",
+                "sf1-points-report",
+                "sf1-final-report"
+              ],
+              "verified_at": "2026-12-25T13:30:00+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "women-sd-ln-p4",
+                "women-sd-ln-p3"
+              ],
+              [
+                "women-hs-dc-p5",
+                "women-hs-dc-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                5,
+                11
+              ],
+              [
+                11,
+                3
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec25",
+                "sf1-points-report",
+                "sf1-final-report"
+              ],
+              "verified_at": "2026-12-25T13:30:00+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-25"
       },
       {
         "id": "women-sf-2",
