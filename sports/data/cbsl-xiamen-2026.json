@@ -10,13 +10,14 @@
   "notices": [
     "厦门工人体育馆 · 常规赛第 11–14 轮。本页只覆盖厦门站 16 场团体对阵，不作全季积分排名。",
     "时间为北京时间；同一时段有两场团体赛，场地号、单场项目和出场阵容待官方当日确认。常规赛打满五场，单场采用三局两胜、每局 15 分，14 平后需净胜两分，21 分封顶。",
-    "12 月 24–25 日第 11–12 轮的优酷预约入口见各场详情「赛程」；开赛后能否播放以平台为准。"
+    "12 月 24–25 日第 11–12 轮的优酷预约入口见各场详情「赛程」；开赛后能否播放以平台为准。",
+    "第11轮四场、20盘结果：逐局来自中羽在线12月24日赛程，新浪体育独立核对全部20盘局数和四场总比分。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026–2027 中国羽毛球俱乐部超级联赛 · 厦门站",
-      "snapshot_at": "2026-12-22T22:00:00+08:00",
+      "snapshot_at": "2026-12-25T12:00:00+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -32,56 +33,304 @@
         "name": "深圳李宁羽众",
         "draw": "mixed-team",
         "team": "CHN",
-        "players": []
+        "players": [
+          {
+            "id": "shenzhen-p1",
+            "name": "罗意"
+          },
+          {
+            "id": "shenzhen-p2",
+            "name": "余亦珊"
+          },
+          {
+            "id": "shenzhen-p3",
+            "name": "陶羽飞"
+          },
+          {
+            "id": "shenzhen-p4",
+            "name": "吴拓斌"
+          },
+          {
+            "id": "shenzhen-p5",
+            "name": "谭可萱"
+          },
+          {
+            "id": "shenzhen-p6",
+            "name": "邬洛愉"
+          },
+          {
+            "id": "shenzhen-p7",
+            "name": "刘毅"
+          },
+          {
+            "id": "shenzhen-p8",
+            "name": "刘阳"
+          }
+        ]
       },
       {
         "id": "liaoning",
         "name": "辽宁",
         "draw": "mixed-team",
         "team": "CHN",
-        "players": []
+        "players": [
+          {
+            "id": "liaoning-p1",
+            "name": "张煜晗"
+          },
+          {
+            "id": "liaoning-p2",
+            "name": "徐佳妮"
+          },
+          {
+            "id": "liaoning-p3",
+            "name": "郭睿阳"
+          },
+          {
+            "id": "liaoning-p4",
+            "name": "冯子峻"
+          },
+          {
+            "id": "liaoning-p5",
+            "name": "李华洲"
+          },
+          {
+            "id": "liaoning-p6",
+            "name": "刘雨馨"
+          },
+          {
+            "id": "liaoning-p7",
+            "name": "冮子渔"
+          },
+          {
+            "id": "liaoning-p8",
+            "name": "林诗博"
+          }
+        ]
       },
       {
         "id": "hunan",
         "name": "湖南羽辉",
         "draw": "mixed-team",
         "team": "CHN",
-        "players": []
+        "players": [
+          {
+            "id": "hunan-p1",
+            "name": "张芷涵"
+          },
+          {
+            "id": "hunan-p2",
+            "name": "张芷睿"
+          },
+          {
+            "id": "hunan-p3",
+            "name": "高博帅"
+          },
+          {
+            "id": "hunan-p4",
+            "name": "夏昊亮"
+          },
+          {
+            "id": "hunan-p5",
+            "name": "向芋锦"
+          },
+          {
+            "id": "hunan-p6",
+            "name": "涂依娜"
+          },
+          {
+            "id": "hunan-p7",
+            "name": "林一凡"
+          },
+          {
+            "id": "hunan-p8",
+            "name": "杨佳峄"
+          }
+        ]
       },
       {
         "id": "xiamen",
         "name": "厦门银行",
         "draw": "mixed-team",
         "team": "CHN",
-        "players": []
+        "players": [
+          {
+            "id": "xiamen-p1",
+            "name": "黄东萍"
+          },
+          {
+            "id": "xiamen-p2",
+            "name": "志田千阳"
+          },
+          {
+            "id": "xiamen-p3",
+            "name": "董天尧"
+          },
+          {
+            "id": "xiamen-p4",
+            "name": "冯彦哲"
+          },
+          {
+            "id": "xiamen-p5",
+            "name": "瓦尔达尼"
+          },
+          {
+            "id": "xiamen-p6",
+            "name": "何济霆"
+          },
+          {
+            "id": "xiamen-p7",
+            "name": "任翔宇"
+          }
+        ]
       },
       {
         "id": "ruichang",
         "name": "瑞昌李宁羽球学院",
         "draw": "mixed-team",
         "team": "CHN",
-        "players": []
+        "players": [
+          {
+            "id": "ruichang-p1",
+            "name": "张殊贤"
+          },
+          {
+            "id": "ruichang-p2",
+            "name": "罗徐敏"
+          },
+          {
+            "id": "ruichang-p3",
+            "name": "廖汉琦"
+          },
+          {
+            "id": "ruichang-p4",
+            "name": "高家炫"
+          },
+          {
+            "id": "ruichang-p5",
+            "name": "黄可欣"
+          },
+          {
+            "id": "ruichang-p6",
+            "name": "王祉怡"
+          },
+          {
+            "id": "ruichang-p7",
+            "name": "李诗沣"
+          }
+        ]
       },
       {
         "id": "qingdao",
         "name": "青岛仁洲",
         "draw": "mixed-team",
         "team": "CHN",
-        "players": []
+        "players": [
+          {
+            "id": "qingdao-p1",
+            "name": "李怡婧"
+          },
+          {
+            "id": "qingdao-p2",
+            "name": "王漪朵"
+          },
+          {
+            "id": "qingdao-p3",
+            "name": "李卓耀"
+          },
+          {
+            "id": "qingdao-p4",
+            "name": "蒋振邦"
+          },
+          {
+            "id": "qingdao-p5",
+            "name": "张驰"
+          },
+          {
+            "id": "qingdao-p6",
+            "name": "李文珊"
+          },
+          {
+            "id": "qingdao-p7",
+            "name": "梁伟铿"
+          },
+          {
+            "id": "qingdao-p8",
+            "name": "陈柏阳"
+          }
+        ]
       },
       {
         "id": "jiangsu",
         "name": "江苏羽超",
         "draw": "mixed-team",
         "team": "CHN",
-        "players": []
+        "players": [
+          {
+            "id": "jiangsu-p1",
+            "name": "鲍骊婧"
+          },
+          {
+            "id": "jiangsu-p2",
+            "name": "史思宸"
+          },
+          {
+            "id": "jiangsu-p3",
+            "name": "刘宇轩"
+          },
+          {
+            "id": "jiangsu-p4",
+            "name": "郑惟罡"
+          },
+          {
+            "id": "jiangsu-p5",
+            "name": "丁柯蕴"
+          },
+          {
+            "id": "jiangsu-p6",
+            "name": "徐文婧"
+          },
+          {
+            "id": "jiangsu-p7",
+            "name": "屠懿宸"
+          }
+        ]
       },
       {
         "id": "zhejiang",
         "name": "浙江竞体",
         "draw": "mixed-team",
         "team": "CHN",
-        "players": []
+        "players": [
+          {
+            "id": "zhejiang-p1",
+            "name": "李茜"
+          },
+          {
+            "id": "zhejiang-p2",
+            "name": "刘嘉悦"
+          },
+          {
+            "id": "zhejiang-p3",
+            "name": "胡哲安"
+          },
+          {
+            "id": "zhejiang-p4",
+            "name": "朱一珺"
+          },
+          {
+            "id": "zhejiang-p5",
+            "name": "陈奕诺"
+          },
+          {
+            "id": "zhejiang-p6",
+            "name": "王昶"
+          },
+          {
+            "id": "zhejiang-p7",
+            "name": "谢浩南"
+          }
+        ]
       }
     ],
     "sources": [
@@ -196,6 +445,13 @@
         "url": "https://vku.youku.com/live/ilproom?id=8221604",
         "kind": "independent",
         "family": "youku"
+      },
+      {
+        "id": "sina-xiamen-24",
+        "label": "新浪体育12月24日赛果：四场团体总比分及全部20盘局数",
+        "url": "https://match.sports.sina.com.cn/livecast/show_date.php?date=2026-12-24",
+        "kind": "independent",
+        "family": "sina"
       }
     ],
     "rules": {
@@ -281,7 +537,174 @@
             "youku-8221597"
           ],
           "verified_at": "2026-12-22T10:04:41+08:00"
-        }
+        },
+        "court": 1,
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "shenzhen-p1",
+                "shenzhen-p2"
+              ],
+              [
+                "qingdao-p1",
+                "qingdao-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                17,
+                15
+              ],
+              [
+                10,
+                15
+              ],
+              [
+                10,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "shenzhen-p3"
+              ],
+              [
+                "qingdao-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                14,
+                16
+              ],
+              [
+                6,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "shenzhen-p4",
+                "shenzhen-p5"
+              ],
+              [
+                "qingdao-p4",
+                "qingdao-p5"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                9,
+                15
+              ],
+              [
+                9,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "shenzhen-p6"
+              ],
+              [
+                "qingdao-p6"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                18,
+                16
+              ],
+              [
+                10,
+                15
+              ],
+              [
+                8,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "shenzhen-p7",
+                "shenzhen-p8"
+              ],
+              [
+                "qingdao-p7",
+                "qingdao-p8"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                13,
+                15
+              ],
+              [
+                15,
+                10
+              ],
+              [
+                15,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-24"
       },
       {
         "id": "r11-hunan-liaoning",
@@ -304,7 +727,170 @@
             "youku-8221598"
           ],
           "verified_at": "2026-12-22T10:04:41+08:00"
-        }
+        },
+        "court": 2,
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "hunan-p1",
+                "hunan-p2"
+              ],
+              [
+                "liaoning-p1",
+                "liaoning-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                15,
+                8
+              ],
+              [
+                15,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "hunan-p3"
+              ],
+              [
+                "liaoning-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                15,
+                8
+              ],
+              [
+                15,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "hunan-p4",
+                "hunan-p5"
+              ],
+              [
+                "liaoning-p4",
+                "liaoning-p5"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                18,
+                16
+              ],
+              [
+                12,
+                15
+              ],
+              [
+                16,
+                14
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "hunan-p6"
+              ],
+              [
+                "liaoning-p6"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                7,
+                15
+              ],
+              [
+                15,
+                12
+              ],
+              [
+                15,
+                12
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "hunan-p7",
+                "hunan-p8"
+              ],
+              [
+                "liaoning-p7",
+                "liaoning-p8"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                15,
+                7
+              ],
+              [
+                15,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-24"
       },
       {
         "id": "r11-ruichang-zhejiang",
@@ -327,7 +913,162 @@
             "youku-8221599"
           ],
           "verified_at": "2026-12-22T10:04:41+08:00"
-        }
+        },
+        "court": 2,
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "ruichang-p1",
+                "ruichang-p2"
+              ],
+              [
+                "zhejiang-p1",
+                "zhejiang-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                15,
+                7
+              ],
+              [
+                15,
+                1
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "ruichang-p3"
+              ],
+              [
+                "zhejiang-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                5,
+                15
+              ],
+              [
+                6,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "ruichang-p4",
+                "ruichang-p5"
+              ],
+              [
+                "zhejiang-p4",
+                "zhejiang-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                15,
+                12
+              ],
+              [
+                15,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "ruichang-p6"
+              ],
+              [
+                "zhejiang-p5"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                15,
+                10
+              ],
+              [
+                15,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "ruichang-p7",
+                "ruichang-p4"
+              ],
+              [
+                "zhejiang-p6",
+                "zhejiang-p7"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                12,
+                15
+              ],
+              [
+                13,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-24"
       },
       {
         "id": "r11-jiangsu-xiamen",
@@ -350,7 +1091,166 @@
             "youku-8221600"
           ],
           "verified_at": "2026-12-22T10:04:41+08:00"
-        }
+        },
+        "court": 1,
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "jiangsu-p1",
+                "jiangsu-p2"
+              ],
+              [
+                "xiamen-p1",
+                "xiamen-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                6,
+                15
+              ],
+              [
+                11,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "jiangsu-p3"
+              ],
+              [
+                "xiamen-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                17,
+                19
+              ],
+              [
+                12,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "jiangsu-p4",
+                "jiangsu-p5"
+              ],
+              [
+                "xiamen-p4",
+                "xiamen-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                7,
+                15
+              ],
+              [
+                10,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "jiangsu-p6"
+              ],
+              [
+                "xiamen-p5"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                5,
+                15
+              ],
+              [
+                16,
+                18
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "jiangsu-p7",
+                "jiangsu-p4"
+              ],
+              [
+                "xiamen-p6",
+                "xiamen-p7"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                15,
+                9
+              ],
+              [
+                11,
+                15
+              ],
+              [
+                19,
+                17
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-24",
+                "sina-xiamen-24"
+              ],
+              "verified_at": "2026-12-25T12:00:00+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-24"
       },
       {
         "id": "r12-jiangsu-qingdao",
