@@ -24,13 +24,14 @@
     "团体赛已于 12 月 20 日结束。女团：江苏李宁女一队 3:0 甘肃女队，三连冠。男团：浙江男一队 3:0 广东男一队，队史首冠。男团决赛十一局比分已绑定，女团决赛九局见赛卡详情，待上游甘肃签位证据补齐。",
     "团体赛已于 12 月 20 日结束。女团：江苏李宁女一队 3:0 甘肃女队，三连冠。男团：浙江男一队 3:0 广东男一队，队史首冠。为保留原签表晋级关系，早轮数据尚未绑定的赛卡在详情中列出已核实赛果。",
     "12 月 21 日继续进行男女单打。央视频已列出 32 强逐场对阵：女单 18:00、18:35，男单 19:10、19:45（北京时间）。逐场赛程不等于完整晋级签表。",
-    "咪咕体育确认广东男一对山东四盘：周启豪 3:2 于海洋、林高远 3:0 全开源、袁烜松 1:3 王吉轩、周启豪 3:0 全开源；除林高远一盘外逐局得分仍待核实。"
+    "咪咕体育确认广东男一对山东四盘：周启豪 3:2 于海洋、林高远 3:0 全开源、袁烜松 1:3 王吉轩、周启豪 3:0 全开源；除林高远一盘外逐局得分仍待核实。",
+    "12月26日补录首日女团逐局数据，组别、阵容和逐盘比分与新浪赛事比分板交叉核验；新增G组第三轮两张对阵卡，甘肃3:1北京已绑定，上海二队对安徽的完整终场证据仍待核实。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 福州全国乒乓球锦标赛 · 团体",
-      "snapshot_at": "2026-12-26T08:05:00+08:00",
+      "snapshot_at": "2026-12-26T09:07:03+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -485,42 +486,128 @@
         "draw": "women",
         "team": "CHN",
         "name": "河南女队",
-        "players": []
+        "players": [
+          {
+            "id": "w-hen-p1",
+            "name": "朱培育"
+          },
+          {
+            "id": "w-hen-p2",
+            "name": "袁雪娇"
+          },
+          {
+            "id": "w-hen-p3",
+            "name": "郭芮辰"
+          }
+        ]
       },
       {
         "id": "w-gx",
         "draw": "women",
         "team": "CHN",
         "name": "广西李宁女队",
-        "players": []
+        "players": [
+          {
+            "id": "w-gx-p1",
+            "name": "卢佳"
+          },
+          {
+            "id": "w-gx-p2",
+            "name": "梁雅淇"
+          },
+          {
+            "id": "w-gx-p3",
+            "name": "谭颖妍"
+          }
+        ]
       },
       {
         "id": "w-sd2",
         "draw": "women",
         "team": "CHN",
         "name": "山东女二队",
-        "players": []
+        "players": [
+          {
+            "id": "w-sd2-p1",
+            "name": "王馨雅"
+          },
+          {
+            "id": "w-sd2-p2",
+            "name": "刘梓童"
+          },
+          {
+            "id": "w-sd2-p3",
+            "name": "高誉珊"
+          },
+          {
+            "id": "w-sd2-p4",
+            "name": "崔至贤"
+          }
+        ]
       },
       {
         "id": "w-sc",
         "draw": "women",
         "team": "CHN",
         "name": "四川女队",
-        "players": []
+        "players": [
+          {
+            "id": "w-sc-p1",
+            "name": "范思琦"
+          },
+          {
+            "id": "w-sc-p2",
+            "name": "高雨欣"
+          },
+          {
+            "id": "w-sc-p3",
+            "name": "刘子菱"
+          }
+        ]
       },
       {
         "id": "w-gz",
         "draw": "women",
         "team": "CHN",
         "name": "贵州女队",
-        "players": []
+        "players": [
+          {
+            "id": "w-gz-p1",
+            "name": "陈雯妍"
+          },
+          {
+            "id": "w-gz-p2",
+            "name": "张玲苒"
+          },
+          {
+            "id": "w-gz-p3",
+            "name": "许婕"
+          }
+        ]
       },
       {
         "id": "w-hun2",
         "draw": "women",
         "team": "CHN",
         "name": "湖南衡钢女二队",
-        "players": []
+        "players": [
+          {
+            "id": "w-hun2-p1",
+            "name": "田朝霞"
+          },
+          {
+            "id": "w-hun2-p2",
+            "name": "刘明鹤"
+          },
+          {
+            "id": "w-hun2-p3",
+            "name": "陈馨然"
+          },
+          {
+            "id": "w-hun2-p4",
+            "name": "吴卓琳"
+          }
+        ]
       },
       {
         "id": "w-tj",
@@ -547,14 +634,40 @@
         "draw": "women",
         "team": "CHN",
         "name": "云南银河女队",
-        "players": []
+        "players": [
+          {
+            "id": "w-yn-p1",
+            "name": "李姿熠"
+          },
+          {
+            "id": "w-yn-p2",
+            "name": "周辰钰"
+          },
+          {
+            "id": "w-yn-p3",
+            "name": "王宣贻"
+          }
+        ]
       },
       {
         "id": "w-qh",
         "draw": "women",
         "team": "CHN",
         "name": "青海米粒女队",
-        "players": []
+        "players": [
+          {
+            "id": "w-qh-p1",
+            "name": "张缤月"
+          },
+          {
+            "id": "w-qh-p2",
+            "name": "秦晓策"
+          },
+          {
+            "id": "w-qh-p3",
+            "name": "刘昕冉"
+          }
+        ]
       },
       {
         "id": "w-hub",
@@ -581,21 +694,64 @@
         "draw": "women",
         "team": "CHN",
         "name": "浙江Xuperman女队",
-        "players": []
+        "players": [
+          {
+            "id": "w-zj-p1",
+            "name": "杜韩静"
+          },
+          {
+            "id": "w-zj-p2",
+            "name": "任嘉懿"
+          },
+          {
+            "id": "w-zj-p3",
+            "name": "丁若涵"
+          }
+        ]
       },
       {
         "id": "w-heb2",
         "draw": "women",
         "team": "CHN",
         "name": "河北女二队",
-        "players": []
+        "players": [
+          {
+            "id": "w-heb2-p1",
+            "name": "丁一洋"
+          },
+          {
+            "id": "w-heb2-p2",
+            "name": "郭斯予"
+          },
+          {
+            "id": "w-heb2-p3",
+            "name": "周琦中"
+          }
+        ]
       },
       {
         "id": "w-sxi",
         "draw": "women",
         "team": "CHN",
         "name": "山西女队",
-        "players": []
+        "players": [
+          {
+            "id": "w-sxi-p1",
+            "name": "梁家怡"
+          },
+          {
+            "id": "w-sxi-p2",
+            "name": "韩菲儿"
+          },
+          {
+            "id": "w-sxi-p3",
+            "name": "张优佳"
+          },
+          {
+            "id": "w-sxi-p4",
+            "name": "吕文轩"
+          }
+        ]
       },
       {
         "id": "w-cq",
@@ -614,6 +770,10 @@
           {
             "id": "w-cq-p3",
             "name": "孟昱竹"
+          },
+          {
+            "id": "w-cq-p4",
+            "name": "苏艺馨"
           }
         ]
       },
@@ -622,7 +782,24 @@
         "draw": "women",
         "team": "CHN",
         "name": "辽宁女二队",
-        "players": []
+        "players": [
+          {
+            "id": "w-ln2-p1",
+            "name": "卓东霖"
+          },
+          {
+            "id": "w-ln2-p2",
+            "name": "万思妘"
+          },
+          {
+            "id": "w-ln2-p3",
+            "name": "郭依诺"
+          },
+          {
+            "id": "w-ln2-p4",
+            "name": "王鹤儒"
+          }
+        ]
       },
       {
         "id": "w-js2",
@@ -641,6 +818,10 @@
           {
             "id": "w-js2-p3",
             "name": "李潇逸"
+          },
+          {
+            "id": "w-js2-p4",
+            "name": "谢雨彤"
           }
         ]
       },
@@ -649,7 +830,28 @@
         "draw": "women",
         "team": "CHN",
         "name": "北京女队",
-        "players": []
+        "players": [
+          {
+            "id": "w-bj-p1",
+            "name": "覃予萱"
+          },
+          {
+            "id": "w-bj-p2",
+            "name": "祝启慧"
+          },
+          {
+            "id": "w-bj-p3",
+            "name": "杨惠泽"
+          },
+          {
+            "id": "w-bj-p4",
+            "name": "李雅可"
+          },
+          {
+            "id": "w-bj-p5",
+            "name": "张翔宇"
+          }
+        ]
       },
       {
         "id": "w-gs",
@@ -676,7 +878,24 @@
         "draw": "women",
         "team": "CHN",
         "name": "上海中心女二队",
-        "players": []
+        "players": [
+          {
+            "id": "w-sh2-p1",
+            "name": "王远"
+          },
+          {
+            "id": "w-sh2-p2",
+            "name": "易爱川"
+          },
+          {
+            "id": "w-sh2-p3",
+            "name": "马小惠"
+          },
+          {
+            "id": "w-sh2-p4",
+            "name": "廖晓晴"
+          }
+        ]
       },
       {
         "id": "w-ah",
@@ -735,6 +954,10 @@
           {
             "id": "w-jx-p3",
             "name": "魏艺雯"
+          },
+          {
+            "id": "w-jx-p4",
+            "name": "张舒芯"
           }
         ]
       },
@@ -1436,6 +1659,48 @@
         "url": "https://match.sports.sina.com.cn/livecast/index2.php?date=2026-12-18",
         "kind": "independent",
         "family": "sina-sports"
+      },
+      {
+        "id": "women-group-day1-points",
+        "label": "微博 yyy_ynot：首日女团两轮逐局赛果",
+        "url": "https://weibo.com/2/detail/5376881492493082",
+        "kind": "independent",
+        "family": "weibo-yyy-ynot"
+      },
+      {
+        "id": "group-sina-16",
+        "label": "新浪赛事直播中心：12月16日团体总比分及逐盘比分",
+        "url": "https://match.sports.sina.com.cn/livecast/index2.php?date=2026-12-16",
+        "kind": "independent",
+        "family": "sina"
+      },
+      {
+        "id": "group-sina-17",
+        "label": "新浪赛事直播中心：12月17日团体总比分及逐盘比分",
+        "url": "https://match.sports.sina.com.cn/livecast/index2.php?date=2026-12-17",
+        "kind": "independent",
+        "family": "sina"
+      },
+      {
+        "id": "women-g-r3-points",
+        "label": "微博草莓牛奶特别甜：甘肃对北京四盘逐局赛果（新浪转载页关联原帖）",
+        "url": "https://www.sina.cn/news/detail/5377812456017917.html",
+        "kind": "independent",
+        "family": "weibo-courtside-strawberry"
+      },
+      {
+        "id": "women-g-r3-points2",
+        "label": "体育博主精神病院派来的猴子：甘肃对北京四盘简写赛果（新浪关联原帖）",
+        "url": "https://www.sina.cn/news/detail/5376842294887894.html",
+        "kind": "independent",
+        "family": "weibo-courtside-monkey"
+      },
+      {
+        "id": "r3-schedule-sportsphoto",
+        "label": "中体在线：12月17日09:00第三轮团体小组赛",
+        "url": "https://www.sina.cn/news/detail/5374528431851347.html",
+        "kind": "independent",
+        "family": "sportsphoto"
       }
     ],
     "rules": {
@@ -2890,7 +3155,112 @@
           ],
           "verified_at": "2026-12-16T22:32:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-gd-p2"
+              ],
+              [
+                "w-sx-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-gd-p1"
+              ],
+              [
+                "w-sx-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                12,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-gd-p3"
+              ],
+              [
+                "w-sx-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-16"
       },
       {
         "id": "women-h-r1-02",
@@ -2913,7 +3283,186 @@
           ],
           "verified_at": "2026-12-16T22:32:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-jx-p4"
+              ],
+              [
+                "w-hlj2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                6,
+                11
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                5,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-jx-p2"
+              ],
+              [
+                "w-hlj2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                13
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-jx-p3"
+              ],
+              [
+                "w-hlj2-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                12,
+                10
+              ],
+              [
+                11,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "w-jx-p2"
+              ],
+              [
+                "w-hlj2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                1,
+                11
+              ],
+              [
+                5,
+                11
+              ],
+              [
+                2,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "w-jx-p4"
+              ],
+              [
+                "w-hlj2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                1
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                3,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-16"
       },
       {
         "id": "women-g-r1-03",
@@ -2936,7 +3485,112 @@
           ],
           "verified_at": "2026-12-16T22:32:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-bj-p1"
+              ],
+              [
+                "w-ah-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                3
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-bj-p2"
+              ],
+              [
+                "w-ah-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-bj-p3"
+              ],
+              [
+                "w-ah-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-16"
       },
       {
         "id": "women-g-r1-04",
@@ -2959,7 +3613,190 @@
           ],
           "verified_at": "2026-12-16T22:32:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-gs-p1"
+              ],
+              [
+                "w-sh2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-gs-p3"
+              ],
+              [
+                "w-sh2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                8
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                4,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-gs-p2"
+              ],
+              [
+                "w-sh2-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                13
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                4,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "w-gs-p1"
+              ],
+              [
+                "w-sh2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                4,
+                11
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "w-gs-p3"
+              ],
+              [
+                "w-sh2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-16"
       },
       {
         "id": "women-e-r1-05",
@@ -2982,7 +3819,190 @@
           ],
           "verified_at": "2026-12-16T22:32:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-zj-p1"
+              ],
+              [
+                "w-heb2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                12,
+                10
+              ],
+              [
+                13,
+                11
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-zj-p2"
+              ],
+              [
+                "w-heb2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                3,
+                11
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                6,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-zj-p3"
+              ],
+              [
+                "w-heb2-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                14,
+                12
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                4,
+                11
+              ],
+              [
+                9,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "w-zj-p1"
+              ],
+              [
+                "w-heb2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "w-zj-p2"
+              ],
+              [
+                "w-heb2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                11,
+                13
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                13
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-16"
       },
       {
         "id": "women-f-r1-06",
@@ -3005,7 +4025,157 @@
           ],
           "verified_at": "2026-12-16T22:32:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-cq-p2"
+              ],
+              [
+                "w-ln2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                6,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-cq-p3"
+              ],
+              [
+                "w-ln2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                9,
+                11
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                6,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-cq-p4"
+              ],
+              [
+                "w-ln2-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                3
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                13,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "w-cq-p2"
+              ],
+              [
+                "w-ln2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                5,
+                11
+              ],
+              [
+                4,
+                11
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                4,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-16"
       },
       {
         "id": "women-a-r1-07",
@@ -3156,7 +4326,112 @@
           ],
           "verified_at": "2026-12-16T22:32:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-yn-p1"
+              ],
+              [
+                "w-qh-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                3,
+                11
+              ],
+              [
+                4,
+                11
+              ],
+              [
+                7,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-yn-p2"
+              ],
+              [
+                "w-qh-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                8,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-yn-p3"
+              ],
+              [
+                "w-qh-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                4,
+                11
+              ],
+              [
+                2,
+                11
+              ],
+              [
+                6,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-16"
       },
       {
         "id": "women-c-r1-09",
@@ -3179,7 +4454,120 @@
           ],
           "verified_at": "2026-12-16T22:32:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-gz-p1"
+              ],
+              [
+                "w-hun2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                5,
+                11
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                8,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-gz-p2"
+              ],
+              [
+                "w-hun2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                6,
+                11
+              ],
+              [
+                10,
+                12
+              ],
+              [
+                5,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-gz-p3"
+              ],
+              [
+                "w-hun2-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                9,
+                11
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                8,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-16"
       },
       {
         "id": "women-b-r1-10",
@@ -3202,7 +4590,112 @@
           ],
           "verified_at": "2026-12-16T22:32:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-gx-p1"
+              ],
+              [
+                "w-sd2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                7,
+                11
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                7,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-gx-p2"
+              ],
+              [
+                "w-sd2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                5,
+                11
+              ],
+              [
+                11,
+                1
+              ],
+              [
+                2,
+                11
+              ],
+              [
+                4,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-gx-p3"
+              ],
+              [
+                "w-sd2-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                5,
+                11
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                8,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-16"
       },
       {
         "id": "women-f-r1-12",
@@ -3225,7 +4718,153 @@
           ],
           "verified_at": "2026-12-16T22:32:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-sxi-p1"
+              ],
+              [
+                "w-js2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                8,
+                11
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                6,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-sxi-p2"
+              ],
+              [
+                "w-js2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                18,
+                20
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-sxi-p3"
+              ],
+              [
+                "w-js2-p4"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "w-sxi-p2"
+              ],
+              [
+                "w-js2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                7,
+                11
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                2
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-16"
       },
       {
         "id": "women-d-r2-01",
@@ -3248,7 +4887,116 @@
           ],
           "verified_at": "2026-12-16T22:32:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-tj-p1"
+              ],
+              [
+                "w-qh-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                12,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-tj-p2"
+              ],
+              [
+                "w-qh-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                3
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-tj-p3"
+              ],
+              [
+                "w-qh-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                12,
+                14
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-16"
       },
       {
         "id": "women-b-r2-02",
@@ -3271,7 +5019,149 @@
           ],
           "verified_at": "2026-12-16T22:32:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-hen-p1"
+              ],
+              [
+                "w-sd2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                6,
+                11
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                8,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-hen-p2"
+              ],
+              [
+                "w-sd2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                3
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-hen-p3"
+              ],
+              [
+                "w-sd2-p4"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "w-hen-p2"
+              ],
+              [
+                "w-sd2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-16"
       },
       {
         "id": "women-c-r2-03",
@@ -3294,7 +5184,116 @@
           ],
           "verified_at": "2026-12-16T22:32:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-sc-p1"
+              ],
+              [
+                "w-hun2-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                12,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-sc-p2"
+              ],
+              [
+                "w-hun2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                4
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-sc-p3"
+              ],
+              [
+                "w-hun2-p4"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                11,
+                2
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-16"
       },
       {
         "id": "women-a-r2-04",
@@ -3344,7 +5343,29 @@
               [
                 "w-hai-p1"
               ]
-            ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                2
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
           },
           {
             "position": 2,
@@ -3355,7 +5376,33 @@
               [
                 "w-hai-p2"
               ]
-            ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                8
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
           },
           {
             "position": 3,
@@ -3366,29 +5413,29 @@
               [
                 "w-hai-p3"
               ]
-            ]
-          },
-          {
-            "position": 4,
-            "lineup": [
+            ],
+            "status": "completed",
+            "games": [
               [
-                "w-fj-p1"
+                15,
+                13
               ],
               [
-                "w-hai-p2"
-              ]
-            ]
-          },
-          {
-            "position": 5,
-            "lineup": [
-              [
-                "w-fj-p2"
+                11,
+                7
               ],
               [
-                "w-hai-p1"
+                11,
+                5
               ]
-            ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
           }
         ]
       },
@@ -3413,7 +5460,120 @@
           ],
           "verified_at": "2026-12-16T22:32:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-hub-p1"
+              ],
+              [
+                "w-heb2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-hub-p2"
+              ],
+              [
+                "w-heb2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                10,
+                12
+              ],
+              [
+                11,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-hub-p3"
+              ],
+              [
+                "w-heb2-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                12,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-16"
       },
       {
         "id": "women-f-r2-06",
@@ -3436,7 +5596,198 @@
           ],
           "verified_at": "2026-12-16T22:32:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-sxi-p2"
+              ],
+              [
+                "w-ln2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                3
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                2
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-sxi-p1"
+              ],
+              [
+                "w-ln2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                4,
+                11
+              ],
+              [
+                7,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-sxi-p4"
+              ],
+              [
+                "w-ln2-p4"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                3,
+                11
+              ],
+              [
+                11,
+                13
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                5,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "w-sxi-p2"
+              ],
+              [
+                "w-ln2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                7,
+                11
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "w-sxi-p1"
+              ],
+              [
+                "w-ln2-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                12,
+                10
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-16"
       },
       {
         "id": "women-g-r2-07",
@@ -3459,7 +5810,153 @@
           ],
           "verified_at": "2026-12-16T22:32:00+08:00"
         },
-        "blocker": "待核实终场比分。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-bj-p4"
+              ],
+              [
+                "w-sh2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-bj-p1"
+              ],
+              [
+                "w-sh2-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                13
+              ],
+              [
+                14,
+                16
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                5,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-bj-p5"
+              ],
+              [
+                "w-sh2-p4"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                5
+              ],
+              [
+                12,
+                10
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "w-bj-p1"
+              ],
+              [
+                "w-sh2-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                6,
+                11
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                12,
+                10
+              ],
+              [
+                13,
+                11
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-16"
       },
       {
         "id": "women-g-r2-08",
@@ -3509,7 +6006,30 @@
               [
                 "w-gs-p1"
               ]
-            ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                5,
+                11
+              ],
+              [
+                1,
+                11
+              ],
+              [
+                6,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16",
+                "women-js-live"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
           },
           {
             "position": 2,
@@ -3520,7 +6040,30 @@
               [
                 "w-gs-p2"
               ]
-            ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                4,
+                11
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                7,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16",
+                "women-js-live"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
           },
           {
             "position": 3,
@@ -3555,7 +6098,8 @@
               ]
             ]
           }
-        ]
+        ],
+        "blocker": "官方终场甘肃3:0安徽。前两盘逐局已交叉核实；刘高阳对袁毓辰逐盘来源存在3:0、3:1冲突，第三盘逐局暂不绑定。"
       },
       {
         "id": "women-h-r2-09",
@@ -3746,7 +6290,29 @@
               [
                 "w-jx-p1"
               ]
-            ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                3
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
           },
           {
             "position": 2,
@@ -3757,7 +6323,29 @@
               [
                 "w-jx-p2"
               ]
-            ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                4
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
           },
           {
             "position": 3,
@@ -3768,29 +6356,33 @@
               [
                 "w-jx-p3"
               ]
-            ]
-          },
-          {
-            "position": 4,
-            "lineup": [
+            ],
+            "status": "completed",
+            "games": [
               [
-                "w-sx-p1"
+                10,
+                12
               ],
               [
-                "w-jx-p2"
-              ]
-            ]
-          },
-          {
-            "position": 5,
-            "lineup": [
-              [
-                "w-sx-p2"
+                11,
+                6
               ],
               [
-                "w-jx-p1"
+                11,
+                9
+              ],
+              [
+                12,
+                10
               ]
-            ]
+            ],
+            "verification": {
+              "source_ids": [
+                "women-group-day1-points",
+                "group-sina-16"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
           }
         ]
       },
@@ -4616,6 +7208,200 @@
           }
         },
         "completed_date": "2026-12-18"
+      },
+      {
+        "id": "women-g-r3-w-gs-w-bj",
+        "stage": "women-groups",
+        "round": "第 3 轮",
+        "group": "women-g",
+        "slots": [
+          {
+            "team": "w-gs"
+          },
+          {
+            "team": "w-bj"
+          }
+        ],
+        "scheduled_at": "2026-12-17T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-sina-17",
+            "groups",
+            "r3-schedule-sportsphoto"
+          ],
+          "verified_at": "2026-12-26T09:07:03+08:00"
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-gs-p1"
+              ],
+              [
+                "w-bj-p4"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                2
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "group-sina-17",
+                "women-g-r3-points",
+                "women-g-r3-points2"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-gs-p3"
+              ],
+              [
+                "w-bj-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                10,
+                12
+              ],
+              [
+                5,
+                11
+              ],
+              [
+                5,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "group-sina-17",
+                "women-g-r3-points",
+                "women-g-r3-points2"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-gs-p2"
+              ],
+              [
+                "w-bj-p5"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                12,
+                14
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "group-sina-17",
+                "women-g-r3-points",
+                "women-g-r3-points2"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "w-gs-p1"
+              ],
+              [
+                "w-bj-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                3
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "group-sina-17",
+                "women-g-r3-points",
+                "women-g-r3-points2"
+              ],
+              "verified_at": "2026-12-26T09:07:03+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-17"
+      },
+      {
+        "id": "women-g-r3-w-sh2-w-ah",
+        "stage": "women-groups",
+        "round": "第 3 轮",
+        "group": "women-g",
+        "slots": [
+          {
+            "team": "w-sh2"
+          },
+          {
+            "team": "w-ah"
+          }
+        ],
+        "scheduled_at": "2026-12-17T09:00:00+08:00",
+        "schedule_verification": {
+          "source_ids": [
+            "group-sina-17",
+            "groups",
+            "r3-schedule-sportsphoto"
+          ],
+          "verified_at": "2026-12-26T09:07:03+08:00"
+        },
+        "blocker": "新浪赛事比分板列上海中心女二队3:0安徽女队，官方终场或完整逐局待核，暂不绑定。"
       },
       {
         "id": "women-r16-01",
