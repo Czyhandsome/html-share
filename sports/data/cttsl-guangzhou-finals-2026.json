@@ -12,13 +12,14 @@
     "12 月 27 日 16:00（北京时间）为女团、男团决赛共同赛段的公布时间，单场实际开球时间待确认。",
     "团体总分按局累计，先赢 8 局即结束。出场顺序为双打、单打、单打、双打、单打。",
     "咪咕体育节目表已列出四场半决赛与 12 月 27 日男女团决赛合场预约；单场直播间和实际播放尚待核验。",
-    "女团首场半决赛：山东鲁能 8:3 黄石东楚，第四盘打成 1:1 时团体赛结束，第五盘未打；逐局分据赛后战报，新浪体育总比分和局数交叉核对。"
+    "女团首场半决赛：山东鲁能 8:3 黄石东楚，第四盘打成 1:1 时团体赛结束，第五盘未打；逐局分据赛后战报，新浪体育总比分和局数交叉核对。",
+    "男团首场半决赛：上海地产集团 8:3 北京一点心动，第四盘打成 1:1 时团体赛结束，第五盘未打；逐局分据体坛周报，新浪体育总比分和局数交叉核对。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 广州乒超联赛总决赛",
-      "snapshot_at": "2026-12-26T08:00:00+08:00",
+      "snapshot_at": "2026-12-26T14:31:11+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -138,14 +139,52 @@
         "draw": "men",
         "team": "CHN",
         "name": "北京一点心动",
-        "players": []
+        "players": [
+          {
+            "id": "men-bj-ydxd-p1",
+            "name": "牛冠凯"
+          },
+          {
+            "id": "men-bj-ydxd-p2",
+            "name": "唐乙仁"
+          },
+          {
+            "id": "men-bj-ydxd-p3",
+            "name": "黄友政"
+          },
+          {
+            "id": "men-bj-ydxd-p4",
+            "name": "徐瑛彬"
+          }
+        ]
       },
       {
         "id": "men-sh-realestate",
         "draw": "men",
         "team": "CHN",
         "name": "上海地产集团",
-        "players": []
+        "players": [
+          {
+            "id": "men-sh-realestate-p1",
+            "name": "周恺"
+          },
+          {
+            "id": "men-sh-realestate-p2",
+            "name": "袁励岑"
+          },
+          {
+            "id": "men-sh-realestate-p3",
+            "name": "林诗栋"
+          },
+          {
+            "id": "men-sh-realestate-p4",
+            "name": "周冠宏"
+          },
+          {
+            "id": "men-sh-realestate-p5",
+            "name": "赵钊彦"
+          }
+        ]
       },
       {
         "id": "men-sd-wq",
@@ -260,6 +299,27 @@
         "url": "https://www.thepaper.cn/newsDetail_forward_34789422",
         "kind": "independent",
         "family": "xinhua"
+      },
+      {
+        "id": "sina-cttsl-dec26",
+        "label": "新浪体育12月26日终局及各盘局数",
+        "url": "https://match.sports.sina.com.cn/livecast/show_date.php?date=2026-12-26",
+        "kind": "independent",
+        "family": "sina"
+      },
+      {
+        "id": "men-sf1-titan-report",
+        "label": "体坛周报：男团首场半决赛四盘11局完整战报",
+        "url": "https://www.titan24.com/publish/app/data/2026/12/26/752658/os_news.html",
+        "kind": "independent",
+        "family": "titan"
+      },
+      {
+        "id": "men-sf1-erlang-report",
+        "label": "二郎神侃球：首盘双打及第二盘单打逐局战报",
+        "url": "https://kandian.sina.cn/article_7879995911_1d5af320702703bwk7.html",
+        "kind": "independent",
+        "family": "erlangshen"
       }
     ],
     "rules": {
@@ -704,7 +764,143 @@
             "migu-schedule"
           ],
           "verified_at": "2026-12-24T09:00:00+08:00"
-        }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-bj-ydxd-p1",
+                "men-bj-ydxd-p2"
+              ],
+              [
+                "men-sh-realestate-p1",
+                "men-sh-realestate-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                7,
+                11
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec26",
+                "men-sf1-titan-report",
+                "men-sf1-erlang-report"
+              ],
+              "verified_at": "2026-12-26T14:31:11+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-bj-ydxd-p3"
+              ],
+              [
+                "men-sh-realestate-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                8
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                12,
+                14
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec26",
+                "men-sf1-titan-report"
+              ],
+              "verified_at": "2026-12-26T14:31:11+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-bj-ydxd-p4"
+              ],
+              [
+                "men-sh-realestate-p4"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                7,
+                11
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                5,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec26",
+                "men-sf1-titan-report"
+              ],
+              "verified_at": "2026-12-26T14:31:11+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-bj-ydxd-p3",
+                "men-bj-ydxd-p4"
+              ],
+              [
+                "men-sh-realestate-p5",
+                "men-sh-realestate-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                8,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec26",
+                "men-sf1-titan-report"
+              ],
+              "verified_at": "2026-12-26T14:31:11+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-26"
       },
       {
         "id": "men-sf-2",
