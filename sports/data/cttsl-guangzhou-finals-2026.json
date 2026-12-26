@@ -18,7 +18,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 广州乒超联赛总决赛",
-      "snapshot_at": "2026-12-25T13:30:00+08:00",
+      "snapshot_at": "2026-12-26T08:00:00+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -90,14 +90,48 @@
         "draw": "women",
         "team": "CHN",
         "name": "山东魏桥·向尚运动",
-        "players": []
+        "players": [
+          {
+            "id": "women-sd-wq-p1",
+            "name": "钱天一"
+          },
+          {
+            "id": "women-sd-wq-p2",
+            "name": "祝启慧"
+          },
+          {
+            "id": "women-sd-wq-p3",
+            "name": "王艺迪"
+          },
+          {
+            "id": "women-sd-wq-p4",
+            "name": "何卓佳"
+          }
+        ]
       },
       {
         "id": "women-sh-center",
         "draw": "women",
         "team": "CHN",
         "name": "上海中心",
-        "players": []
+        "players": [
+          {
+            "id": "women-sh-center-p1",
+            "name": "孙铭阳"
+          },
+          {
+            "id": "women-sh-center-p2",
+            "name": "王远"
+          },
+          {
+            "id": "women-sh-center-p3",
+            "name": "陈熠"
+          },
+          {
+            "id": "women-sh-center-p4",
+            "name": "石洵瑶"
+          }
+        ]
       },
       {
         "id": "men-bj-ydxd",
@@ -205,6 +239,27 @@
         "url": "https://kandian.sina.cn/article_2195648472_82deefd800103e8ik.html",
         "kind": "independent",
         "family": "basketball-hall"
+      },
+      {
+        "id": "sf2-gdtv-report",
+        "label": "广东体育频道：女团半决赛第二场四盘逐局战报",
+        "url": "https://kandian.sina.cn/article_6418607053_17e942bcd01901o9zl.html",
+        "kind": "independent",
+        "family": "gdtv"
+      },
+      {
+        "id": "sf2-zhibo8-report",
+        "label": "直播吧：女团第二场半决赛11局比分",
+        "url": "https://m.zhibo8.com/news/web/other/2026-12-25/6b2e72471e6b6native.htm",
+        "kind": "independent",
+        "family": "zhibo8"
+      },
+      {
+        "id": "sf2-xinhua-report",
+        "label": "新华社（澎湃新闻转载）：两场女团半决赛赛果及决赛对阵",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34789422",
+        "kind": "independent",
+        "family": "xinhua"
       }
     ],
     "rules": {
@@ -464,7 +519,150 @@
             "migu-schedule"
           ],
           "verified_at": "2026-12-24T09:00:00+08:00"
-        }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-sd-wq-p1",
+                "women-sd-wq-p2"
+              ],
+              [
+                "women-sh-center-p1",
+                "women-sh-center-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                4
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                11,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec25",
+                "sf2-gdtv-report",
+                "sf2-zhibo8-report",
+                "sf2-xinhua-report"
+              ],
+              "verified_at": "2026-12-26T08:00:00+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-sd-wq-p3"
+              ],
+              [
+                "women-sh-center-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                10,
+                12
+              ],
+              [
+                4,
+                11
+              ],
+              [
+                11,
+                4
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec25",
+                "sf2-gdtv-report",
+                "sf2-zhibo8-report",
+                "sf2-xinhua-report"
+              ],
+              "verified_at": "2026-12-26T08:00:00+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-sd-wq-p4"
+              ],
+              [
+                "women-sh-center-p4"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                8,
+                11
+              ],
+              [
+                1,
+                11
+              ],
+              [
+                10,
+                12
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec25",
+                "sf2-gdtv-report",
+                "sf2-zhibo8-report",
+                "sf2-xinhua-report"
+              ],
+              "verified_at": "2026-12-26T08:00:00+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "women-sd-wq-p3",
+                "women-sd-wq-p4"
+              ],
+              [
+                "women-sh-center-p3",
+                "women-sh-center-p4"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                4,
+                11
+              ],
+              [
+                10,
+                12
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec25",
+                "sf2-gdtv-report",
+                "sf2-zhibo8-report",
+                "sf2-xinhua-report"
+              ],
+              "verified_at": "2026-12-26T08:00:00+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-25"
       },
       {
         "id": "women-final",
