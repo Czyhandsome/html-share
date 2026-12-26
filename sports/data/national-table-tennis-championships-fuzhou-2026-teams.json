@@ -30,7 +30,7 @@
     "schema_version": 1,
     "event": {
       "name": "2026 福州全国乒乓球锦标赛 · 团体",
-      "snapshot_at": "2026-12-22T20:06:00+08:00",
+      "snapshot_at": "2026-12-26T08:05:00+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -1422,6 +1422,20 @@
         "url": "https://www.ttline.cn/ppnew/news/202612/ppnew_14625.html",
         "kind": "independent",
         "family": "ttline"
+      },
+      {
+        "id": "r16-gs-fj-points",
+        "label": "体育博主精神病院派来的猴子：甘肃对福建四盘逐局记录（简写计分）",
+        "url": "https://www.sina.cn/news/detail/5377433785602648.html",
+        "kind": "independent",
+        "family": "weibo-sports-blogger"
+      },
+      {
+        "id": "r16-sina-rubbers",
+        "label": "新浪体育12月18日比赛列表：刘高阳、赵尚、迟歌各盘完赛局数",
+        "url": "https://match.sports.sina.com.cn/livecast/index2.php?date=2026-12-18",
+        "kind": "independent",
+        "family": "sina-sports"
       }
     ],
     "rules": {
@@ -4663,7 +4677,157 @@
           ],
           "verified_at": "2026-12-18T07:03:30+08:00"
         },
-        "blocker": "终场总比分已交叉核对：甘肃女队 3:1 福建挺拔女队（新浪体育比分板与甘肃发布）。尚无赛事官方终场或完整分盘逐局记录，暂不绑定晋级签位。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "w-gs-p3"
+              ],
+              [
+                "w-fj-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                9
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "r16-gs-fj-points",
+                "r16-sina-rubbers",
+                "r16-gansu-report"
+              ],
+              "verified_at": "2026-12-26T08:05:00+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "w-gs-p1"
+              ],
+              [
+                "w-fj-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                1
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "r16-gs-fj-points",
+                "r16-sina-rubbers",
+                "r16-gansu-report"
+              ],
+              "verified_at": "2026-12-26T08:05:00+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "w-gs-p2"
+              ],
+              [
+                "w-fj-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                12,
+                14
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                10,
+                12
+              ],
+              [
+                11,
+                9
+              ],
+              [
+                8,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "r16-gs-fj-points",
+                "r16-sina-rubbers",
+                "r16-gansu-report"
+              ],
+              "verified_at": "2026-12-26T08:05:00+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "w-gs-p1"
+              ],
+              [
+                "w-fj-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "r16-gs-fj-points",
+                "r16-sina-rubbers",
+                "r16-gansu-report"
+              ],
+              "verified_at": "2026-12-26T08:05:00+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-18"
       },
       {
         "id": "women-r16-03",
