@@ -13,13 +13,14 @@
     "团体总分按局累计，先赢 8 局即结束。出场顺序为双打、单打、单打、双打、单打。",
     "咪咕体育节目表已列出四场半决赛与 12 月 27 日男女团决赛合场预约；单场直播间和实际播放尚待核验。",
     "女团首场半决赛：山东鲁能 8:3 黄石东楚，第四盘打成 1:1 时团体赛结束，第五盘未打；逐局分据赛后战报，新浪体育总比分和局数交叉核对。",
-    "男团首场半决赛：上海地产集团 8:3 北京一点心动，第四盘打成 1:1 时团体赛结束，第五盘未打；逐局分据体坛周报，新浪体育总比分和局数交叉核对。"
+    "男团首场半决赛：上海地产集团 8:3 北京一点心动，第四盘打成 1:1 时团体赛结束，第五盘未打；逐局分据体坛周报，新浪体育总比分和局数交叉核对。",
+    "男团第二场半决赛：山东魏桥 8:4 黄石东楚，四盘12局完整，第五盘未打；逐局分据赛后战报，新浪体育总比分和各盘局数交叉核对。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 广州乒超联赛总决赛",
-      "snapshot_at": "2026-12-26T14:31:11+08:00",
+      "snapshot_at": "2026-12-26T22:05:45+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -191,14 +192,48 @@
         "draw": "men",
         "team": "CHN",
         "name": "山东魏桥·向尚运动",
-        "players": []
+        "players": [
+          {
+            "id": "men-sd-wq-p1",
+            "name": "周启豪"
+          },
+          {
+            "id": "men-sd-wq-p2",
+            "name": "李和宸"
+          },
+          {
+            "id": "men-sd-wq-p3",
+            "name": "梁靖崑"
+          },
+          {
+            "id": "men-sd-wq-p4",
+            "name": "王楚钦"
+          }
+        ]
       },
       {
         "id": "men-hs-dc",
         "draw": "men",
         "team": "CHN",
         "name": "黄石东楚",
-        "players": []
+        "players": [
+          {
+            "id": "men-hs-dc-p1",
+            "name": "薛飞"
+          },
+          {
+            "id": "men-hs-dc-p2",
+            "name": "闫安"
+          },
+          {
+            "id": "men-hs-dc-p3",
+            "name": "温瑞博"
+          },
+          {
+            "id": "men-hs-dc-p4",
+            "name": "向鹏"
+          }
+        ]
       }
     ],
     "sources": [
@@ -320,6 +355,41 @@
         "url": "https://kandian.sina.cn/article_7879995911_1d5af320702703bwk7.html",
         "kind": "independent",
         "family": "erlangshen"
+      },
+      {
+        "id": "men-sf2-first",
+        "label": "微博体育博主：周启豪/李和宸首盘及逐局比分",
+        "url": "https://www.sina.cn/news/detail/5380459913282638.html",
+        "kind": "independent",
+        "family": "weibo"
+      },
+      {
+        "id": "men-sf2-second",
+        "label": "齐帅：梁靖崑对温瑞博逐局战报",
+        "url": "https://kandian.sina.cn/article_1212021415_483dfaa700101t0qv.html",
+        "kind": "independent",
+        "family": "qishuai"
+      },
+      {
+        "id": "men-sf2-third",
+        "label": "篮球殿堂：王楚钦对向鹏逐局战报",
+        "url": "https://kandian.sina.cn/article_2195648472_82deefd800103e9ql.html?from=sports&subch=pingpang",
+        "kind": "independent",
+        "family": "basketball-hall"
+      },
+      {
+        "id": "men-sf2-fourth",
+        "label": "篮球殿堂：第四盘双打逐局战报",
+        "url": "https://kandian.sina.cn/article_2195648472_82deefd800103e9qu.html?from=sports&subch=pingpang",
+        "kind": "independent",
+        "family": "basketball-hall"
+      },
+      {
+        "id": "men-sf2-final",
+        "label": "齐帅：魏桥8:4黄石及第四盘逐局战报",
+        "url": "https://kandian.sina.cn/article_1212021415_483dfaa700101t0ys.html",
+        "kind": "independent",
+        "family": "qishuai"
       }
     ],
     "rules": {
@@ -921,7 +991,150 @@
             "migu-schedule"
           ],
           "verified_at": "2026-12-24T09:00:00+08:00"
-        }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-sd-wq-p1",
+                "men-sd-wq-p2"
+              ],
+              [
+                "men-hs-dc-p1",
+                "men-hs-dc-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec26",
+                "men-sf2-first",
+                "men-sf2-final"
+              ],
+              "verified_at": "2026-12-26T22:05:45+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-sd-wq-p3"
+              ],
+              [
+                "men-hs-dc-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                12,
+                10
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                9,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec26",
+                "men-sf2-second",
+                "men-sf2-first"
+              ],
+              "verified_at": "2026-12-26T22:05:45+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-sd-wq-p4"
+              ],
+              [
+                "men-hs-dc-p4"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                7,
+                11
+              ],
+              [
+                12,
+                10
+              ],
+              [
+                11,
+                3
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec26",
+                "men-sf2-third",
+                "men-sf2-first"
+              ],
+              "verified_at": "2026-12-26T22:05:45+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-sd-wq-p4",
+                "men-sd-wq-p3"
+              ],
+              [
+                "men-hs-dc-p3",
+                "men-hs-dc-p4"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                10,
+                12
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                13,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec26",
+                "men-sf2-fourth",
+                "men-sf2-final"
+              ],
+              "verified_at": "2026-12-26T22:05:45+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-26"
       },
       {
         "id": "men-final",
