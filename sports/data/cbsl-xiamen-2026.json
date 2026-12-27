@@ -14,13 +14,14 @@
     "第11轮四场、20盘结果：逐局来自中羽在线12月24日赛程，新浪体育独立核对全部20盘局数和四场总比分。",
     "第13轮下午：瑞昌5:0深圳、浙江3:2辽宁；中羽在线逐局比分与新浪盘分及团体终场交叉核对。浙江男双王昶/朱一珺一盘因弃权判负，未编造局分，原因未核实。",
     "第13轮晚间：厦门3:2青岛、江苏3:2湖南。12月27日通过优酷单场回放标题及独立逐局赛况核实第二盘为刘宇轩2:0高博帅（15:9、15:11），纠正中羽陆光祖名单冲突，五盘补齐。",
-    "第14轮下午：浙江5:0深圳、青岛4:1湖南；中羽在线逐局比分与新浪盘分及团体终场交叉核对。"
+    "第14轮下午：浙江5:0深圳、青岛4:1湖南；中羽在线逐局比分与新浪盘分及团体终场交叉核对。",
+    "第14轮晚场：厦门5:0辽宁五盘齐全；瑞昌4:1江苏总比分多源一致，男单陆光祖退赛、末盘瑞昌男双弃权已按实际状态录入，女单对手名单有冲突，待回放核实。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026–2027 中国羽毛球俱乐部超级联赛 · 厦门站",
-      "snapshot_at": "2026-12-27T16:30:59+08:00",
+      "snapshot_at": "2026-12-27T21:32:43+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -612,6 +613,20 @@
         "url": "https://match.sports.sina.com.cn/livecast/index2.php?date=2026-12-27",
         "kind": "independent",
         "family": "sina"
+      },
+      {
+        "id": "xiaoxingxing-xiamen-27",
+        "label": "小星星侃大山12月27日20:15赛况：瑞昌4:1江苏、实际退赛与弃权",
+        "url": "https://www.sina.cn/news/detail/5380831667553992.html",
+        "kind": "independent",
+        "family": "xiaoxingxing"
+      },
+      {
+        "id": "niuniu-xiamen-27-ws",
+        "label": "牛牛的羽球日记12月27日19:32女单赛况（对手名单存在冲突）",
+        "url": "https://www.sina.cn/news/detail/5380820879542414.html",
+        "kind": "independent",
+        "family": "niuniu"
       }
     ],
     "rules": {
@@ -3262,7 +3277,126 @@
             "cn-xiamen-27"
           ],
           "verified_at": "2026-12-15T08:01:08+08:00"
-        }
+        },
+        "court": 2,
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "ruichang-p1",
+                "ruichang-p2"
+              ],
+              [
+                "jiangsu-p1",
+                "jiangsu-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                15,
+                12
+              ],
+              [
+                15,
+                12
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-27",
+                "sina-xiamen-27"
+              ],
+              "verified_at": "2026-12-27T21:32:43+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "ruichang-p4",
+                "ruichang-p5"
+              ],
+              [
+                "jiangsu-p10",
+                "jiangsu-p5"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                15,
+                7
+              ],
+              [
+                15,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-27",
+                "sina-xiamen-27"
+              ],
+              "verified_at": "2026-12-27T21:32:43+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "ruichang-p7"
+              ],
+              [
+                "jiangsu-p10"
+              ]
+            ],
+            "status": "retired",
+            "games": [
+              [
+                6,
+                15
+              ]
+            ],
+            "winner": 0,
+            "reason": "中羽在线标记陆光祖退赛、李诗沣获胜；小星星侃大山终场战报一致。新浪0:1为实际已完局数，未补造第二局或退赛原因。",
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-27",
+                "xiaoxingxing-xiamen-27",
+                "sina-xiamen-27"
+              ],
+              "verified_at": "2026-12-27T21:32:43+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "ruichang-p4",
+                "ruichang-p3"
+              ],
+              [
+                "jiangsu-p8",
+                "jiangsu-p7"
+              ]
+            ],
+            "status": "walkover",
+            "games": [],
+            "winner": 1,
+            "reason": "小星星侃大山终场战报：瑞昌男双弃权；中羽在线列0:15、0:15为比分，新浪未列实际局分。未把弃权记账分当成实打小分，原因未核实。",
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-27",
+                "xiaoxingxing-xiamen-27",
+                "sina-xiamen-27"
+              ],
+              "verified_at": "2026-12-27T21:32:43+08:00"
+            }
+          }
+        ],
+        "blocker": "中羽、新浪及独立终场战报均报瑞昌4:1江苏。王祉怡女单对手在中羽/牛牛的羽球日记列孙俪元、新浪/小星星侃大山列史思宸；15:10、4:2时对手退赛一致，待官方赛果或回放确认实际出场者。其余四盘已录入，不绑定冲突女单及团体胜者。"
       },
       {
         "id": "r14-liaoning-xiamen",
@@ -3284,7 +3418,162 @@
             "cn-xiamen-27"
           ],
           "verified_at": "2026-12-15T08:01:08+08:00"
-        }
+        },
+        "court": 1,
+        "completed_date": "2026-12-27",
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "liaoning-p5",
+                "liaoning-p1"
+              ],
+              [
+                "xiamen-p1",
+                "xiamen-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                9,
+                15
+              ],
+              [
+                9,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-27",
+                "sina-xiamen-27"
+              ],
+              "verified_at": "2026-12-27T21:32:43+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "liaoning-p6"
+              ],
+              [
+                "xiamen-p5"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                15
+              ],
+              [
+                8,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-27",
+                "sina-xiamen-27"
+              ],
+              "verified_at": "2026-12-27T21:32:43+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "liaoning-p8",
+                "liaoning-p2"
+              ],
+              [
+                "xiamen-p12",
+                "xiamen-p9"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                2,
+                15
+              ],
+              [
+                10,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-27",
+                "sina-xiamen-27"
+              ],
+              "verified_at": "2026-12-27T21:32:43+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "liaoning-p10"
+              ],
+              [
+                "xiamen-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                5,
+                15
+              ],
+              [
+                5,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-27",
+                "sina-xiamen-27"
+              ],
+              "verified_at": "2026-12-27T21:32:43+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "liaoning-p7",
+                "liaoning-p8"
+              ],
+              [
+                "xiamen-p11",
+                "xiamen-p12"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                12,
+                15
+              ],
+              [
+                11,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-27",
+                "sina-xiamen-27"
+              ],
+              "verified_at": "2026-12-27T21:32:43+08:00"
+            }
+          }
+        ]
       }
     ]
   }
