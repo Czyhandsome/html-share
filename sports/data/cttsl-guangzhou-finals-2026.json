@@ -14,13 +14,14 @@
     "咪咕体育节目表已列出四场半决赛与 12 月 27 日男女团决赛合场预约；单场直播间和实际播放尚待核验。",
     "女团首场半决赛：山东鲁能 8:3 黄石东楚，第四盘打成 1:1 时团体赛结束，第五盘未打；逐局分据赛后战报，新浪体育总比分和局数交叉核对。",
     "男团首场半决赛：上海地产集团 8:3 北京一点心动，第四盘打成 1:1 时团体赛结束，第五盘未打；逐局分据体坛周报，新浪体育总比分和局数交叉核对。",
-    "男团第二场半决赛：山东魏桥 8:4 黄石东楚，四盘12局完整，第五盘未打；逐局分据赛后战报，新浪体育总比分和各盘局数交叉核对。"
+    "男团第二场半决赛：山东魏桥 8:4 黄石东楚，四盘12局完整，第五盘未打；逐局分据赛后战报，新浪体育总比分和各盘局数交叉核对。",
+    "女团决赛：山东鲁能8:5上海中心，五盘13局完整；第五盘王晓彤首局11:6拿下第8分即结束。逐局分据直播吧，新浪体育核对终场及各盘局数；第三盘首局另有报道误差，采用直播吧及二郎神侃球一致的6:11。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 广州乒超联赛总决赛",
-      "snapshot_at": "2026-12-26T22:05:45+08:00",
+      "snapshot_at": "2026-12-27T19:02:55+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -56,6 +57,10 @@
           {
             "id": "women-sd-ln-p4",
             "name": "陈幸同"
+          },
+          {
+            "id": "women-sd-ln-p5",
+            "name": "王晓彤"
           }
         ]
       },
@@ -132,6 +137,10 @@
           {
             "id": "women-sh-center-p4",
             "name": "石洵瑶"
+          },
+          {
+            "id": "women-sh-center-p5",
+            "name": "杨屹韵"
           }
         ]
       },
@@ -390,6 +399,27 @@
         "url": "https://kandian.sina.cn/article_1212021415_483dfaa700101t0ys.html",
         "kind": "independent",
         "family": "qishuai"
+      },
+      {
+        "id": "sina-cttsl-dec27",
+        "label": "新浪体育12月27日终局及各盘局数",
+        "url": "https://match.sports.sina.com.cn/livecast/index2.php?date=2026-12-27",
+        "kind": "independent",
+        "family": "sina"
+      },
+      {
+        "id": "women-final-zhibo8",
+        "label": "直播吧：鲁能8:5上海中心，五盘13局完整战报",
+        "url": "https://m.zhibo8.com/news/web/other/2026-12-27/match2363647vnative.htm",
+        "kind": "independent",
+        "family": "zhibo8"
+      },
+      {
+        "id": "women-final-erlang",
+        "label": "二郎神侃球：女团决赛前三盘逐局战报",
+        "url": "https://kandian.sina.cn/article_7879995911_1d5af320702703c408.html",
+        "kind": "independent",
+        "family": "erlangshen"
       }
     ],
     "rules": {
@@ -813,7 +843,174 @@
             "migu-home"
           ],
           "verified_at": "2026-12-24T09:00:00+08:00"
-        }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-sd-ln-p1",
+                "women-sd-ln-p2"
+              ],
+              [
+                "women-sh-center-p1",
+                "women-sh-center-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec27",
+                "women-final-zhibo8",
+                "women-final-erlang"
+              ],
+              "verified_at": "2026-12-27T19:02:55+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-sd-ln-p3"
+              ],
+              [
+                "women-sh-center-p4"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                4,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec27",
+                "women-final-zhibo8",
+                "women-final-erlang"
+              ],
+              "verified_at": "2026-12-27T19:02:55+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-sd-ln-p4"
+              ],
+              [
+                "women-sh-center-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                6,
+                11
+              ],
+              [
+                14,
+                12
+              ],
+              [
+                3,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec27",
+                "women-final-zhibo8",
+                "women-final-erlang"
+              ],
+              "verified_at": "2026-12-27T19:02:55+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "women-sd-ln-p4",
+                "women-sd-ln-p3"
+              ],
+              [
+                "women-sh-center-p3",
+                "women-sh-center-p4"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                9,
+                11
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                11,
+                4
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec27",
+                "women-final-zhibo8"
+              ],
+              "verified_at": "2026-12-27T19:02:55+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "women-sd-ln-p5"
+              ],
+              [
+                "women-sh-center-p5"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec27",
+                "women-final-zhibo8"
+              ],
+              "verified_at": "2026-12-27T19:02:55+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-27"
       },
       {
         "id": "men-sf-1",
@@ -1155,7 +1352,8 @@
             "migu-home"
           ],
           "verified_at": "2026-12-24T09:00:00+08:00"
-        }
+        },
+        "blocker": "男团决赛为女团决赛后接场；新浪12月27日19:00显示进行中，未确认精确首球时间，待终场与逐局比分。"
       }
     ]
   }
