@@ -15,13 +15,14 @@
     "女团首场半决赛：山东鲁能 8:3 黄石东楚，第四盘打成 1:1 时团体赛结束，第五盘未打；逐局分据赛后战报，新浪体育总比分和局数交叉核对。",
     "男团首场半决赛：上海地产集团 8:3 北京一点心动，第四盘打成 1:1 时团体赛结束，第五盘未打；逐局分据体坛周报，新浪体育总比分和局数交叉核对。",
     "男团第二场半决赛：山东魏桥 8:4 黄石东楚，四盘12局完整，第五盘未打；逐局分据赛后战报，新浪体育总比分和各盘局数交叉核对。",
-    "女团决赛：山东鲁能8:5上海中心，五盘13局完整；第五盘王晓彤首局11:6拿下第8分即结束。逐局分据直播吧，新浪体育核对终场及各盘局数；第三盘首局另有报道误差，采用直播吧及二郎神侃球一致的6:11。"
+    "女团决赛：山东鲁能8:5上海中心，五盘13局完整；第五盘王晓彤首局11:6拿下第8分即结束。逐局分据直播吧，新浪体育核对终场及各盘局数；第三盘首局另有报道误差，采用直播吧及二郎神侃球一致的6:11。",
+    "男团决赛：山东魏桥8:5上海地产集团，五盘13局完整；第五盘周启豪11:9赢得第8局即结束。新浪看点完整战报、直播吧前三盘逐局和新浪体育终场及各盘局数交叉核对。至此四场半决赛及两场决赛赛果齐全。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026 广州乒超联赛总决赛",
-      "snapshot_at": "2026-12-27T19:02:55+08:00",
+      "snapshot_at": "2026-12-27T21:58:33+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -420,6 +421,20 @@
         "url": "https://kandian.sina.cn/article_7879995911_1d5af320702703c408.html",
         "kind": "independent",
         "family": "erlangshen"
+      },
+      {
+        "id": "men-final-full",
+        "label": "新浪看点：男团决赛五盘13局完整战报",
+        "url": "https://kandian.sina.cn/article_5044281310_12ca99fde02002mmuy.html?from=sports",
+        "kind": "independent",
+        "family": "sports-report-5044281310"
+      },
+      {
+        "id": "men-final-zhibo8",
+        "label": "直播吧：男团决赛前三盘逐局战报",
+        "url": "https://m.zhibo8.com/news/web/other/2026-12-27/6b310526448b5native.htm",
+        "kind": "independent",
+        "family": "zhibo8"
       }
     ],
     "rules": {
@@ -1353,7 +1368,173 @@
           ],
           "verified_at": "2026-12-24T09:00:00+08:00"
         },
-        "blocker": "男团决赛为女团决赛后接场；新浪12月27日19:00显示进行中，未确认精确首球时间，待终场与逐局比分。"
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-sh-realestate-p1",
+                "men-sh-realestate-p2"
+              ],
+              [
+                "men-sd-wq-p1",
+                "men-sd-wq-p2"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec27",
+                "men-final-full",
+                "men-final-zhibo8"
+              ],
+              "verified_at": "2026-12-27T21:58:33+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-sh-realestate-p3"
+              ],
+              [
+                "men-sd-wq-p3"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                6
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                8,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec27",
+                "men-final-full",
+                "men-final-zhibo8"
+              ],
+              "verified_at": "2026-12-27T21:58:33+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-sh-realestate-p4"
+              ],
+              [
+                "men-sd-wq-p4"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                6,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec27",
+                "men-final-full",
+                "men-final-zhibo8"
+              ],
+              "verified_at": "2026-12-27T21:58:33+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-sh-realestate-p5",
+                "men-sh-realestate-p3"
+              ],
+              [
+                "men-sd-wq-p3",
+                "men-sd-wq-p4"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                9,
+                11
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                8,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec27",
+                "men-final-full"
+              ],
+              "verified_at": "2026-12-27T21:58:33+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "men-sh-realestate-p2"
+              ],
+              [
+                "men-sd-wq-p1"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                9,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "sina-cttsl-dec27",
+                "men-final-full"
+              ],
+              "verified_at": "2026-12-27T21:58:33+08:00"
+            }
+          }
+        ],
+        "completed_date": "2026-12-27"
       }
     ]
   }
