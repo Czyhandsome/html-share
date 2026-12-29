@@ -15,13 +15,13 @@
     "第13轮下午：瑞昌5:0深圳、浙江3:2辽宁；中羽在线逐局比分与新浪盘分及团体终场交叉核对。浙江男双王昶/朱一珺一盘因弃权判负，未编造局分，原因未核实。",
     "第13轮晚间：厦门3:2青岛、江苏3:2湖南。12月27日通过优酷单场回放标题及独立逐局赛况核实第二盘为刘宇轩2:0高博帅（15:9、15:11），纠正中羽陆光祖名单冲突，五盘补齐。",
     "第14轮下午：浙江5:0深圳、青岛4:1湖南；中羽在线逐局比分与新浪盘分及团体终场交叉核对。",
-    "第14轮晚场：厦门5:0辽宁五盘齐全；瑞昌4:1江苏总比分多源一致，男单陆光祖退赛、末盘瑞昌男双弃权已按实际状态录入，女单对手名单有冲突，待回放核实。"
+    "第14轮晚场：厦门5:0辽宁、瑞昌4:1江苏。12月29日依据优酷单场回放标题核实王祉怡实际对手为孙俪元，15:10、4:2时对手退赛，解决新浪史思宸名单冲突；男单陆光祖退赛、末盘瑞昌男双弃权均按实际状态记录。厦门站16场团体对阵、80盘结果已补齐。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2026–2027 中国羽毛球俱乐部超级联赛 · 厦门站",
-      "snapshot_at": "2026-12-27T21:32:43+08:00",
+      "snapshot_at": "2026-12-29T08:03:33+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -623,10 +623,24 @@
       },
       {
         "id": "niuniu-xiamen-27-ws",
-        "label": "牛牛的羽球日记12月27日19:32女单赛况（对手名单存在冲突）",
+        "label": "牛牛的羽球日记12月27日19:32女单赛况：与中羽逐局及优酷回放标题一致",
         "url": "https://www.sina.cn/news/detail/5380820879542414.html",
         "kind": "independent",
         "family": "niuniu"
+      },
+      {
+        "id": "youku-r14-ruichang-jiangsu-ws",
+        "label": "优酷第14轮单场回放标题：王祉怡对孙俪元（退赛）",
+        "url": "https://v.youku.com/v_show/id_XNjYzMzA4MTkzMg==.html",
+        "kind": "independent",
+        "family": "youku"
+      },
+      {
+        "id": "youku-r14-ruichang-jiangsu-tie",
+        "label": "优酷第14轮全场回放标题：瑞昌4:1江苏",
+        "url": "https://v.youku.com/v_show/id_XNjU4NTk3MTcyNA==.html",
+        "kind": "independent",
+        "family": "youku"
       }
     ],
     "rules": {
@@ -3312,6 +3326,39 @@
             }
           },
           {
+            "position": 2,
+            "lineup": [
+              [
+                "ruichang-p6"
+              ],
+              [
+                "jiangsu-p11"
+              ]
+            ],
+            "status": "retired",
+            "games": [
+              [
+                15,
+                10
+              ]
+            ],
+            "in_progress_game": [
+              4,
+              2
+            ],
+            "winner": 0,
+            "reason": "优酷第14轮单场回放标题明确孙俪元退赛，中羽在线及牛牛的羽球日记的逐局比分一致；第二局4:2时退赛，未虚构剩余得分与退赛原因。",
+            "verification": {
+              "source_ids": [
+                "cn-xiamen-27",
+                "niuniu-xiamen-27-ws",
+                "youku-r14-ruichang-jiangsu-ws",
+                "youku-r14-ruichang-jiangsu-tie"
+              ],
+              "verified_at": "2026-12-29T08:03:33+08:00"
+            }
+          },
+          {
             "position": 3,
             "lineup": [
               [
@@ -3396,7 +3443,7 @@
             }
           }
         ],
-        "blocker": "中羽、新浪及独立终场战报均报瑞昌4:1江苏。王祉怡女单对手在中羽/牛牛的羽球日记列孙俪元、新浪/小星星侃大山列史思宸；15:10、4:2时对手退赛一致，待官方赛果或回放确认实际出场者。其余四盘已录入，不绑定冲突女单及团体胜者。"
+        "completed_date": "2026-12-27"
       },
       {
         "id": "r14-liaoning-xiamen",
