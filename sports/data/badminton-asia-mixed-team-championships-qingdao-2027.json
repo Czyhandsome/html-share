@@ -9,14 +9,14 @@
   },
   "notices": [
     "青岛体育中心国信体育馆 · 中国队与印度、中国香港同在 A 组。15 支队伍分 4 组单循环，各组前两名晋级。小组赛结束后重新抽签，同组队伍在 1/4 决赛回避。",
-    "北京时间：1 月 12–14 日小组赛每日 10:00、14:30、19:00；15 日 1/4 决赛、16 日半决赛均为 13:30 和 19:00 两场次；17 日 15:00 决赛。以上为暂定日程，具体对阵的时段和场地以官方排期为准。",
-    "小组赛打满五盘，淘汰赛先赢三盘晋级。每盘三局两胜，每局 15 分，14 平后须净胜两分，21 分封顶。下方小组对阵按签表列出，不代表比赛顺序；各盘出场顺序及阵容待定。"
+    "亚羽联正式赛程已公布：北京时间 1 月 12–14 日小组赛每日 10:00、14:30、19:00；15 日 1/4 决赛、16 日半决赛均为 13:30 和 19:00；17 日 15:00 决赛。各场计划开赛时间及场地见下方对阵卡。",
+    "小组赛打满五盘，淘汰赛先赢三盘晋级。每盘三局两胜，每局 15 分，14 平后须净胜两分，21 分封顶。各盘出场顺序及阵容待定；淘汰赛对阵待小组赛后重新抽签。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2027 亚洲羽毛球混合团体锦标赛 · 青岛",
-      "snapshot_at": "2026-12-22T19:12:19+08:00",
+      "snapshot_at": "2026-12-30T03:58:57+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -153,6 +153,13 @@
         "url": "https://bwfbadminton.com/tournament/6029/badminton-asia-mixed-team-championships-2027/info",
         "kind": "official",
         "family": "bwf"
+      },
+      {
+        "id": "official-schedule",
+        "label": "亚羽联：正式小组赛及淘汰赛赛程表",
+        "url": "https://badmintonasia.org/wp-content/uploads/2026/08/Badminton-Asia-Mixed-Team-Championship-2027-Group-Stage-Schedule-Final-Ver.pdf",
+        "kind": "official",
+        "family": "badminton-asia"
       }
     ],
     "rules": {
@@ -292,7 +299,15 @@
             "team": "ind"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-14T14:30:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-a-chn-hkg",
@@ -307,7 +322,15 @@
             "team": "hkg"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-12T19:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-a-ind-hkg",
@@ -322,7 +345,15 @@
             "team": "hkg"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-13T14:30:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-b-ina-mas",
@@ -337,7 +368,15 @@
             "team": "mas"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-14T19:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-b-ina-phi",
@@ -352,7 +391,15 @@
             "team": "phi"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-13T19:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-b-ina-kaz",
@@ -367,7 +414,15 @@
             "team": "kaz"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-12T19:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-b-mas-phi",
@@ -382,7 +437,15 @@
             "team": "phi"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-12T19:00:00+08:00",
+        "court": 3,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-b-mas-kaz",
@@ -397,7 +460,15 @@
             "team": "kaz"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-13T19:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-b-phi-kaz",
@@ -412,7 +483,15 @@
             "team": "kaz"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-14T19:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-c-jpn-tha",
@@ -427,7 +506,15 @@
             "team": "tha"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-14T14:30:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-c-jpn-uae",
@@ -442,7 +529,15 @@
             "team": "uae"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-13T14:30:00+08:00",
+        "court": 3,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-c-jpn-mya",
@@ -457,7 +552,15 @@
             "team": "mya"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-12T14:30:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-c-tha-uae",
@@ -472,7 +575,15 @@
             "team": "uae"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-12T14:30:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-c-tha-mya",
@@ -487,7 +598,15 @@
             "team": "mya"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-13T14:30:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-c-uae-mya",
@@ -502,7 +621,15 @@
             "team": "mya"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-14T14:30:00+08:00",
+        "court": 3,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-d-kor-tpe",
@@ -517,7 +644,15 @@
             "team": "tpe"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-14T10:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-d-kor-sgp",
@@ -532,7 +667,15 @@
             "team": "sgp"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-13T10:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-d-kor-mac",
@@ -547,7 +690,15 @@
             "team": "mac"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-12T10:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-d-tpe-sgp",
@@ -562,7 +713,15 @@
             "team": "sgp"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-12T10:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-d-tpe-mac",
@@ -577,7 +736,15 @@
             "team": "mac"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-13T10:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "group-d-sgp-mac",
@@ -592,7 +759,15 @@
             "team": "mac"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-14T10:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "qf1",
@@ -606,7 +781,15 @@
             "tbd": "待抽签"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-15T13:30:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "qf2",
@@ -620,7 +803,15 @@
             "tbd": "待抽签"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-15T13:30:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "qf3",
@@ -634,7 +825,15 @@
             "tbd": "待抽签"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-15T19:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "qf4",
@@ -648,7 +847,15 @@
             "tbd": "待抽签"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-15T19:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "sf1",
@@ -662,7 +869,15 @@
             "winner": "qf2"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-16T13:30:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "sf2",
@@ -676,7 +891,15 @@
             "winner": "qf4"
           }
         ],
-        "matches": []
+        "matches": [],
+        "scheduled_at": "2027-01-16T19:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "official-schedule"
+          ],
+          "verified_at": "2026-12-30T03:58:57+08:00"
+        }
       },
       {
         "id": "final",
@@ -693,11 +916,12 @@
         "scheduled_at": "2027-01-17T15:00:00+08:00",
         "schedule_verification": {
           "source_ids": [
-            "prospectus"
+            "official-schedule"
           ],
-          "verified_at": "2026-12-22T19:12:19+08:00"
+          "verified_at": "2026-12-30T03:58:57+08:00"
         },
-        "matches": []
+        "matches": [],
+        "court": 1
       }
     ]
   }
