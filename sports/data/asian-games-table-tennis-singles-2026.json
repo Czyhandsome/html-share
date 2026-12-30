@@ -1,0 +1,5597 @@
+{
+  "schema_version": 1,
+  "kind": "bracket-v1",
+  "id": "asian-games-table-tennis-singles-2026",
+  "output": "docs/2026/09/asian-games-table-tennis-singles-2026/index.html",
+  "event_dates": {
+    "start": "2026-09-23",
+    "end": "2026-09-28"
+  },
+  "notices": [
+    "爱知·名古屋亚运会乒乓球单打，9 月 23–28 日，丰田市天空体育馆。本页仅收录男女单打，双打及团体不在本页范围。",
+    "完整收录97名参赛者、95场完赛、31个轮空签位。全部签位、逐局赛果及晋级链按官方成绩册核验。男单林诗栋、王楚钦分获金银；女单王曼昱、孙颖莎分获金银。",
+    "未确认常见中文译名的外国选手保留官方原文；比赛时间未逐场核实时不填。"
+  ],
+  "data": {
+    "schema_version": 1,
+    "event": {
+      "name": "2026 爱知·名古屋亚运会乒乓球 · 男女单打",
+      "snapshot_at": "2026-12-30T08:04:33+08:00",
+      "timezone": "Asia/Shanghai",
+      "venue_timezone": "Asia/Tokyo"
+    },
+    "draws": [
+      {
+        "id": "men",
+        "name": "男子单打"
+      },
+      {
+        "id": "women",
+        "name": "女子单打"
+      }
+    ],
+    "rules": {
+      "bo7": {
+        "best_of": 7,
+        "points": 11,
+        "win_by": 2
+      }
+    },
+    "entries": [
+      {
+        "id": "men-p1",
+        "name": "王楚钦",
+        "team": "CHN"
+      },
+      {
+        "id": "men-p3",
+        "name": "普里查扬",
+        "team": "THA"
+      },
+      {
+        "id": "men-p4",
+        "name": "KHAN Muhammad",
+        "team": "PAK"
+      },
+      {
+        "id": "men-p5",
+        "name": "宇泰龙",
+        "team": "PRK"
+      },
+      {
+        "id": "men-p6",
+        "name": "TOLOGONOV Nuradil",
+        "team": "KGZ"
+      },
+      {
+        "id": "men-p8",
+        "name": "塔卡",
+        "team": "IND"
+      },
+      {
+        "id": "men-p9",
+        "name": "冯翊新",
+        "team": "TPE"
+      },
+      {
+        "id": "men-p11",
+        "name": "郑孔崴",
+        "team": "MAC"
+      },
+      {
+        "id": "men-p12",
+        "name": "钟子毅",
+        "team": "MAS"
+      },
+      {
+        "id": "men-p13",
+        "name": "SALEH Mohamed",
+        "team": "BRN"
+      },
+      {
+        "id": "men-p14",
+        "name": "BAWM Ramhimlian",
+        "team": "BAN"
+      },
+      {
+        "id": "men-p16",
+        "name": "张禹珍",
+        "team": "KOR"
+      },
+      {
+        "id": "men-p17",
+        "name": "黄镇廷",
+        "team": "HKG"
+      },
+      {
+        "id": "men-p19",
+        "name": "ISKANDAROV Shokhrukh",
+        "team": "UZB"
+      },
+      {
+        "id": "men-p20",
+        "name": "MYANDAL Temuulen",
+        "team": "MGL"
+      },
+      {
+        "id": "men-p21",
+        "name": "AHMED Moosa",
+        "team": "MDV"
+      },
+      {
+        "id": "men-p22",
+        "name": "阿拉米扬",
+        "team": "IRI"
+      },
+      {
+        "id": "men-p23",
+        "name": "HAGBERG Johan",
+        "team": "LAO"
+      },
+      {
+        "id": "men-p24",
+        "name": "冯耀恩",
+        "team": "SGP"
+      },
+      {
+        "id": "men-p25",
+        "name": "库尔曼加利耶夫",
+        "team": "KAZ"
+      },
+      {
+        "id": "men-p27",
+        "name": "GUBRAN Ebrahim",
+        "team": "YEM"
+      },
+      {
+        "id": "men-p28",
+        "name": "KAPALI Sanyog",
+        "team": "NEP"
+      },
+      {
+        "id": "men-p29",
+        "name": "AHUSSEIN Mohammed",
+        "team": "QAT"
+      },
+      {
+        "id": "men-p30",
+        "name": "JUNINDRA Muhammad",
+        "team": "INA"
+      },
+      {
+        "id": "men-p32",
+        "name": "张本智和",
+        "team": "JPN"
+      },
+      {
+        "id": "men-p33",
+        "name": "林昀儒",
+        "team": "TPE"
+      },
+      {
+        "id": "men-p35",
+        "name": "RASHED Rashed",
+        "team": "BRN"
+      },
+      {
+        "id": "men-p36",
+        "name": "BILAL Taha",
+        "team": "PAK"
+      },
+      {
+        "id": "men-p37",
+        "name": "ISMAIL Mohamed",
+        "team": "MDV"
+      },
+      {
+        "id": "men-p38",
+        "name": "TANCHAROEN Sarayut",
+        "team": "THA"
+      },
+      {
+        "id": "men-p40",
+        "name": "格拉斯门科",
+        "team": "KAZ"
+      },
+      {
+        "id": "men-p41",
+        "name": "陈颢桦",
+        "team": "HKG"
+      },
+      {
+        "id": "men-p42",
+        "name": "NEGARA Muhammad",
+        "team": "INA"
+      },
+      {
+        "id": "men-p43",
+        "name": "KASYMOV Atai",
+        "team": "KGZ"
+      },
+      {
+        "id": "men-p44",
+        "name": "ALDHUBHANI Magd",
+        "team": "YEM"
+      },
+      {
+        "id": "men-p45",
+        "name": "李正植",
+        "team": "PRK"
+      },
+      {
+        "id": "men-p46",
+        "name": "DILSHODOV Diyorbek",
+        "team": "UZB"
+      },
+      {
+        "id": "men-p48",
+        "name": "安宰贤",
+        "team": "KOR"
+      },
+      {
+        "id": "men-p49",
+        "name": "林诗栋",
+        "team": "CHN"
+      },
+      {
+        "id": "men-p51",
+        "name": "麦天恩",
+        "team": "MAC"
+      },
+      {
+        "id": "men-p52",
+        "name": "MAHARJAN Rubin",
+        "team": "NEP"
+      },
+      {
+        "id": "men-p53",
+        "name": "KULAPPUWAWADU Chanul",
+        "team": "SRI"
+      },
+      {
+        "id": "men-p54",
+        "name": "FARAJI Benyamin",
+        "team": "IRI"
+      },
+      {
+        "id": "men-p55",
+        "name": "黄祺燊",
+        "team": "MAS"
+      },
+      {
+        "id": "men-p56",
+        "name": "SHAH Manush",
+        "team": "IND"
+      },
+      {
+        "id": "men-p57",
+        "name": "郭勇",
+        "team": "SGP"
+      },
+      {
+        "id": "men-p59",
+        "name": "VONGSA Anane",
+        "team": "LAO"
+      },
+      {
+        "id": "men-p60",
+        "name": "ABDULHUSSEIN Abdullah",
+        "team": "QAT"
+      },
+      {
+        "id": "men-p61",
+        "name": "ANKHBAYAR Bilguun",
+        "team": "MGL"
+      },
+      {
+        "id": "men-p62",
+        "name": "RIDOY Mohutasin",
+        "team": "BAN"
+      },
+      {
+        "id": "men-p64",
+        "name": "松岛辉空",
+        "team": "JPN"
+      },
+      {
+        "id": "women-p1",
+        "name": "王曼昱",
+        "team": "CHN"
+      },
+      {
+        "id": "women-p4",
+        "name": "穆罕默德·艾娅",
+        "team": "QAT"
+      },
+      {
+        "id": "women-p5",
+        "name": "SISOMBOUN Choutiphone",
+        "team": "LAO"
+      },
+      {
+        "id": "women-p6",
+        "name": "BATMUNKH Bolor-erdene",
+        "team": "MGL"
+      },
+      {
+        "id": "women-p8",
+        "name": "杜凯琹",
+        "team": "HKG"
+      },
+      {
+        "id": "women-p9",
+        "name": "AKASHEVA Zauresh",
+        "team": "KAZ"
+      },
+      {
+        "id": "women-p11",
+        "name": "THAPA Evana",
+        "team": "NEP"
+      },
+      {
+        "id": "women-p12",
+        "name": "KAMALOVA Arujan",
+        "team": "UZB"
+      },
+      {
+        "id": "women-p13",
+        "name": "ASHTARI Mahshid",
+        "team": "IRI"
+      },
+      {
+        "id": "women-p14",
+        "name": "RASMI Citra",
+        "team": "INA"
+      },
+      {
+        "id": "women-p16",
+        "name": "申裕斌",
+        "team": "KOR"
+      },
+      {
+        "id": "women-p17",
+        "name": "郑怡静",
+        "team": "TPE"
+      },
+      {
+        "id": "women-p19",
+        "name": "ALI Fathimath",
+        "team": "MDV"
+      },
+      {
+        "id": "women-p20",
+        "name": "金琴英",
+        "team": "PRK"
+      },
+      {
+        "id": "women-p21",
+        "name": "梁安娜",
+        "team": "MAC"
+      },
+      {
+        "id": "women-p22",
+        "name": "SOMA Sonam",
+        "team": "BAN"
+      },
+      {
+        "id": "women-p24",
+        "name": "舒麟茜",
+        "team": "SGP"
+      },
+      {
+        "id": "women-p25",
+        "name": "戈尔帕德",
+        "team": "IND"
+      },
+      {
+        "id": "women-p27",
+        "name": "ZAZA Hend",
+        "team": "SYR"
+      },
+      {
+        "id": "women-p28",
+        "name": "KHAN Kalsoom",
+        "team": "PAK"
+      },
+      {
+        "id": "women-p29",
+        "name": "AZAR Talia",
+        "team": "LBN"
+      },
+      {
+        "id": "women-p30",
+        "name": "素塔西尼",
+        "team": "THA"
+      },
+      {
+        "id": "women-p32",
+        "name": "张本美和",
+        "team": "JPN"
+      },
+      {
+        "id": "women-p33",
+        "name": "早田希娜",
+        "team": "JPN"
+      },
+      {
+        "id": "women-p35",
+        "name": "NEBUCHADNEZZAR Almaira",
+        "team": "INA"
+      },
+      {
+        "id": "women-p36",
+        "name": "ILOUKHANI Setayesh",
+        "team": "IRI"
+      },
+      {
+        "id": "women-p37",
+        "name": "SANJAA Burenjargal",
+        "team": "MGL"
+      },
+      {
+        "id": "women-p38",
+        "name": "ERKEBAEVA Asel",
+        "team": "UZB"
+      },
+      {
+        "id": "women-p40",
+        "name": "苏籽童",
+        "team": "HKG"
+      },
+      {
+        "id": "women-p41",
+        "name": "阿库拉",
+        "team": "IND"
+      },
+      {
+        "id": "women-p43",
+        "name": "MIRKADIROVA Sarvinoz",
+        "team": "KAZ"
+      },
+      {
+        "id": "women-p44",
+        "name": "边松景",
+        "team": "PRK"
+      },
+      {
+        "id": "women-p45",
+        "name": "陈思羽",
+        "team": "TPE"
+      },
+      {
+        "id": "women-p46",
+        "name": "SHRESTHA Nabita",
+        "team": "NEP"
+      },
+      {
+        "id": "women-p48",
+        "name": "朱雨玲",
+        "team": "MAC"
+      },
+      {
+        "id": "women-p49",
+        "name": "朱芊曦",
+        "team": "KOR"
+      },
+      {
+        "id": "women-p51",
+        "name": "SWARNA Bimandee",
+        "team": "SRI"
+      },
+      {
+        "id": "women-p52",
+        "name": "AIAZBEKOVA Nurkyz",
+        "team": "KGZ"
+      },
+      {
+        "id": "women-p53",
+        "name": "CHIRI Bissan",
+        "team": "LBN"
+      },
+      {
+        "id": "women-p54",
+        "name": "ABBOUD Rashel",
+        "team": "SYR"
+      },
+      {
+        "id": "women-p56",
+        "name": "曾尖",
+        "team": "SGP"
+      },
+      {
+        "id": "women-p57",
+        "name": "帕拉南",
+        "team": "THA"
+      },
+      {
+        "id": "women-p59",
+        "name": "MAHI Nowrin",
+        "team": "BAN"
+      },
+      {
+        "id": "women-p60",
+        "name": "NAZIM Aishath",
+        "team": "MDV"
+      },
+      {
+        "id": "women-p61",
+        "name": "阿里·玛丽亚姆",
+        "team": "QAT"
+      },
+      {
+        "id": "women-p64",
+        "name": "孙颖莎",
+        "team": "CHN"
+      }
+    ],
+    "matches": [
+      {
+        "id": "men-r64-1",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p1"
+          },
+          {
+            "bye": true
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "men-r64-2",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p3"
+          },
+          {
+            "entry": "men-p4"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p3",
+          "men-p4"
+        ],
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-3",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p5"
+          },
+          {
+            "entry": "men-p6"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p5",
+          "men-p6"
+        ],
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-4",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "bye": true
+          },
+          {
+            "entry": "men-p8"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "men-r64-5",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p9"
+          },
+          {
+            "bye": true
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "men-r64-6",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p11"
+          },
+          {
+            "entry": "men-p12"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p11",
+          "men-p12"
+        ],
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            5,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-7",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p13"
+          },
+          {
+            "entry": "men-p14"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p13",
+          "men-p14"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            8
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-8",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "bye": true
+          },
+          {
+            "entry": "men-p16"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "men-r64-9",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p17"
+          },
+          {
+            "bye": true
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "men-r64-10",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p19"
+          },
+          {
+            "entry": "men-p20"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p19",
+          "men-p20"
+        ],
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            13,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-11",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p21"
+          },
+          {
+            "entry": "men-p22"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p21",
+          "men-p22"
+        ],
+        "games": [
+          [
+            2,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            8,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-12",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p23"
+          },
+          {
+            "entry": "men-p24"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p23",
+          "men-p24"
+        ],
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            4,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-13",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p25"
+          },
+          {
+            "bye": true
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "men-r64-14",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p27"
+          },
+          {
+            "entry": "men-p28"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p27",
+          "men-p28"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            6
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-15",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p29"
+          },
+          {
+            "entry": "men-p30"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p29",
+          "men-p30"
+        ],
+        "games": [
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            9
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-16",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "bye": true
+          },
+          {
+            "entry": "men-p32"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "men-r64-17",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p33"
+          },
+          {
+            "bye": true
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "men-r64-18",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p35"
+          },
+          {
+            "entry": "men-p36"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p35",
+          "men-p36"
+        ],
+        "games": [
+          [
+            13,
+            11
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            7
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-19",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p37"
+          },
+          {
+            "entry": "men-p38"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p37",
+          "men-p38"
+        ],
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            3,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-20",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "bye": true
+          },
+          {
+            "entry": "men-p40"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "men-r64-21",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p41"
+          },
+          {
+            "entry": "men-p42"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p41",
+          "men-p42"
+        ],
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            1
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-22",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p43"
+          },
+          {
+            "entry": "men-p44"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p43",
+          "men-p44"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            6,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-23",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p45"
+          },
+          {
+            "entry": "men-p46"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p45",
+          "men-p46"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            6
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-24",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "bye": true
+          },
+          {
+            "entry": "men-p48"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "men-r64-25",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p49"
+          },
+          {
+            "bye": true
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "men-r64-26",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p51"
+          },
+          {
+            "entry": "men-p52"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p51",
+          "men-p52"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            12,
+            10
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-27",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p53"
+          },
+          {
+            "entry": "men-p54"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p53",
+          "men-p54"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            8,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-28",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p55"
+          },
+          {
+            "entry": "men-p56"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p55",
+          "men-p56"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            4,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-29",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p57"
+          },
+          {
+            "bye": true
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "men-r64-30",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p59"
+          },
+          {
+            "entry": "men-p60"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p59",
+          "men-p60"
+        ],
+        "games": [
+          [
+            2,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            5,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-31",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "men-p61"
+          },
+          {
+            "entry": "men-p62"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p61",
+          "men-p62"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            4
+          ]
+        ]
+      },
+      {
+        "id": "men-r64-32",
+        "draw": "men",
+        "round": "64强",
+        "slots": [
+          {
+            "bye": true
+          },
+          {
+            "entry": "men-p64"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "men-r32-1",
+        "draw": "men",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "men-r64-1"
+          },
+          {
+            "winner": "men-r64-2"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p1",
+          "men-p3"
+        ],
+        "games": [
+          [
+            3,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "men-r32-2",
+        "draw": "men",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "men-r64-3"
+          },
+          {
+            "winner": "men-r64-4"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p5",
+          "men-p8"
+        ],
+        "games": [
+          [
+            4,
+            11
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            11,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "men-r32-3",
+        "draw": "men",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "men-r64-5"
+          },
+          {
+            "winner": "men-r64-6"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p9",
+          "men-p12"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            7
+          ]
+        ]
+      },
+      {
+        "id": "men-r32-4",
+        "draw": "men",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "men-r64-7"
+          },
+          {
+            "winner": "men-r64-8"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p13",
+          "men-p16"
+        ],
+        "games": [
+          [
+            4,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            8,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r32-5",
+        "draw": "men",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "men-r64-9"
+          },
+          {
+            "winner": "men-r64-10"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p17",
+          "men-p19"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            2
+          ]
+        ]
+      },
+      {
+        "id": "men-r32-6",
+        "draw": "men",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "men-r64-11"
+          },
+          {
+            "winner": "men-r64-12"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p22",
+          "men-p24"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            8
+          ]
+        ]
+      },
+      {
+        "id": "men-r32-7",
+        "draw": "men",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "men-r64-13"
+          },
+          {
+            "winner": "men-r64-14"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p25",
+          "men-p27"
+        ],
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "men-r32-8",
+        "draw": "men",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "men-r64-15"
+          },
+          {
+            "winner": "men-r64-16"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p29",
+          "men-p32"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            5,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r32-9",
+        "draw": "men",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "men-r64-17"
+          },
+          {
+            "winner": "men-r64-18"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p33",
+          "men-p35"
+        ],
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            4
+          ]
+        ]
+      },
+      {
+        "id": "men-r32-10",
+        "draw": "men",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "men-r64-19"
+          },
+          {
+            "winner": "men-r64-20"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p38",
+          "men-p40"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            6,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r32-11",
+        "draw": "men",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "men-r64-21"
+          },
+          {
+            "winner": "men-r64-22"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p41",
+          "men-p44"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            6
+          ]
+        ]
+      },
+      {
+        "id": "men-r32-12",
+        "draw": "men",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "men-r64-23"
+          },
+          {
+            "winner": "men-r64-24"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p45",
+          "men-p48"
+        ],
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            13,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r32-13",
+        "draw": "men",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "men-r64-25"
+          },
+          {
+            "winner": "men-r64-26"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p49",
+          "men-p51"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            2
+          ]
+        ]
+      },
+      {
+        "id": "men-r32-14",
+        "draw": "men",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "men-r64-27"
+          },
+          {
+            "winner": "men-r64-28"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p54",
+          "men-p56"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            5,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r32-15",
+        "draw": "men",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "men-r64-29"
+          },
+          {
+            "winner": "men-r64-30"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p57",
+          "men-p60"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            7
+          ]
+        ]
+      },
+      {
+        "id": "men-r32-16",
+        "draw": "men",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "men-r64-31"
+          },
+          {
+            "winner": "men-r64-32"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p61",
+          "men-p64"
+        ],
+        "games": [
+          [
+            2,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            6,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r16-1",
+        "draw": "men",
+        "round": "16强",
+        "slots": [
+          {
+            "winner": "men-r32-1"
+          },
+          {
+            "winner": "men-r32-2"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p1",
+          "men-p5"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            8
+          ]
+        ]
+      },
+      {
+        "id": "men-r16-2",
+        "draw": "men",
+        "round": "16强",
+        "slots": [
+          {
+            "winner": "men-r32-3"
+          },
+          {
+            "winner": "men-r32-4"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p9",
+          "men-p16"
+        ],
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            8
+          ]
+        ]
+      },
+      {
+        "id": "men-r16-3",
+        "draw": "men",
+        "round": "16强",
+        "slots": [
+          {
+            "winner": "men-r32-5"
+          },
+          {
+            "winner": "men-r32-6"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p17",
+          "men-p22"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            5,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r16-4",
+        "draw": "men",
+        "round": "16强",
+        "slots": [
+          {
+            "winner": "men-r32-7"
+          },
+          {
+            "winner": "men-r32-8"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p25",
+          "men-p32"
+        ],
+        "games": [
+          [
+            3,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            2,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r16-5",
+        "draw": "men",
+        "round": "16强",
+        "slots": [
+          {
+            "winner": "men-r32-9"
+          },
+          {
+            "winner": "men-r32-10"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p33",
+          "men-p40"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            8
+          ]
+        ]
+      },
+      {
+        "id": "men-r16-6",
+        "draw": "men",
+        "round": "16强",
+        "slots": [
+          {
+            "winner": "men-r32-11"
+          },
+          {
+            "winner": "men-r32-12"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p41",
+          "men-p45"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            7
+          ]
+        ]
+      },
+      {
+        "id": "men-r16-7",
+        "draw": "men",
+        "round": "16强",
+        "slots": [
+          {
+            "winner": "men-r32-13"
+          },
+          {
+            "winner": "men-r32-14"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p49",
+          "men-p56"
+        ],
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            10
+          ]
+        ]
+      },
+      {
+        "id": "men-r16-8",
+        "draw": "men",
+        "round": "16强",
+        "slots": [
+          {
+            "winner": "men-r32-15"
+          },
+          {
+            "winner": "men-r32-16"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p57",
+          "men-p64"
+        ],
+        "games": [
+          [
+            4,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            8,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r8-1",
+        "draw": "men",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "men-r16-1"
+          },
+          {
+            "winner": "men-r16-2"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p1",
+          "men-p9"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            6
+          ]
+        ]
+      },
+      {
+        "id": "men-r8-2",
+        "draw": "men",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "men-r16-3"
+          },
+          {
+            "winner": "men-r16-4"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p22",
+          "men-p32"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            11,
+            9
+          ]
+        ]
+      },
+      {
+        "id": "men-r8-3",
+        "draw": "men",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "men-r16-5"
+          },
+          {
+            "winner": "men-r16-6"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p33",
+          "men-p41"
+        ],
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "men-r8-4",
+        "draw": "men",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "men-r16-7"
+          },
+          {
+            "winner": "men-r16-8"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p49",
+          "men-p64"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            6
+          ]
+        ]
+      },
+      {
+        "id": "men-r4-1",
+        "draw": "men",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "men-r8-1"
+          },
+          {
+            "winner": "men-r8-2"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p1",
+          "men-p22"
+        ],
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            6
+          ]
+        ]
+      },
+      {
+        "id": "men-r4-2",
+        "draw": "men",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "men-r8-3"
+          },
+          {
+            "winner": "men-r8-4"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p33",
+          "men-p49"
+        ],
+        "games": [
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            9,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "men-r2-1",
+        "draw": "men",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "men-r4-1"
+          },
+          {
+            "winner": "men-r4-2"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "men-p1",
+          "men-p49"
+        ],
+        "games": [
+          [
+            5,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            5,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r64-1",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p1"
+          },
+          {
+            "bye": true
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r64-2",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "bye": true
+          },
+          {
+            "entry": "women-p4"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r64-3",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p5"
+          },
+          {
+            "entry": "women-p6"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p5",
+          "women-p6"
+        ],
+        "games": [
+          [
+            4,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            6,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r64-4",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "bye": true
+          },
+          {
+            "entry": "women-p8"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r64-5",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p9"
+          },
+          {
+            "bye": true
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r64-6",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p11"
+          },
+          {
+            "entry": "women-p12"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p11",
+          "women-p12"
+        ],
+        "games": [
+          [
+            3,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            8,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r64-7",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p13"
+          },
+          {
+            "entry": "women-p14"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p13",
+          "women-p14"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            12
+          ]
+        ]
+      },
+      {
+        "id": "women-r64-8",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "bye": true
+          },
+          {
+            "entry": "women-p16"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r64-9",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p17"
+          },
+          {
+            "bye": true
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r64-10",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p19"
+          },
+          {
+            "entry": "women-p20"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p19",
+          "women-p20"
+        ],
+        "games": [
+          [
+            5,
+            11
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            7,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r64-11",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p21"
+          },
+          {
+            "entry": "women-p22"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p21",
+          "women-p22"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            11,
+            4
+          ]
+        ]
+      },
+      {
+        "id": "women-r64-12",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "bye": true
+          },
+          {
+            "entry": "women-p24"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r64-13",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p25"
+          },
+          {
+            "bye": true
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r64-14",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p27"
+          },
+          {
+            "entry": "women-p28"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p27",
+          "women-p28"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            6
+          ]
+        ]
+      },
+      {
+        "id": "women-r64-15",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p29"
+          },
+          {
+            "entry": "women-p30"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p29",
+          "women-p30"
+        ],
+        "games": [
+          [
+            10,
+            12
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            1,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r64-16",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "bye": true
+          },
+          {
+            "entry": "women-p32"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r64-17",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p33"
+          },
+          {
+            "bye": true
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r64-18",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p35"
+          },
+          {
+            "entry": "women-p36"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p35",
+          "women-p36"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            5,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r64-19",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p37"
+          },
+          {
+            "entry": "women-p38"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p37",
+          "women-p38"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            6,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r64-20",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "bye": true
+          },
+          {
+            "entry": "women-p40"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r64-21",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p41"
+          },
+          {
+            "bye": true
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r64-22",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p43"
+          },
+          {
+            "entry": "women-p44"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p43",
+          "women-p44"
+        ],
+        "games": [
+          [
+            12,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            6,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r64-23",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p45"
+          },
+          {
+            "entry": "women-p46"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p45",
+          "women-p46"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            11,
+            3
+          ]
+        ]
+      },
+      {
+        "id": "women-r64-24",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "bye": true
+          },
+          {
+            "entry": "women-p48"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r64-25",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p49"
+          },
+          {
+            "bye": true
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r64-26",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p51"
+          },
+          {
+            "entry": "women-p52"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p51",
+          "women-p52"
+        ],
+        "games": [
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            4
+          ]
+        ]
+      },
+      {
+        "id": "women-r64-27",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p53"
+          },
+          {
+            "entry": "women-p54"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p53",
+          "women-p54"
+        ],
+        "games": [
+          [
+            8,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            6,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r64-28",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "bye": true
+          },
+          {
+            "entry": "women-p56"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r64-29",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p57"
+          },
+          {
+            "bye": true
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r64-30",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p59"
+          },
+          {
+            "entry": "women-p60"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p59",
+          "women-p60"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            9,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r64-31",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "entry": "women-p61"
+          },
+          {
+            "bye": true
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r64-32",
+        "draw": "women",
+        "round": "64强",
+        "slots": [
+          {
+            "bye": true
+          },
+          {
+            "entry": "women-p64"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "bye"
+      },
+      {
+        "id": "women-r32-1",
+        "draw": "women",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "women-r64-1"
+          },
+          {
+            "winner": "women-r64-2"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p1",
+          "women-p4"
+        ],
+        "games": [
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            1
+          ]
+        ]
+      },
+      {
+        "id": "women-r32-2",
+        "draw": "women",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "women-r64-3"
+          },
+          {
+            "winner": "women-r64-4"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p6",
+          "women-p8"
+        ],
+        "games": [
+          [
+            4,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            4,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r32-3",
+        "draw": "women",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "women-r64-5"
+          },
+          {
+            "winner": "women-r64-6"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p9",
+          "women-p12"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            6
+          ]
+        ]
+      },
+      {
+        "id": "women-r32-4",
+        "draw": "women",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "women-r64-7"
+          },
+          {
+            "winner": "women-r64-8"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p14",
+          "women-p16"
+        ],
+        "games": [
+          [
+            3,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            7,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r32-5",
+        "draw": "women",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "women-r64-9"
+          },
+          {
+            "winner": "women-r64-10"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p17",
+          "women-p20"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            3,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r32-6",
+        "draw": "women",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "women-r64-11"
+          },
+          {
+            "winner": "women-r64-12"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p21",
+          "women-p24"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            7,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r32-7",
+        "draw": "women",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "women-r64-13"
+          },
+          {
+            "winner": "women-r64-14"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p25",
+          "women-p27"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            4
+          ]
+        ]
+      },
+      {
+        "id": "women-r32-8",
+        "draw": "women",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "women-r64-15"
+          },
+          {
+            "winner": "women-r64-16"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p30",
+          "women-p32"
+        ],
+        "games": [
+          [
+            4,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            5,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r32-9",
+        "draw": "women",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "women-r64-17"
+          },
+          {
+            "winner": "women-r64-18"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p33",
+          "women-p36"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            8
+          ]
+        ]
+      },
+      {
+        "id": "women-r32-10",
+        "draw": "women",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "women-r64-19"
+          },
+          {
+            "winner": "women-r64-20"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p38",
+          "women-p40"
+        ],
+        "games": [
+          [
+            4,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            7,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r32-11",
+        "draw": "women",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "women-r64-21"
+          },
+          {
+            "winner": "women-r64-22"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p41",
+          "women-p44"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            7,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r32-12",
+        "draw": "women",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "women-r64-23"
+          },
+          {
+            "winner": "women-r64-24"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p45",
+          "women-p48"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            9,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r32-13",
+        "draw": "women",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "women-r64-25"
+          },
+          {
+            "winner": "women-r64-26"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p49",
+          "women-p51"
+        ],
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            4
+          ]
+        ]
+      },
+      {
+        "id": "women-r32-14",
+        "draw": "women",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "women-r64-27"
+          },
+          {
+            "winner": "women-r64-28"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p54",
+          "women-p56"
+        ],
+        "games": [
+          [
+            2,
+            11
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            2,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r32-15",
+        "draw": "women",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "women-r64-29"
+          },
+          {
+            "winner": "women-r64-30"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p57",
+          "women-p60"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            6
+          ]
+        ]
+      },
+      {
+        "id": "women-r32-16",
+        "draw": "women",
+        "round": "32强",
+        "slots": [
+          {
+            "winner": "women-r64-31"
+          },
+          {
+            "winner": "women-r64-32"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p61",
+          "women-p64"
+        ],
+        "games": [
+          [
+            2,
+            11
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            2,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r16-1",
+        "draw": "women",
+        "round": "16强",
+        "slots": [
+          {
+            "winner": "women-r32-1"
+          },
+          {
+            "winner": "women-r32-2"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p1",
+          "women-p8"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "women-r16-2",
+        "draw": "women",
+        "round": "16强",
+        "slots": [
+          {
+            "winner": "women-r32-3"
+          },
+          {
+            "winner": "women-r32-4"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p9",
+          "women-p16"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            4,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r16-3",
+        "draw": "women",
+        "round": "16强",
+        "slots": [
+          {
+            "winner": "women-r32-5"
+          },
+          {
+            "winner": "women-r32-6"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p20",
+          "women-p24"
+        ],
+        "games": [
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            14,
+            12
+          ]
+        ]
+      },
+      {
+        "id": "women-r16-4",
+        "draw": "women",
+        "round": "16强",
+        "slots": [
+          {
+            "winner": "women-r32-7"
+          },
+          {
+            "winner": "women-r32-8"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p25",
+          "women-p32"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            5,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r16-5",
+        "draw": "women",
+        "round": "16强",
+        "slots": [
+          {
+            "winner": "women-r32-9"
+          },
+          {
+            "winner": "women-r32-10"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p33",
+          "women-p40"
+        ],
+        "games": [
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            7
+          ]
+        ]
+      },
+      {
+        "id": "women-r16-6",
+        "draw": "women",
+        "round": "16强",
+        "slots": [
+          {
+            "winner": "women-r32-11"
+          },
+          {
+            "winner": "women-r32-12"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p44",
+          "women-p48"
+        ],
+        "games": [
+          [
+            12,
+            10
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            7,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r16-7",
+        "draw": "women",
+        "round": "16强",
+        "slots": [
+          {
+            "winner": "women-r32-13"
+          },
+          {
+            "winner": "women-r32-14"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p49",
+          "women-p56"
+        ],
+        "games": [
+          [
+            11,
+            6
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            11,
+            9
+          ]
+        ]
+      },
+      {
+        "id": "women-r16-8",
+        "draw": "women",
+        "round": "16强",
+        "slots": [
+          {
+            "winner": "women-r32-15"
+          },
+          {
+            "winner": "women-r32-16"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p57",
+          "women-p64"
+        ],
+        "games": [
+          [
+            5,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            8,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r8-1",
+        "draw": "women",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "women-r16-1"
+          },
+          {
+            "winner": "women-r16-2"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p1",
+          "women-p16"
+        ],
+        "games": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "women-r8-2",
+        "draw": "women",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "women-r16-3"
+          },
+          {
+            "winner": "women-r16-4"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p20",
+          "women-p32"
+        ],
+        "games": [
+          [
+            7,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            7,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r8-3",
+        "draw": "women",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "women-r16-5"
+          },
+          {
+            "winner": "women-r16-6"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p33",
+          "women-p48"
+        ],
+        "games": [
+          [
+            11,
+            5
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            12,
+            10
+          ]
+        ]
+      },
+      {
+        "id": "women-r8-4",
+        "draw": "women",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "winner": "women-r16-7"
+          },
+          {
+            "winner": "women-r16-8"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p49",
+          "women-p64"
+        ],
+        "games": [
+          [
+            9,
+            11
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            8,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r4-1",
+        "draw": "women",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "women-r8-1"
+          },
+          {
+            "winner": "women-r8-2"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p1",
+          "women-p32"
+        ],
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            6
+          ]
+        ]
+      },
+      {
+        "id": "women-r4-2",
+        "draw": "women",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "women-r8-3"
+          },
+          {
+            "winner": "women-r8-4"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p33",
+          "women-p64"
+        ],
+        "games": [
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            5,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "women-r2-1",
+        "draw": "women",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "women-r4-1"
+          },
+          {
+            "winner": "women-r4-2"
+          }
+        ],
+        "rule": "bo7",
+        "verification": {
+          "source_ids": [
+            "official-results-book"
+          ],
+          "verified_at": "2026-12-30T08:04:33+08:00"
+        },
+        "status": "completed",
+        "result_for": [
+          "women-p1",
+          "women-p64"
+        ],
+        "games": [
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            15,
+            13
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "official-results-book",
+        "label": "亚运会官方乒乓球成绩册（含完整签表及逐场成绩）",
+        "url": "https://results.asiangames2026.org/ag2026/reports/TTE-------------------------------.RBK_1_0.pdf",
+        "kind": "official",
+        "family": "aichi-nagoya-2026"
+      },
+      {
+        "id": "china-sport",
+        "label": "国家体育总局：中国体育报单打抽签及国乒名单",
+        "url": "https://www.sport.gov.cn/n4/n30039867/n30039941/c30056472/content.html",
+        "kind": "official",
+        "family": "sport-gov"
+      },
+      {
+        "id": "draw-cn",
+        "label": "九派新闻：男女单打签表中文姓名",
+        "url": "https://finance.sina.com.cn/roll/2026-09-19/doc-inisifyi3227696.shtml",
+        "kind": "independent",
+        "family": "jiupai"
+      }
+    ]
+  }
+}
