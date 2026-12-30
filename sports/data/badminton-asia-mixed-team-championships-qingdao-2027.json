@@ -10,13 +10,15 @@
   "notices": [
     "青岛体育中心国信体育馆 · 中国队与印度、中国香港同在 A 组。15 支队伍分 4 组单循环，各组前两名晋级。小组赛结束后重新抽签，同组队伍在 1/4 决赛回避。",
     "亚羽联正式赛程已公布：北京时间 1 月 12–14 日小组赛每日 10:00、14:30、19:00；15 日 1/4 决赛、16 日半决赛均为 13:30 和 19:00；17 日 15:00 决赛。各场计划开赛时间及场地见下方对阵卡。",
-    "小组赛打满五盘，淘汰赛先赢三盘晋级。每盘三局两胜，每局 15 分，14 平后须净胜两分，21 分封顶。各盘出场顺序及阵容待定；淘汰赛对阵待小组赛后重新抽签。"
+    "小组赛打满五盘，淘汰赛先赢三盘晋级。每盘三局两胜，每局 15 分，14 平后须净胜两分，21 分封顶。全部 15 队、192 名具名报名球员已核验（以世界羽联后续更新为准），逐场出场顺序与阵容仍待定；淘汰赛对阵待小组赛后重新抽签。",
+    "中国队具名报名男队员（8 人）：陈俊廷、郭新娃、何济霆、胡哲安、李泓毅、刘峻荣、任翔宇、朱轩辰。",
+    "中国队具名报名女队员（8 人）：陈樊淑湉、陈芳卉、黄可欣、罗徐敏、罗意、王汀戈、徐文婧、袁安琪。"
   ],
   "data": {
     "schema_version": 1,
     "event": {
       "name": "2027 亚洲羽毛球混合团体锦标赛 · 青岛",
-      "snapshot_at": "2026-12-30T03:58:57+08:00",
+      "snapshot_at": "2026-12-31T04:06:23+08:00",
       "timezone": "Asia/Shanghai",
       "venue_timezone": "Asia/Shanghai"
     },
@@ -31,91 +33,874 @@
         "id": "chn",
         "draw": "mixed-team",
         "team": "CHN",
-        "players": []
+        "players": [
+          {
+            "id": "chn-p81798",
+            "name": "陈俊廷"
+          },
+          {
+            "id": "chn-p81844",
+            "name": "郭新娃"
+          },
+          {
+            "id": "chn-p59673",
+            "name": "何济霆"
+          },
+          {
+            "id": "chn-p73591",
+            "name": "胡哲安"
+          },
+          {
+            "id": "chn-p23006",
+            "name": "李泓毅"
+          },
+          {
+            "id": "chn-p68305",
+            "name": "刘峻荣"
+          },
+          {
+            "id": "chn-p84812",
+            "name": "任翔宇"
+          },
+          {
+            "id": "chn-p97345",
+            "name": "朱轩辰"
+          },
+          {
+            "id": "chn-p86532",
+            "name": "陈樊淑湉"
+          },
+          {
+            "id": "chn-p50469",
+            "name": "陈芳卉"
+          },
+          {
+            "id": "chn-p69931",
+            "name": "黄可欣"
+          },
+          {
+            "id": "chn-p65300",
+            "name": "罗徐敏"
+          },
+          {
+            "id": "chn-p97313",
+            "name": "罗意"
+          },
+          {
+            "id": "chn-p62035",
+            "name": "王汀戈"
+          },
+          {
+            "id": "chn-p60915",
+            "name": "徐文婧"
+          },
+          {
+            "id": "chn-p69046",
+            "name": "袁安琪"
+          }
+        ]
       },
       {
         "id": "ind",
         "draw": "mixed-team",
         "team": "IND",
-        "players": []
+        "players": [
+          {
+            "id": "ind-p69560",
+            "name": "哈里哈兰"
+          },
+          {
+            "id": "ind-p57372",
+            "name": "卡皮拉"
+          },
+          {
+            "id": "ind-p93627",
+            "name": "斯里坎特"
+          },
+          {
+            "id": "ind-p72435",
+            "name": "兰基雷迪"
+          },
+          {
+            "id": "ind-p68870",
+            "name": "拉克什亚"
+          },
+          {
+            "id": "ind-p70500",
+            "name": "谢提"
+          },
+          {
+            "id": "ind-p94165",
+            "name": "克拉斯托"
+          },
+          {
+            "id": "ind-p71612",
+            "name": "乔莉"
+          },
+          {
+            "id": "ind-p59966",
+            "name": "葛雅特莉"
+          },
+          {
+            "id": "ind-p73173",
+            "name": "辛杜"
+          },
+          {
+            "id": "ind-p99042",
+            "name": "坦维·夏尔马"
+          }
+        ]
       },
       {
         "id": "hkg",
         "draw": "mixed-team",
         "team": "HKG",
-        "players": []
+        "players": [
+          {
+            "id": "hkg-p57924",
+            "name": "陈延泽"
+          },
+          {
+            "id": "hkg-p65634",
+            "name": "吴英伦"
+          },
+          {
+            "id": "hkg-p88832",
+            "name": "洪魁骏"
+          },
+          {
+            "id": "hkg-p77996",
+            "name": "高城熙"
+          },
+          {
+            "id": "hkg-p94780",
+            "name": "李卓耀"
+          },
+          {
+            "id": "hkg-p63670",
+            "name": "吕俊玮"
+          },
+          {
+            "id": "hkg-p22168",
+            "name": "杨顺安"
+          },
+          {
+            "id": "hkg-p10453",
+            "name": "禹智睿"
+          },
+          {
+            "id": "hkg-p91021",
+            "name": "梁珈颖"
+          },
+          {
+            "id": "hkg-p86261",
+            "name": "卢善恩"
+          },
+          {
+            "id": "hkg-p87893",
+            "name": "吕乐乐"
+          },
+          {
+            "id": "hkg-p61986",
+            "name": "吴芷柔"
+          },
+          {
+            "id": "hkg-p95205",
+            "name": "曾晓昕"
+          },
+          {
+            "id": "hkg-p61435",
+            "name": "谢影雪"
+          },
+          {
+            "id": "hkg-p68015",
+            "name": "杨雅婷"
+          },
+          {
+            "id": "hkg-p75864",
+            "name": "杨霈霖"
+          }
+        ]
       },
       {
         "id": "ina",
         "draw": "mixed-team",
         "team": "INA",
-        "players": []
+        "players": [
+          {
+            "id": "ina-p72782",
+            "name": "马尔万"
+          },
+          {
+            "id": "ina-p99781",
+            "name": "因陀罗"
+          },
+          {
+            "id": "ina-p55669",
+            "name": "华金"
+          },
+          {
+            "id": "ina-p79658",
+            "name": "毛拉纳"
+          },
+          {
+            "id": "ina-p72973",
+            "name": "法蒂尔"
+          },
+          {
+            "id": "ina-p89808",
+            "name": "里查多"
+          },
+          {
+            "id": "ina-p76388",
+            "name": "瓦赫迪"
+          },
+          {
+            "id": "ina-p90218",
+            "name": "尤索夫"
+          },
+          {
+            "id": "ina-p79664",
+            "name": "库苏马"
+          },
+          {
+            "id": "ina-p80653",
+            "name": "伊斯亚纳"
+          },
+          {
+            "id": "ina-p87259",
+            "name": "林加尼"
+          },
+          {
+            "id": "ina-p79077",
+            "name": "普拉纳塔"
+          },
+          {
+            "id": "ina-p92444",
+            "name": "普拉蒂维"
+          },
+          {
+            "id": "ina-p82364",
+            "name": "梅丽莎"
+          },
+          {
+            "id": "ina-p64956",
+            "name": "穆蒂亚拉"
+          },
+          {
+            "id": "ina-p81462",
+            "name": "拉哈尤"
+          }
+        ]
       },
       {
         "id": "mas",
         "draw": "mixed-team",
         "team": "MAS",
-        "players": []
+        "players": [
+          {
+            "id": "mas-p56350",
+            "name": "钟鸿健"
+          },
+          {
+            "id": "mas-p75014",
+            "name": "尤阳"
+          },
+          {
+            "id": "mas-p68392",
+            "name": "贺首维"
+          },
+          {
+            "id": "mas-p76402",
+            "name": "Ahmad REDZUAN"
+          },
+          {
+            "id": "mas-p57397",
+            "name": "戴伟钦"
+          },
+          {
+            "id": "mas-p99413",
+            "name": "黄宇恒"
+          },
+          {
+            "id": "mas-p98812",
+            "name": "黄咏翔"
+          },
+          {
+            "id": "mas-p88322",
+            "name": "叶睿庆"
+          },
+          {
+            "id": "mas-p50985",
+            "name": "温妮"
+          },
+          {
+            "id": "mas-p59367",
+            "name": "蕾莎娜"
+          },
+          {
+            "id": "mas-p23008",
+            "name": "刘子瑜"
+          },
+          {
+            "id": "mas-p71883",
+            "name": "安琪拉"
+          },
+          {
+            "id": "mas-p80386",
+            "name": "王馨渝"
+          },
+          {
+            "id": "mas-p80440",
+            "name": "余善资"
+          },
+          {
+            "id": "mas-p98414",
+            "name": "达尼亚"
+          },
+          {
+            "id": "mas-p60219",
+            "name": "陈韦妏"
+          }
+        ]
       },
       {
         "id": "phi",
         "draw": "mixed-team",
         "team": "PHI",
-        "players": []
+        "players": [
+          {
+            "id": "phi-p63053",
+            "name": "Solomon Jr. PADIZ"
+          },
+          {
+            "id": "phi-p58220",
+            "name": "Julius VILLABRILLE"
+          },
+          {
+            "id": "phi-p49932",
+            "name": "Clarence VILLAFLOR"
+          },
+          {
+            "id": "phi-p63472",
+            "name": "DE GUZMAN Mikaela Joy"
+          },
+          {
+            "id": "phi-p85205",
+            "name": "HERNANDEZ Andrea Princess"
+          },
+          {
+            "id": "phi-p88358",
+            "name": "Mary Destiny UNTAL"
+          }
+        ]
       },
       {
         "id": "kaz",
         "draw": "mixed-team",
         "team": "KAZ",
-        "players": []
+        "players": [
+          {
+            "id": "kaz-p84342",
+            "name": "Khaitmurat KULMATOV"
+          },
+          {
+            "id": "kaz-p82989",
+            "name": "帕纳林"
+          },
+          {
+            "id": "kaz-p60664",
+            "name": "Makhsut TAJIBULLAYEV"
+          },
+          {
+            "id": "kaz-p55636",
+            "name": "Nargiza RAKHMETULLAYEVA"
+          },
+          {
+            "id": "kaz-p89217",
+            "name": "Zhanerke SAGYNDYK"
+          },
+          {
+            "id": "kaz-p58884",
+            "name": "Kamila SMAGULOVA"
+          }
+        ]
       },
       {
         "id": "jpn",
         "draw": "mixed-team",
         "team": "JPN",
-        "players": []
+        "players": [
+          {
+            "id": "jpn-p81657",
+            "name": "保木卓朗"
+          },
+          {
+            "id": "jpn-p67903",
+            "name": "小林优吾"
+          },
+          {
+            "id": "jpn-p88405",
+            "name": "古贺辉"
+          },
+          {
+            "id": "jpn-p86479",
+            "name": "冈村洋辉"
+          },
+          {
+            "id": "jpn-p90735",
+            "name": "冲本优大"
+          },
+          {
+            "id": "jpn-p79501",
+            "name": "霜上雄一"
+          },
+          {
+            "id": "jpn-p99466",
+            "name": "武井凛生"
+          },
+          {
+            "id": "jpn-p82009",
+            "name": "山下恭平"
+          },
+          {
+            "id": "jpn-p76079",
+            "name": "郡司莉子"
+          },
+          {
+            "id": "jpn-p59014",
+            "name": "保原彩夏"
+          },
+          {
+            "id": "jpn-p82070",
+            "name": "宫崎友花"
+          },
+          {
+            "id": "jpn-p19726",
+            "name": "中出堇"
+          },
+          {
+            "id": "jpn-p55417",
+            "name": "斋藤夏"
+          },
+          {
+            "id": "jpn-p76295",
+            "name": "铃木阳向"
+          },
+          {
+            "id": "jpn-p70692",
+            "name": "高桥美优"
+          },
+          {
+            "id": "jpn-p66794",
+            "name": "山北奈绪"
+          }
+        ]
       },
       {
         "id": "tha",
         "draw": "mixed-team",
         "team": "THA",
-        "players": []
+        "players": [
+          {
+            "id": "tha-p82770",
+            "name": "法克贾隆"
+          },
+          {
+            "id": "tha-p61731",
+            "name": "德差波"
+          },
+          {
+            "id": "tha-p84102",
+            "name": "佩拉查伊"
+          },
+          {
+            "id": "tha-p65674",
+            "name": "帕克卡波"
+          },
+          {
+            "id": "tha-p85845",
+            "name": "帕尼查蓬"
+          },
+          {
+            "id": "tha-p74233",
+            "name": "塔努帕特"
+          },
+          {
+            "id": "tha-p64032",
+            "name": "昆拉武特"
+          },
+          {
+            "id": "tha-p84062",
+            "name": "李美妙"
+          },
+          {
+            "id": "tha-p35642",
+            "name": "因达农"
+          },
+          {
+            "id": "tha-p66362",
+            "name": "提达普龙"
+          },
+          {
+            "id": "tha-p96990",
+            "name": "莱苏安"
+          },
+          {
+            "id": "tha-p76091",
+            "name": "哈泰蒂普"
+          },
+          {
+            "id": "tha-p74980",
+            "name": "苏皮萨拉"
+          },
+          {
+            "id": "tha-p67158",
+            "name": "沙西丽"
+          },
+          {
+            "id": "tha-p84839",
+            "name": "纳帕帕卡孔"
+          }
+        ]
       },
       {
         "id": "uae",
         "draw": "mixed-team",
         "team": "UAE",
-        "players": []
+        "players": [
+          {
+            "id": "uae-p77168",
+            "name": "Dev AYYAPPAN"
+          },
+          {
+            "id": "uae-p79739",
+            "name": "Dhiren AYYAPPAN"
+          },
+          {
+            "id": "uae-p86445",
+            "name": "Bharath LATHEESH"
+          },
+          {
+            "id": "uae-p70732",
+            "name": "Riyan MALHAN"
+          },
+          {
+            "id": "uae-p84126",
+            "name": "Dev VISHNU"
+          },
+          {
+            "id": "uae-p70234",
+            "name": "Nurani Ratu AZZAHRA"
+          },
+          {
+            "id": "uae-p98011",
+            "name": "Prakriti BHARATH"
+          },
+          {
+            "id": "uae-p81703",
+            "name": "Mysha Omer KHAN"
+          },
+          {
+            "id": "uae-p72013",
+            "name": "Taabia KHAN"
+          },
+          {
+            "id": "uae-p81617",
+            "name": "Aisyah NURAINI"
+          }
+        ]
       },
       {
         "id": "mya",
         "draw": "mixed-team",
         "team": "MYA",
-        "players": []
+        "players": [
+          {
+            "id": "mya-p70870",
+            "name": "Hein HTUT"
+          },
+          {
+            "id": "mya-p39784",
+            "name": "Phyo Thurain KYAW"
+          },
+          {
+            "id": "mya-p70362",
+            "name": "Nyan SHAINE LIN"
+          },
+          {
+            "id": "mya-p94093",
+            "name": "Lal ZUIDIKA"
+          },
+          {
+            "id": "mya-p61472",
+            "name": "Lin LIN HTET"
+          },
+          {
+            "id": "mya-p37342",
+            "name": "Thoon Nadi PHYO"
+          },
+          {
+            "id": "mya-p49038",
+            "name": "Nan Sam Chan THAW"
+          },
+          {
+            "id": "mya-p62385",
+            "name": "图萨"
+          },
+          {
+            "id": "mya-p48638",
+            "name": "Yunn THET HTAR MAUNG"
+          }
+        ]
       },
       {
         "id": "kor",
         "draw": "mixed-team",
         "team": "KOR",
-        "players": []
+        "players": [
+          {
+            "id": "kor-p74816",
+            "name": "真龙"
+          },
+          {
+            "id": "kor-p90792",
+            "name": "赵松炫"
+          },
+          {
+            "id": "kor-p77262",
+            "name": "姜珉赫"
+          },
+          {
+            "id": "kor-p98979",
+            "name": "金秉在"
+          },
+          {
+            "id": "kor-p63097",
+            "name": "金海德"
+          },
+          {
+            "id": "kor-p80293",
+            "name": "金在贤"
+          },
+          {
+            "id": "kor-p66034",
+            "name": "李亨雨"
+          },
+          {
+            "id": "kor-p62804",
+            "name": "李钟民"
+          },
+          {
+            "id": "kor-p56706",
+            "name": "白荷娜"
+          },
+          {
+            "id": "kor-p64819",
+            "name": "张荷贞"
+          },
+          {
+            "id": "kor-p73969",
+            "name": "金佳蓝"
+          },
+          {
+            "id": "kor-p83419",
+            "name": "金慧贞"
+          },
+          {
+            "id": "kor-p66368",
+            "name": "金旼宣"
+          },
+          {
+            "id": "kor-p91613",
+            "name": "李蕙源"
+          },
+          {
+            "id": "kor-p60250",
+            "name": "文仁书"
+          },
+          {
+            "id": "kor-p99335",
+            "name": "朴璱"
+          }
+        ]
       },
       {
         "id": "tpe",
         "draw": "mixed-team",
         "team": "TPE",
-        "players": []
+        "players": [
+          {
+            "id": "tpe-p77848",
+            "name": "戚又仁"
+          },
+          {
+            "id": "tpe-p57424",
+            "name": "李芳至"
+          },
+          {
+            "id": "tpe-p70231",
+            "name": "李芳任"
+          },
+          {
+            "id": "tpe-p86114",
+            "name": "林俊易"
+          },
+          {
+            "id": "tpe-p59609",
+            "name": "刘广珩"
+          },
+          {
+            "id": "tpe-p96514",
+            "name": "王齐麟"
+          },
+          {
+            "id": "tpe-p76275",
+            "name": "杨博轩"
+          },
+          {
+            "id": "tpe-p81108",
+            "name": "叶宏蔚"
+          },
+          {
+            "id": "tpe-p62713",
+            "name": "詹又蓁"
+          },
+          {
+            "id": "tpe-p80862",
+            "name": "邱品蒨"
+          },
+          {
+            "id": "tpe-p74561",
+            "name": "许雅晴"
+          },
+          {
+            "id": "tpe-p96973",
+            "name": "许尹鏸"
+          },
+          {
+            "id": "tpe-p87176",
+            "name": "胡绫芳"
+          },
+          {
+            "id": "tpe-p96725",
+            "name": "林湘缇"
+          },
+          {
+            "id": "tpe-p69009",
+            "name": "林芝昀"
+          },
+          {
+            "id": "tpe-p65349",
+            "name": "宋祐媗"
+          }
+        ]
       },
       {
         "id": "sgp",
         "draw": "mixed-team",
         "team": "SGP",
-        "players": []
+        "players": [
+          {
+            "id": "sgp-p70185",
+            "name": "Eng Keat Wesley KOH"
+          },
+          {
+            "id": "sgp-p67533",
+            "name": "洼纯佑"
+          },
+          {
+            "id": "sgp-p76115",
+            "name": "骆建佑"
+          },
+          {
+            "id": "sgp-p73489",
+            "name": "倪祖杰"
+          },
+          {
+            "id": "sgp-p74833",
+            "name": "Johann PRAJOGO"
+          },
+          {
+            "id": "sgp-p82606",
+            "name": "郑加恒"
+          },
+          {
+            "id": "sgp-p97717",
+            "name": "黄家豪"
+          },
+          {
+            "id": "sgp-p94363",
+            "name": "Joelle Jie Ya CHEE"
+          },
+          {
+            "id": "sgp-p72741",
+            "name": "迟欣英"
+          },
+          {
+            "id": "sgp-p97698",
+            "name": "Xiao En HENG"
+          },
+          {
+            "id": "sgp-p94594",
+            "name": "Yue Yann Jaslyn HOOI"
+          },
+          {
+            "id": "sgp-p97358",
+            "name": "Yee Xin KOH"
+          },
+          {
+            "id": "sgp-p65556",
+            "name": "李心仪"
+          },
+          {
+            "id": "sgp-p79396",
+            "name": "TAY Andrea Jacqui"
+          },
+          {
+            "id": "sgp-p99455",
+            "name": "张英可"
+          }
+        ]
       },
       {
         "id": "mac",
         "draw": "mixed-team",
         "team": "MAC",
-        "players": []
+        "players": [
+          {
+            "id": "mac-p86167",
+            "name": "梁钰聪"
+          },
+          {
+            "id": "mac-p89661",
+            "name": "吴嘉盛"
+          },
+          {
+            "id": "mac-p61780",
+            "name": "裴梓臻"
+          },
+          {
+            "id": "mac-p98860",
+            "name": "裴鹏锋"
+          },
+          {
+            "id": "mac-p35889",
+            "name": "董俊延"
+          },
+          {
+            "id": "mac-p95068",
+            "name": "吴颖嗣"
+          },
+          {
+            "id": "mac-p73164",
+            "name": "裴梓桦"
+          },
+          {
+            "id": "mac-p43983",
+            "name": "吴卓昕"
+          }
+        ]
       }
     ],
     "sources": [
@@ -160,6 +945,20 @@
         "url": "https://badmintonasia.org/wp-content/uploads/2026/08/Badminton-Asia-Mixed-Team-Championship-2027-Group-Stage-Schedule-Final-Ver.pdf",
         "kind": "official",
         "family": "badminton-asia"
+      },
+      {
+        "id": "official-roster",
+        "label": "世界羽联：本届赛事运动员具名报名（Mixed Team）",
+        "url": "https://extranet-lv.bwfbadminton.com/api/entries/vue-tournament-players?searchKey=&tmtId=6029&tmtType=1&eventName=1&isPara=0",
+        "kind": "official",
+        "family": "bwf"
+      },
+      {
+        "id": "roster-cn",
+        "label": "中羽在线：本届参赛选手中文姓名参考",
+        "url": "https://www.badmintoncn.com/tournament_player.php?tid=2359",
+        "kind": "independent",
+        "family": "badmintoncn"
       }
     ],
     "rules": {
