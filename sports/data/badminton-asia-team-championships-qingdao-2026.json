@@ -1,0 +1,8034 @@
+{
+  "schema_version": 1,
+  "kind": "team-bracket-v1",
+  "id": "badminton-asia-team-championships-qingdao-2026",
+  "output": "docs/2026/02/badminton-asia-team-championships-qingdao-2026/index.html",
+  "event_dates": {
+    "start": "2026-02-03",
+    "end": "2026-02-08"
+  },
+  "notices": [
+    "2026 年 2 月 3–8 日 · 青岛国信体育馆。男、女团体小组赛与淘汰赛完整归档，采用当年 21 分制（非 2027 年 15 分制）。",
+    "全部 36 场团体对阵、164 盘实际完赛（373 局）及官方小组排名、淘汰赛晋级链已核验。淘汰赛达到三胜后未出场盘次不编造比分。",
+    "日本男团决赛 3:0 中国队、韩国女团决赛 3:0 中国队，国羽男女团均获亚军。"
+  ],
+  "data": {
+    "schema_version": 1,
+    "event": {
+      "name": "2026 亚洲羽毛球团体锦标赛 · 青岛",
+      "snapshot_at": "2026-12-31T08:03:26+08:00",
+      "timezone": "Asia/Shanghai",
+      "venue_timezone": "Asia/Shanghai"
+    },
+    "draws": [
+      {
+        "id": "men",
+        "name": "男子团体"
+      },
+      {
+        "id": "women",
+        "name": "女子团体"
+      }
+    ],
+    "rules": {
+      "badminton": {
+        "best_of": 3,
+        "points": 21,
+        "win_by": 2,
+        "cap": 30
+      }
+    },
+    "teams": [
+      {
+        "id": "men-chn",
+        "draw": "men",
+        "team": "CHN",
+        "players": [
+          {
+            "id": "men-chn-p89163",
+            "name": "王正行"
+          },
+          {
+            "id": "men-chn-p97601",
+            "name": "胡珂源"
+          },
+          {
+            "id": "men-chn-p62220",
+            "name": "林祥毅"
+          },
+          {
+            "id": "men-chn-p73591",
+            "name": "胡哲安"
+          },
+          {
+            "id": "men-chn-p81798",
+            "name": "陈俊廷"
+          },
+          {
+            "id": "men-chn-p68305",
+            "name": "刘峻荣"
+          },
+          {
+            "id": "men-chn-p97345",
+            "name": "朱轩辰"
+          },
+          {
+            "id": "men-chn-p59673",
+            "name": "何济霆"
+          },
+          {
+            "id": "men-chn-p84812",
+            "name": "任翔宇"
+          },
+          {
+            "id": "men-chn-p95516",
+            "name": "董天尧"
+          }
+        ]
+      },
+      {
+        "id": "men-tha",
+        "draw": "men",
+        "team": "THA",
+        "players": [
+          {
+            "id": "men-tha-p92508",
+            "name": "Kantaphon WANGCHAROEN"
+          },
+          {
+            "id": "men-tha-p50937",
+            "name": "Pharanyu KAOSAMAANG"
+          },
+          {
+            "id": "men-tha-p64682",
+            "name": "Tanadon PUNPANICH"
+          },
+          {
+            "id": "men-tha-p63171",
+            "name": "Puritat ARREE"
+          },
+          {
+            "id": "men-tha-p84102",
+            "name": "佩拉查伊"
+          },
+          {
+            "id": "men-tha-p65674",
+            "name": "帕克卡波"
+          },
+          {
+            "id": "men-tha-p82517",
+            "name": "Tanawat YIMJIT"
+          },
+          {
+            "id": "men-tha-p85845",
+            "name": "帕尼查蓬"
+          },
+          {
+            "id": "men-tha-p88024",
+            "name": "Chaloempon CHAROENKITAMORN"
+          },
+          {
+            "id": "men-tha-p60060",
+            "name": "Worrapol THONGSA-NGA"
+          }
+        ]
+      },
+      {
+        "id": "men-mac",
+        "draw": "men",
+        "team": "MAC",
+        "players": [
+          {
+            "id": "men-mac-p98860",
+            "name": "裴鹏锋"
+          },
+          {
+            "id": "men-mac-p89661",
+            "name": "吴嘉盛"
+          },
+          {
+            "id": "men-mac-p35889",
+            "name": "董俊延"
+          },
+          {
+            "id": "men-mac-p61780",
+            "name": "裴梓臻"
+          },
+          {
+            "id": "men-mac-p86167",
+            "name": "梁钰聪"
+          },
+          {
+            "id": "men-mac-p80603",
+            "name": "VONG Kok Weng"
+          },
+          {
+            "id": "men-mac-p82093",
+            "name": "AO Fei Long"
+          }
+        ]
+      },
+      {
+        "id": "men-kor",
+        "draw": "men",
+        "team": "KOR",
+        "players": [
+          {
+            "id": "men-kor-p97115",
+            "name": "俞泰彬"
+          },
+          {
+            "id": "men-kor-p74816",
+            "name": "真龙"
+          },
+          {
+            "id": "men-kor-p61444",
+            "name": "KIM Won Ho"
+          },
+          {
+            "id": "men-kor-p86607",
+            "name": "崔智勋"
+          },
+          {
+            "id": "men-kor-p77262",
+            "name": "姜珉赫"
+          },
+          {
+            "id": "men-kor-p82494",
+            "name": "KI Dong Ju"
+          },
+          {
+            "id": "men-kor-p99172",
+            "name": "PARK Sang Yong"
+          },
+          {
+            "id": "men-kor-p90792",
+            "name": "赵松炫"
+          },
+          {
+            "id": "men-kor-p86283",
+            "name": "CHO Hyeon Woo"
+          }
+        ]
+      },
+      {
+        "id": "men-tpe",
+        "draw": "men",
+        "team": "TPE",
+        "players": [
+          {
+            "id": "men-tpe-p86114",
+            "name": "林俊易"
+          },
+          {
+            "id": "men-tpe-p92913",
+            "name": "CHIU Hsiang Chieh"
+          },
+          {
+            "id": "men-tpe-p96514",
+            "name": "王齐麟"
+          },
+          {
+            "id": "men-tpe-p59322",
+            "name": "LEE Chia Hao"
+          },
+          {
+            "id": "men-tpe-p57424",
+            "name": "李芳至"
+          },
+          {
+            "id": "men-tpe-p70231",
+            "name": "李芳任"
+          },
+          {
+            "id": "men-tpe-p77848",
+            "name": "戚又仁"
+          },
+          {
+            "id": "men-tpe-p99102",
+            "name": "LEE Jhe-Huei"
+          },
+          {
+            "id": "men-tpe-p76275",
+            "name": "杨博轩"
+          },
+          {
+            "id": "men-tpe-p87375",
+            "name": "WANG Tzu Wei"
+          }
+        ]
+      },
+      {
+        "id": "men-hkg",
+        "draw": "men",
+        "team": "HKG",
+        "players": [
+          {
+            "id": "men-hkg-p94780",
+            "name": "李卓耀"
+          },
+          {
+            "id": "men-hkg-p88832",
+            "name": "洪魁骏"
+          },
+          {
+            "id": "men-hkg-p63670",
+            "name": "吕俊玮"
+          },
+          {
+            "id": "men-hkg-p65634",
+            "name": "吴英伦"
+          },
+          {
+            "id": "men-hkg-p92609",
+            "name": "LEE Chun Hei Reginald"
+          },
+          {
+            "id": "men-hkg-p68061",
+            "name": "YEUNG Shing Choi"
+          },
+          {
+            "id": "men-hkg-p89726",
+            "name": "LAM Ka To"
+          },
+          {
+            "id": "men-hkg-p45171",
+            "name": "伍家朗"
+          },
+          {
+            "id": "men-hkg-p62282",
+            "name": "LAW Cheuk Him"
+          }
+        ]
+      },
+      {
+        "id": "men-jpn",
+        "draw": "men",
+        "team": "JPN",
+        "players": [
+          {
+            "id": "men-jpn-p85394",
+            "name": "西本拳太"
+          },
+          {
+            "id": "men-jpn-p81657",
+            "name": "保木卓朗"
+          },
+          {
+            "id": "men-jpn-p67903",
+            "name": "小林优吾"
+          },
+          {
+            "id": "men-jpn-p97174",
+            "name": "Koki WATANABE"
+          },
+          {
+            "id": "men-jpn-p78839",
+            "name": "Takumi NOMURA"
+          },
+          {
+            "id": "men-jpn-p79501",
+            "name": "霜上雄一"
+          },
+          {
+            "id": "men-jpn-p90735",
+            "name": "冲本优大"
+          },
+          {
+            "id": "men-jpn-p86672",
+            "name": "Yushi TANAKA"
+          },
+          {
+            "id": "men-jpn-p79906",
+            "name": "Kakeru KUMAGAI"
+          },
+          {
+            "id": "men-jpn-p63530",
+            "name": "Hiroki NISHI"
+          }
+        ]
+      },
+      {
+        "id": "men-ind",
+        "draw": "men",
+        "team": "IND",
+        "players": [
+          {
+            "id": "men-ind-p68870",
+            "name": "拉克什亚"
+          },
+          {
+            "id": "men-ind-p72435",
+            "name": "兰基雷迪"
+          },
+          {
+            "id": "men-ind-p70500",
+            "name": "谢提"
+          },
+          {
+            "id": "men-ind-p68322",
+            "name": "Ayush SHETTY"
+          },
+          {
+            "id": "men-ind-p77156",
+            "name": "Pruthvi KRISHNAMURTHY ROY"
+          },
+          {
+            "id": "men-ind-p77389",
+            "name": "Sai PRATHEEK.K"
+          },
+          {
+            "id": "men-ind-p93627",
+            "name": "斯里坎特"
+          },
+          {
+            "id": "men-ind-p83950",
+            "name": "PRANNOY H. S."
+          },
+          {
+            "id": "men-ind-p69560",
+            "name": "哈里哈兰"
+          },
+          {
+            "id": "men-ind-p92160",
+            "name": "Tharun MANNEPALLI"
+          }
+        ]
+      },
+      {
+        "id": "men-sgp",
+        "draw": "men",
+        "team": "SGP",
+        "players": [
+          {
+            "id": "men-sgp-p76115",
+            "name": "骆建佑"
+          },
+          {
+            "id": "men-sgp-p70185",
+            "name": "Eng Keat Wesley KOH"
+          },
+          {
+            "id": "men-sgp-p98502",
+            "name": "Donovan Willard WEE"
+          },
+          {
+            "id": "men-sgp-p82606",
+            "name": "郑加恒"
+          },
+          {
+            "id": "men-sgp-p99181",
+            "name": "HEE Yong Kai Terry"
+          },
+          {
+            "id": "men-sgp-p97717",
+            "name": "黄家豪"
+          },
+          {
+            "id": "men-sgp-p75575",
+            "name": "Jia Wei Joel KOH"
+          },
+          {
+            "id": "men-sgp-p67533",
+            "name": "洼纯佑"
+          },
+          {
+            "id": "men-sgp-p73489",
+            "name": "倪祖杰"
+          }
+        ]
+      },
+      {
+        "id": "men-ina",
+        "draw": "men",
+        "team": "INA",
+        "players": [
+          {
+            "id": "men-ina-p59614",
+            "name": "Prahdiska Bagas SHUJIWO"
+          },
+          {
+            "id": "men-ina-p95661",
+            "name": "Anthony Sinisuka GINTING"
+          },
+          {
+            "id": "men-ina-p89808",
+            "name": "里查多"
+          },
+          {
+            "id": "men-ina-p91130",
+            "name": "Muhammad Rian ARDIANTO"
+          },
+          {
+            "id": "men-ina-p63520",
+            "name": "Rahmat HIDAYAT"
+          },
+          {
+            "id": "men-ina-p68633",
+            "name": "Leo Rolly CARNANDO"
+          },
+          {
+            "id": "men-ina-p79658",
+            "name": "毛拉纳"
+          },
+          {
+            "id": "men-ina-p60321",
+            "name": "Moh. Zaki UBAIDILLAH"
+          },
+          {
+            "id": "men-ina-p99781",
+            "name": "因陀罗"
+          },
+          {
+            "id": "men-ina-p55669",
+            "name": "华金"
+          }
+        ]
+      },
+      {
+        "id": "men-mas",
+        "draw": "men",
+        "team": "MAS",
+        "players": [
+          {
+            "id": "men-mas-p68392",
+            "name": "贺首维"
+          },
+          {
+            "id": "men-mas-p75014",
+            "name": "尤阳"
+          },
+          {
+            "id": "men-mas-p82916",
+            "name": "KONG Wei Xiang"
+          },
+          {
+            "id": "men-mas-p57397",
+            "name": "戴伟钦"
+          },
+          {
+            "id": "men-mas-p88322",
+            "name": "叶睿庆"
+          },
+          {
+            "id": "men-mas-p56350",
+            "name": "钟鸿健"
+          },
+          {
+            "id": "men-mas-p88642",
+            "name": "Muhammad HAIKAL"
+          },
+          {
+            "id": "men-mas-p67949",
+            "name": "Junaidi ARIF"
+          },
+          {
+            "id": "men-mas-p79110",
+            "name": "Sholeh AIDIL"
+          }
+        ]
+      },
+      {
+        "id": "men-mya",
+        "draw": "men",
+        "team": "MYA",
+        "players": [
+          {
+            "id": "men-mya-p70870",
+            "name": "Hein HTUT"
+          },
+          {
+            "id": "men-mya-p70362",
+            "name": "Nyan SHAINE LIN"
+          },
+          {
+            "id": "men-mya-p94093",
+            "name": "Lal ZUIDIKA"
+          },
+          {
+            "id": "men-mya-p77818",
+            "name": "Phone Htet ZAW"
+          },
+          {
+            "id": "men-mya-p39784",
+            "name": "Phyo Thurain KYAW"
+          }
+        ]
+      },
+      {
+        "id": "women-chn",
+        "draw": "women",
+        "team": "CHN",
+        "players": [
+          {
+            "id": "women-chn-p92928",
+            "name": "韩千禧"
+          },
+          {
+            "id": "women-chn-p65144",
+            "name": "贾一凡"
+          },
+          {
+            "id": "women-chn-p85914",
+            "name": "张殊贤"
+          },
+          {
+            "id": "women-chn-p60915",
+            "name": "徐文婧"
+          },
+          {
+            "id": "women-chn-p97313",
+            "name": "罗意"
+          },
+          {
+            "id": "women-chn-p62035",
+            "name": "王汀戈"
+          },
+          {
+            "id": "women-chn-p69046",
+            "name": "袁安琪"
+          },
+          {
+            "id": "women-chn-p78116",
+            "name": "高昉洁"
+          }
+        ]
+      },
+      {
+        "id": "women-mas",
+        "draw": "women",
+        "team": "MAS",
+        "players": [
+          {
+            "id": "women-mas-p59367",
+            "name": "蕾莎娜"
+          },
+          {
+            "id": "women-mas-p80386",
+            "name": "王馨渝"
+          },
+          {
+            "id": "women-mas-p60219",
+            "name": "陈韦妏"
+          },
+          {
+            "id": "women-mas-p77296",
+            "name": "WONG Ling Ching"
+          },
+          {
+            "id": "women-mas-p23008",
+            "name": "刘子瑜"
+          },
+          {
+            "id": "women-mas-p71883",
+            "name": "安琪拉"
+          },
+          {
+            "id": "women-mas-p80440",
+            "name": "余善资"
+          }
+        ]
+      },
+      {
+        "id": "women-jpn",
+        "draw": "women",
+        "team": "JPN",
+        "players": [
+          {
+            "id": "women-jpn-p76079",
+            "name": "郡司莉子"
+          },
+          {
+            "id": "women-jpn-p87428",
+            "name": "Kie NAKANISHI"
+          },
+          {
+            "id": "women-jpn-p68282",
+            "name": "Chiharu SHIDA"
+          },
+          {
+            "id": "women-jpn-p68479",
+            "name": "Hina AKECHI"
+          },
+          {
+            "id": "women-jpn-p76295",
+            "name": "铃木阳向"
+          },
+          {
+            "id": "women-jpn-p66794",
+            "name": "山北奈绪"
+          },
+          {
+            "id": "women-jpn-p34195",
+            "name": "Yuzuno WATANABE"
+          },
+          {
+            "id": "women-jpn-p79558",
+            "name": "Arisa IGARASHI"
+          },
+          {
+            "id": "women-jpn-p70692",
+            "name": "高桥美优"
+          }
+        ]
+      },
+      {
+        "id": "women-ina",
+        "draw": "women",
+        "team": "INA",
+        "players": [
+          {
+            "id": "women-ina-p64600",
+            "name": "Thalita Ramadhani WIRYAWAN"
+          },
+          {
+            "id": "women-ina-p79664",
+            "name": "库苏马"
+          },
+          {
+            "id": "women-ina-p82364",
+            "name": "梅丽莎"
+          },
+          {
+            "id": "women-ina-p64956",
+            "name": "穆蒂亚拉"
+          },
+          {
+            "id": "women-ina-p94567",
+            "name": "Rachel Allessya ROSE"
+          },
+          {
+            "id": "women-ina-p55481",
+            "name": "Febi SETIANINGRUM"
+          },
+          {
+            "id": "women-ina-p85048",
+            "name": "Ester Nurumi Tri WARDOYO"
+          },
+          {
+            "id": "women-ina-p67761",
+            "name": "Amallia Cahaya PRATIWI"
+          },
+          {
+            "id": "women-ina-p88097",
+            "name": "Siti Fadia Silva RAMADHANTI"
+          },
+          {
+            "id": "women-ina-p92444",
+            "name": "普拉蒂维"
+          }
+        ]
+      },
+      {
+        "id": "women-hkg",
+        "draw": "women",
+        "team": "HKG",
+        "players": [
+          {
+            "id": "women-hkg-p73746",
+            "name": "Saloni Samirbhai MEHTA"
+          },
+          {
+            "id": "women-hkg-p68015",
+            "name": "杨雅婷"
+          },
+          {
+            "id": "women-hkg-p75864",
+            "name": "杨霈霖"
+          },
+          {
+            "id": "women-hkg-p91021",
+            "name": "梁珈颖"
+          },
+          {
+            "id": "women-hkg-p87893",
+            "name": "吕乐乐"
+          },
+          {
+            "id": "women-hkg-p95205",
+            "name": "曾晓昕"
+          },
+          {
+            "id": "women-hkg-p66266",
+            "name": "WONG Yi"
+          },
+          {
+            "id": "women-hkg-p86261",
+            "name": "卢善恩"
+          }
+        ]
+      },
+      {
+        "id": "women-tha",
+        "draw": "women",
+        "team": "THA",
+        "players": [
+          {
+            "id": "women-tha-p58271",
+            "name": "Busanan ONGBAMRUNGPHAN"
+          },
+          {
+            "id": "women-tha-p69463",
+            "name": "Pitchamon OPATNIPUTH"
+          },
+          {
+            "id": "women-tha-p72280",
+            "name": "Pornpicha CHOEIKEEWONG"
+          },
+          {
+            "id": "women-tha-p76091",
+            "name": "哈泰蒂普"
+          },
+          {
+            "id": "women-tha-p84839",
+            "name": "纳帕帕卡孔"
+          },
+          {
+            "id": "women-tha-p99375",
+            "name": "Phattharin AIAMVAREESRISAKUL"
+          },
+          {
+            "id": "women-tha-p88785",
+            "name": "Sarisa JANPENG"
+          },
+          {
+            "id": "women-tha-p66362",
+            "name": "提达普龙"
+          },
+          {
+            "id": "women-tha-p96990",
+            "name": "莱苏安"
+          }
+        ]
+      },
+      {
+        "id": "women-ind",
+        "draw": "women",
+        "team": "IND",
+        "players": [
+          {
+            "id": "women-ind-p99042",
+            "name": "坦维·夏尔马"
+          },
+          {
+            "id": "women-ind-p91807",
+            "name": "Rakshitha Sree SANTHOSH RAMRAJ"
+          },
+          {
+            "id": "women-ind-p88471",
+            "name": "Malvika BANSOD"
+          },
+          {
+            "id": "women-ind-p50322",
+            "name": "Priya KONJENGBAM"
+          },
+          {
+            "id": "women-ind-p57265",
+            "name": "Shruti MISHRA"
+          },
+          {
+            "id": "women-ind-p71612",
+            "name": "乔莉"
+          },
+          {
+            "id": "women-ind-p59966",
+            "name": "葛雅特莉"
+          },
+          {
+            "id": "women-ind-p94165",
+            "name": "克拉斯托"
+          }
+        ]
+      },
+      {
+        "id": "women-mya",
+        "draw": "women",
+        "team": "MYA",
+        "players": [
+          {
+            "id": "women-mya-p62385",
+            "name": "图萨"
+          },
+          {
+            "id": "women-mya-p57097",
+            "name": "Eaint Chit PHOO"
+          },
+          {
+            "id": "women-mya-p39425",
+            "name": "Lin Lin HTET"
+          },
+          {
+            "id": "women-mya-p81382",
+            "name": "Su LATT"
+          }
+        ]
+      },
+      {
+        "id": "women-kor",
+        "draw": "women",
+        "team": "KOR",
+        "players": [
+          {
+            "id": "women-kor-p70930",
+            "name": "金佳恩"
+          },
+          {
+            "id": "women-kor-p83419",
+            "name": "金慧贞"
+          },
+          {
+            "id": "women-kor-p71391",
+            "name": "KONG Hee Yong"
+          },
+          {
+            "id": "women-kor-p66485",
+            "name": "PARK Ga Eun"
+          },
+          {
+            "id": "women-kor-p57281",
+            "name": "LEE Seo Jin"
+          },
+          {
+            "id": "women-kor-p80005",
+            "name": "LEE Yeon Woo"
+          },
+          {
+            "id": "women-kor-p75513",
+            "name": "KIM Min Ji"
+          },
+          {
+            "id": "women-kor-p87442",
+            "name": "安洗莹"
+          },
+          {
+            "id": "women-kor-p56706",
+            "name": "白荷娜"
+          }
+        ]
+      },
+      {
+        "id": "women-tpe",
+        "draw": "women",
+        "team": "TPE",
+        "players": [
+          {
+            "id": "women-tpe-p80862",
+            "name": "邱品蒨"
+          },
+          {
+            "id": "women-tpe-p96973",
+            "name": "许尹鏸"
+          },
+          {
+            "id": "women-tpe-p69009",
+            "name": "林芝昀"
+          },
+          {
+            "id": "women-tpe-p96725",
+            "name": "林湘缇"
+          },
+          {
+            "id": "women-tpe-p75270",
+            "name": "CHANG Ching  Hui"
+          },
+          {
+            "id": "women-tpe-p78687",
+            "name": "YANG Ching Tun"
+          },
+          {
+            "id": "women-tpe-p89583",
+            "name": "Wen Chi HSU"
+          },
+          {
+            "id": "women-tpe-p74561",
+            "name": "许雅晴"
+          },
+          {
+            "id": "women-tpe-p65349",
+            "name": "宋祐媗"
+          },
+          {
+            "id": "women-tpe-p88807",
+            "name": "SUNG Shuo Yun"
+          }
+        ]
+      },
+      {
+        "id": "women-sgp",
+        "draw": "women",
+        "team": "SGP",
+        "players": [
+          {
+            "id": "women-sgp-p83822",
+            "name": "杨佳敏"
+          },
+          {
+            "id": "women-sgp-p97698",
+            "name": "Xiao En HENG"
+          },
+          {
+            "id": "women-sgp-p73013",
+            "name": "JIN Yu Jia"
+          },
+          {
+            "id": "women-sgp-p57465",
+            "name": "INSYIRAH Khan"
+          },
+          {
+            "id": "women-sgp-p84871",
+            "name": "Zheng Hong LI"
+          },
+          {
+            "id": "women-sgp-p80097",
+            "name": "Zheng Yan LI"
+          },
+          {
+            "id": "women-sgp-p65556",
+            "name": "李心仪"
+          },
+          {
+            "id": "women-sgp-p79396",
+            "name": "TAY Andrea Jacqui"
+          },
+          {
+            "id": "women-sgp-p94594",
+            "name": "Yue Yann Jaslyn HOOI"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "bwf-draw-1",
+        "label": "世界羽联官方签表与完整赛果：Men's Team - Group A",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data-round-robin?tmtTab=&tmtId=5588&tmtType=1&drawId=1&isPara=0",
+        "kind": "official",
+        "family": "bwf"
+      },
+      {
+        "id": "bwf-draw-2",
+        "label": "世界羽联官方签表与完整赛果：Men's Team - Group B",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data-round-robin?tmtTab=&tmtId=5588&tmtType=1&drawId=2&isPara=0",
+        "kind": "official",
+        "family": "bwf"
+      },
+      {
+        "id": "bwf-draw-3",
+        "label": "世界羽联官方签表与完整赛果：Men's Team - Group C",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data-round-robin?tmtTab=&tmtId=5588&tmtType=1&drawId=3&isPara=0",
+        "kind": "official",
+        "family": "bwf"
+      },
+      {
+        "id": "bwf-draw-4",
+        "label": "世界羽联官方签表与完整赛果：Men's Team - Group D",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data-round-robin?tmtTab=&tmtId=5588&tmtType=1&drawId=4&isPara=0",
+        "kind": "official",
+        "family": "bwf"
+      },
+      {
+        "id": "bwf-draw-5",
+        "label": "世界羽联官方签表与完整赛果：Men's Team - Team Championships Men's Team",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data?tmtTab=&tmtId=5588&tmtType=1&drawId=5&isPara=0",
+        "kind": "official",
+        "family": "bwf"
+      },
+      {
+        "id": "bwf-draw-6",
+        "label": "世界羽联官方签表与完整赛果：Women's Team - Group W",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data-round-robin?tmtTab=&tmtId=5588&tmtType=1&drawId=6&isPara=0",
+        "kind": "official",
+        "family": "bwf"
+      },
+      {
+        "id": "bwf-draw-7",
+        "label": "世界羽联官方签表与完整赛果：Women's Team - Group X",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data-round-robin?tmtTab=&tmtId=5588&tmtType=1&drawId=7&isPara=0",
+        "kind": "official",
+        "family": "bwf"
+      },
+      {
+        "id": "bwf-draw-8",
+        "label": "世界羽联官方签表与完整赛果：Women's Team - Group Y",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data-round-robin?tmtTab=&tmtId=5588&tmtType=1&drawId=8&isPara=0",
+        "kind": "official",
+        "family": "bwf"
+      },
+      {
+        "id": "bwf-draw-9",
+        "label": "世界羽联官方签表与完整赛果：Women's Team - Group Z",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data-round-robin?tmtTab=&tmtId=5588&tmtType=1&drawId=9&isPara=0",
+        "kind": "official",
+        "family": "bwf"
+      },
+      {
+        "id": "bwf-draw-10",
+        "label": "世界羽联官方签表与完整赛果：Women's Team - Team Championships Women's Team",
+        "url": "https://extranet-lv.bwfbadminton.com/api/vue-tournament-draw-data?tmtTab=&tmtId=5588&tmtType=1&drawId=10&isPara=0",
+        "kind": "official",
+        "family": "bwf"
+      },
+      {
+        "id": "ba-finals",
+        "label": "亚羽联：日本男团、韩国女团夺冠",
+        "url": "https://badmintonasia.org/2026/02/09/korea-and-japan-jubilant-in-qingdao-with-batc-triumph/",
+        "kind": "official",
+        "family": "badminton-asia"
+      }
+    ],
+    "stages": [
+      {
+        "id": "men-group",
+        "draw": "men",
+        "name": "小组赛",
+        "kind": "group",
+        "mode": "play_all",
+        "order": [
+          {
+            "name": "第一单打",
+            "kind": "singles",
+            "rule": "badminton"
+          },
+          {
+            "name": "第一双打",
+            "kind": "doubles",
+            "rule": "badminton"
+          },
+          {
+            "name": "第二单打",
+            "kind": "singles",
+            "rule": "badminton"
+          },
+          {
+            "name": "第二双打",
+            "kind": "doubles",
+            "rule": "badminton"
+          },
+          {
+            "name": "第三单打",
+            "kind": "singles",
+            "rule": "badminton"
+          }
+        ]
+      },
+      {
+        "id": "men-knockout",
+        "draw": "men",
+        "name": "淘汰赛",
+        "kind": "knockout",
+        "mode": "first_to_three",
+        "order": [
+          {
+            "name": "第一单打",
+            "kind": "singles",
+            "rule": "badminton"
+          },
+          {
+            "name": "第一双打",
+            "kind": "doubles",
+            "rule": "badminton"
+          },
+          {
+            "name": "第二单打",
+            "kind": "singles",
+            "rule": "badminton"
+          },
+          {
+            "name": "第二双打",
+            "kind": "doubles",
+            "rule": "badminton"
+          },
+          {
+            "name": "第三单打",
+            "kind": "singles",
+            "rule": "badminton"
+          }
+        ]
+      },
+      {
+        "id": "women-group",
+        "draw": "women",
+        "name": "小组赛",
+        "kind": "group",
+        "mode": "play_all",
+        "order": [
+          {
+            "name": "第一单打",
+            "kind": "singles",
+            "rule": "badminton"
+          },
+          {
+            "name": "第一双打",
+            "kind": "doubles",
+            "rule": "badminton"
+          },
+          {
+            "name": "第二单打",
+            "kind": "singles",
+            "rule": "badminton"
+          },
+          {
+            "name": "第二双打",
+            "kind": "doubles",
+            "rule": "badminton"
+          },
+          {
+            "name": "第三单打",
+            "kind": "singles",
+            "rule": "badminton"
+          }
+        ]
+      },
+      {
+        "id": "women-knockout",
+        "draw": "women",
+        "name": "淘汰赛",
+        "kind": "knockout",
+        "mode": "first_to_three",
+        "order": [
+          {
+            "name": "第一单打",
+            "kind": "singles",
+            "rule": "badminton"
+          },
+          {
+            "name": "第一双打",
+            "kind": "doubles",
+            "rule": "badminton"
+          },
+          {
+            "name": "第二单打",
+            "kind": "singles",
+            "rule": "badminton"
+          },
+          {
+            "name": "第二双打",
+            "kind": "doubles",
+            "rule": "badminton"
+          },
+          {
+            "name": "第三单打",
+            "kind": "singles",
+            "rule": "badminton"
+          }
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "id": "men-a",
+        "stage": "men-group",
+        "name": "A组",
+        "teams": [
+          "men-chn",
+          "men-tha",
+          "men-mac"
+        ],
+        "standings": {
+          "order": [
+            "men-chn",
+            "men-tha",
+            "men-mac"
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-1"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        }
+      },
+      {
+        "id": "men-b",
+        "stage": "men-group",
+        "name": "B组",
+        "teams": [
+          "men-kor",
+          "men-tpe",
+          "men-hkg"
+        ],
+        "standings": {
+          "order": [
+            "men-kor",
+            "men-tpe",
+            "men-hkg"
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-2"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        }
+      },
+      {
+        "id": "men-c",
+        "stage": "men-group",
+        "name": "C组",
+        "teams": [
+          "men-jpn",
+          "men-ind",
+          "men-sgp"
+        ],
+        "standings": {
+          "order": [
+            "men-jpn",
+            "men-ind",
+            "men-sgp"
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-3"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        }
+      },
+      {
+        "id": "men-d",
+        "stage": "men-group",
+        "name": "D组",
+        "teams": [
+          "men-ina",
+          "men-mas",
+          "men-mya"
+        ],
+        "standings": {
+          "order": [
+            "men-ina",
+            "men-mas",
+            "men-mya"
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-4"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        }
+      },
+      {
+        "id": "women-w",
+        "stage": "women-group",
+        "name": "W组",
+        "teams": [
+          "women-chn",
+          "women-mas"
+        ],
+        "standings": {
+          "order": [
+            "women-chn",
+            "women-mas"
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-6"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        }
+      },
+      {
+        "id": "women-x",
+        "stage": "women-group",
+        "name": "X组",
+        "teams": [
+          "women-jpn",
+          "women-ina",
+          "women-hkg"
+        ],
+        "standings": {
+          "order": [
+            "women-jpn",
+            "women-ina",
+            "women-hkg"
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-7"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        }
+      },
+      {
+        "id": "women-y",
+        "stage": "women-group",
+        "name": "Y组",
+        "teams": [
+          "women-tha",
+          "women-ind",
+          "women-mya"
+        ],
+        "standings": {
+          "order": [
+            "women-tha",
+            "women-ind",
+            "women-mya"
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-8"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        }
+      },
+      {
+        "id": "women-z",
+        "stage": "women-group",
+        "name": "Z组",
+        "teams": [
+          "women-kor",
+          "women-tpe",
+          "women-sgp"
+        ],
+        "standings": {
+          "order": [
+            "women-kor",
+            "women-tpe",
+            "women-sgp"
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-9"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        }
+      }
+    ],
+    "ties": [
+      {
+        "id": "men-bwf-8",
+        "stage": "men-group",
+        "round": "A组",
+        "slots": [
+          {
+            "team": "men-chn"
+          },
+          {
+            "team": "men-mac"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-03T17:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-1"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-chn",
+            "men-mac"
+          ],
+          "score": [
+            5,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-1"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-chn-p89163"
+              ],
+              [
+                "men-mac-p98860"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                16
+              ],
+              [
+                21,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-1"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-chn-p97601",
+                "men-chn-p62220"
+              ],
+              [
+                "men-mac-p89661",
+                "men-mac-p35889"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                16
+              ],
+              [
+                21,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-1"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-chn-p73591"
+              ],
+              [
+                "men-mac-p61780"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                3
+              ],
+              [
+                21,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-1"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-chn-p81798",
+                "men-chn-p68305"
+              ],
+              [
+                "men-mac-p86167",
+                "men-mac-p80603"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                10
+              ],
+              [
+                21,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-1"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "men-chn-p97345"
+              ],
+              [
+                "men-mac-p82093"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                10
+              ],
+              [
+                21,
+                13
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-1"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "men-a"
+      },
+      {
+        "id": "men-bwf-9",
+        "stage": "men-group",
+        "round": "A组",
+        "slots": [
+          {
+            "team": "men-tha"
+          },
+          {
+            "team": "men-mac"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-04T17:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-1"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-tha",
+            "men-mac"
+          ],
+          "score": [
+            5,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-1"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-tha-p92508"
+              ],
+              [
+                "men-mac-p98860"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                15
+              ],
+              [
+                21,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-1"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-tha-p50937",
+                "men-tha-p64682"
+              ],
+              [
+                "men-mac-p89661",
+                "men-mac-p61780"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                9
+              ],
+              [
+                21,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-1"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-tha-p63171"
+              ],
+              [
+                "men-mac-p82093"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                12
+              ],
+              [
+                21,
+                12
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-1"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-tha-p84102",
+                "men-tha-p65674"
+              ],
+              [
+                "men-mac-p86167",
+                "men-mac-p80603"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                7
+              ],
+              [
+                21,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-1"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "men-tha-p82517"
+              ],
+              [
+                "men-mac-p35889"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                13
+              ],
+              [
+                21,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-1"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "men-a"
+      },
+      {
+        "id": "men-bwf-6",
+        "stage": "men-group",
+        "round": "A组",
+        "slots": [
+          {
+            "team": "men-chn"
+          },
+          {
+            "team": "men-tha"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-05T17:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-1"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-chn",
+            "men-tha"
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-1"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-chn-p89163"
+              ],
+              [
+                "men-tha-p85845"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                19
+              ],
+              [
+                19,
+                21
+              ],
+              [
+                18,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-1"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-chn-p97601",
+                "men-chn-p62220"
+              ],
+              [
+                "men-tha-p88024",
+                "men-tha-p60060"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                19
+              ],
+              [
+                18,
+                21
+              ],
+              [
+                21,
+                13
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-1"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-chn-p73591"
+              ],
+              [
+                "men-tha-p92508"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                9
+              ],
+              [
+                21,
+                13
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-1"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-chn-p59673",
+                "men-chn-p84812"
+              ],
+              [
+                "men-tha-p84102",
+                "men-tha-p65674"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                18,
+                21
+              ],
+              [
+                22,
+                20
+              ],
+              [
+                8,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-1"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "men-chn-p95516"
+              ],
+              [
+                "men-tha-p82517"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                4
+              ],
+              [
+                21,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-1"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "men-a"
+      },
+      {
+        "id": "men-bwf-17",
+        "stage": "men-group",
+        "round": "B组",
+        "slots": [
+          {
+            "team": "men-tpe"
+          },
+          {
+            "team": "men-hkg"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-03T17:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-2"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-tpe",
+            "men-hkg"
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-2"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-tpe-p86114"
+              ],
+              [
+                "men-hkg-p94780"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                17,
+                21
+              ],
+              [
+                15,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-2"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-tpe-p92913",
+                "men-tpe-p96514"
+              ],
+              [
+                "men-hkg-p88832",
+                "men-hkg-p63670"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                19
+              ],
+              [
+                22,
+                20
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-2"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-tpe-p59322"
+              ],
+              [
+                "men-hkg-p65634"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                16,
+                21
+              ],
+              [
+                13,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-2"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-tpe-p57424",
+                "men-tpe-p70231"
+              ],
+              [
+                "men-hkg-p92609",
+                "men-hkg-p68061"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                10
+              ],
+              [
+                21,
+                13
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-2"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "men-tpe-p77848"
+              ],
+              [
+                "men-hkg-p89726"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                18
+              ],
+              [
+                21,
+                19
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-2"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "men-b"
+      },
+      {
+        "id": "men-bwf-18",
+        "stage": "men-group",
+        "round": "B组",
+        "slots": [
+          {
+            "team": "men-kor"
+          },
+          {
+            "team": "men-hkg"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-04T17:00:00+08:00",
+        "court": 3,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-2"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-kor",
+            "men-hkg"
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-2"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-kor-p97115"
+              ],
+              [
+                "men-hkg-p94780"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                19,
+                21
+              ],
+              [
+                21,
+                18
+              ],
+              [
+                10,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-2"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-kor-p74816",
+                "men-kor-p61444"
+              ],
+              [
+                "men-hkg-p88832",
+                "men-hkg-p63670"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                9
+              ],
+              [
+                21,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-2"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-kor-p86607"
+              ],
+              [
+                "men-hkg-p45171"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                19
+              ],
+              [
+                22,
+                20
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-2"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-kor-p77262",
+                "men-kor-p82494"
+              ],
+              [
+                "men-hkg-p62282",
+                "men-hkg-p92609"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                10
+              ],
+              [
+                21,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-2"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "men-kor-p99172"
+              ],
+              [
+                "men-hkg-p65634"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                19,
+                21
+              ],
+              [
+                21,
+                16
+              ],
+              [
+                11,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-2"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "men-b"
+      },
+      {
+        "id": "men-bwf-15",
+        "stage": "men-group",
+        "round": "B组",
+        "slots": [
+          {
+            "team": "men-tpe"
+          },
+          {
+            "team": "men-kor"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-05T17:00:00+08:00",
+        "court": 4,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-2"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-tpe",
+            "men-kor"
+          ],
+          "score": [
+            2,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-2"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-tpe-p86114"
+              ],
+              [
+                "men-kor-p97115"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                18
+              ],
+              [
+                11,
+                21
+              ],
+              [
+                15,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-2"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-tpe-p99102",
+                "men-tpe-p76275"
+              ],
+              [
+                "men-kor-p90792",
+                "men-kor-p61444"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                22,
+                20
+              ],
+              [
+                9,
+                21
+              ],
+              [
+                16,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-2"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-tpe-p87375"
+              ],
+              [
+                "men-kor-p99172"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                19
+              ],
+              [
+                21,
+                17
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-2"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-tpe-p92913",
+                "men-tpe-p96514"
+              ],
+              [
+                "men-kor-p77262",
+                "men-kor-p82494"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                17,
+                21
+              ],
+              [
+                21,
+                17
+              ],
+              [
+                16,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-2"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "men-tpe-p77848"
+              ],
+              [
+                "men-kor-p86283"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                17
+              ],
+              [
+                21,
+                13
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-2"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "men-b"
+      },
+      {
+        "id": "men-bwf-26",
+        "stage": "men-group",
+        "round": "C组",
+        "slots": [
+          {
+            "team": "men-jpn"
+          },
+          {
+            "team": "men-sgp"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-03T17:00:00+08:00",
+        "court": 3,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-3"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-jpn",
+            "men-sgp"
+          ],
+          "score": [
+            4,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-3"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-jpn-p85394"
+              ],
+              [
+                "men-sgp-p76115"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                17,
+                21
+              ],
+              [
+                17,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-3"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-jpn-p81657",
+                "men-jpn-p67903"
+              ],
+              [
+                "men-sgp-p70185",
+                "men-sgp-p98502"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                22,
+                20
+              ],
+              [
+                21,
+                19
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-3"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-jpn-p97174"
+              ],
+              [
+                "men-sgp-p82606"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                15
+              ],
+              [
+                21,
+                16
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-3"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-jpn-p78839",
+                "men-jpn-p79501"
+              ],
+              [
+                "men-sgp-p99181",
+                "men-sgp-p97717"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                22,
+                20
+              ],
+              [
+                17,
+                21
+              ],
+              [
+                21,
+                12
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-3"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "men-jpn-p90735"
+              ],
+              [
+                "men-sgp-p75575"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                13,
+                21
+              ],
+              [
+                21,
+                11
+              ],
+              [
+                21,
+                12
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-3"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "men-c"
+      },
+      {
+        "id": "men-bwf-27",
+        "stage": "men-group",
+        "round": "C组",
+        "slots": [
+          {
+            "team": "men-ind"
+          },
+          {
+            "team": "men-sgp"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-04T17:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-3"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-ind",
+            "men-sgp"
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-3"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-ind-p68870"
+              ],
+              [
+                "men-sgp-p76115"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                16,
+                21
+              ],
+              [
+                21,
+                19
+              ],
+              [
+                16,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-3"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-ind-p72435",
+                "men-ind-p70500"
+              ],
+              [
+                "men-sgp-p70185",
+                "men-sgp-p67533"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                10
+              ],
+              [
+                21,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-3"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-ind-p68322"
+              ],
+              [
+                "men-sgp-p82606"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                17
+              ],
+              [
+                21,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-3"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-ind-p77156",
+                "men-ind-p77389"
+              ],
+              [
+                "men-sgp-p73489",
+                "men-sgp-p98502"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                8
+              ],
+              [
+                21,
+                23
+              ],
+              [
+                20,
+                22
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-3"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "men-ind-p93627"
+              ],
+              [
+                "men-sgp-p75575"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                15
+              ],
+              [
+                21,
+                16
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-3"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "men-c"
+      },
+      {
+        "id": "men-bwf-24",
+        "stage": "men-group",
+        "round": "C组",
+        "slots": [
+          {
+            "team": "men-jpn"
+          },
+          {
+            "team": "men-ind"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-05T17:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-3"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-jpn",
+            "men-ind"
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-3"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-jpn-p85394"
+              ],
+              [
+                "men-ind-p68322"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                18,
+                21
+              ],
+              [
+                21,
+                15
+              ],
+              [
+                11,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-3"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-jpn-p81657",
+                "men-jpn-p67903"
+              ],
+              [
+                "men-ind-p72435",
+                "men-ind-p70500"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                18,
+                21
+              ],
+              [
+                21,
+                15
+              ],
+              [
+                12,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-3"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-jpn-p86672"
+              ],
+              [
+                "men-ind-p83950"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                17
+              ],
+              [
+                21,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-3"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-jpn-p79906",
+                "men-jpn-p63530"
+              ],
+              [
+                "men-ind-p69560",
+                "men-ind-p77156"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                14
+              ],
+              [
+                21,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-3"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "men-jpn-p97174"
+              ],
+              [
+                "men-ind-p92160"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                12,
+                21
+              ],
+              [
+                21,
+                14
+              ],
+              [
+                21,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-3"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "men-c"
+      },
+      {
+        "id": "men-bwf-35",
+        "stage": "men-group",
+        "round": "D组",
+        "slots": [
+          {
+            "team": "men-ina"
+          },
+          {
+            "team": "men-mya"
+          }
+        ],
+        "order": [
+          1,
+          3,
+          5,
+          4,
+          2
+        ],
+        "scheduled_at": "2026-02-03T17:00:00+08:00",
+        "court": 4,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-4"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-ina",
+            "men-mya"
+          ],
+          "score": [
+            5,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-4"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-ina-p59614"
+              ],
+              [
+                "men-mya-p70870"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                14
+              ],
+              [
+                21,
+                19
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-4"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-ina-p95661"
+              ],
+              [
+                "men-mya-p70362"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                5
+              ],
+              [
+                21,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-4"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-ina-p89808"
+              ],
+              [
+                "men-mya-p94093"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                5
+              ],
+              [
+                21,
+                2
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-4"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-ina-p91130",
+                "men-ina-p63520"
+              ],
+              [
+                "men-mya-p70870",
+                "men-mya-p77818"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                13
+              ],
+              [
+                21,
+                12
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-4"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "men-ina-p68633",
+                "men-ina-p79658"
+              ],
+              [
+                "men-mya-p39784",
+                "men-mya-p94093"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                4
+              ],
+              [
+                21,
+                17
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-4"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "men-d"
+      },
+      {
+        "id": "men-bwf-36",
+        "stage": "men-group",
+        "round": "D组",
+        "slots": [
+          {
+            "team": "men-mas"
+          },
+          {
+            "team": "men-mya"
+          }
+        ],
+        "order": [
+          1,
+          3,
+          5,
+          4,
+          2
+        ],
+        "scheduled_at": "2026-02-04T17:00:00+08:00",
+        "court": 4,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-4"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-mas",
+            "men-mya"
+          ],
+          "score": [
+            5,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-4"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-mas-p68392"
+              ],
+              [
+                "men-mya-p70870"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                18
+              ],
+              [
+                21,
+                19
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-4"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-mas-p75014"
+              ],
+              [
+                "men-mya-p70362"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                10
+              ],
+              [
+                21,
+                14
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-4"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-mas-p82916"
+              ],
+              [
+                "men-mya-p94093"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                11
+              ],
+              [
+                21,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-4"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-mas-p57397",
+                "men-mas-p88322"
+              ],
+              [
+                "men-mya-p70362",
+                "men-mya-p77818"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                11
+              ],
+              [
+                21,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-4"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "men-mas-p56350",
+                "men-mas-p88642"
+              ],
+              [
+                "men-mya-p39784",
+                "men-mya-p94093"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                9
+              ],
+              [
+                21,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-4"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "men-d"
+      },
+      {
+        "id": "men-bwf-33",
+        "stage": "men-group",
+        "round": "D组",
+        "slots": [
+          {
+            "team": "men-ina"
+          },
+          {
+            "team": "men-mas"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-05T17:00:00+08:00",
+        "court": 3,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-4"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-ina",
+            "men-mas"
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-4"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-ina-p60321"
+              ],
+              [
+                "men-mas-p68392"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                16,
+                21
+              ],
+              [
+                19,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-4"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-ina-p68633",
+                "men-ina-p79658"
+              ],
+              [
+                "men-mas-p67949",
+                "men-mas-p88322"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                13,
+                21
+              ],
+              [
+                21,
+                12
+              ],
+              [
+                13,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-4"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-ina-p59614"
+              ],
+              [
+                "men-mas-p75014"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                12
+              ],
+              [
+                14,
+                21
+              ],
+              [
+                21,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-4"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-ina-p99781",
+                "men-ina-p55669"
+              ],
+              [
+                "men-mas-p56350",
+                "men-mas-p88642"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                16,
+                21
+              ],
+              [
+                21,
+                11
+              ],
+              [
+                21,
+                19
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-4"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "men-ina-p95661"
+              ],
+              [
+                "men-mas-p82916"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                17
+              ],
+              [
+                13,
+                21
+              ],
+              [
+                21,
+                16
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-4"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "men-d"
+      },
+      {
+        "id": "men-bwf-40",
+        "stage": "men-knockout",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "group_rank": [
+              "men-a",
+              1
+            ]
+          },
+          {
+            "group_rank": [
+              "men-b",
+              2
+            ]
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-06T17:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-5"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-chn",
+            "men-tpe"
+          ],
+          "score": [
+            3,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-5"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-chn-p89163"
+              ],
+              [
+                "men-tpe-p86114"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                11
+              ],
+              [
+                21,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-chn-p97601",
+                "men-chn-p62220"
+              ],
+              [
+                "men-tpe-p99102",
+                "men-tpe-p76275"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                24,
+                26
+              ],
+              [
+                21,
+                19
+              ],
+              [
+                21,
+                18
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-chn-p73591"
+              ],
+              [
+                "men-tpe-p87375"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                16,
+                21
+              ],
+              [
+                18,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-chn-p59673",
+                "men-chn-p84812"
+              ],
+              [
+                "men-tpe-p92913",
+                "men-tpe-p96514"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                11
+              ],
+              [
+                22,
+                20
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "men-bwf-41",
+        "stage": "men-knockout",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "group_rank": [
+              "men-b",
+              1
+            ]
+          },
+          {
+            "group_rank": [
+              "men-c",
+              2
+            ]
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-06T17:00:00+08:00",
+        "court": 3,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-5"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-kor",
+            "men-ind"
+          ],
+          "score": [
+            3,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-5"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-kor-p97115"
+              ],
+              [
+                "men-ind-p68322"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                18,
+                21
+              ],
+              [
+                21,
+                14
+              ],
+              [
+                26,
+                24
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-kor-p90792",
+                "men-kor-p61444"
+              ],
+              [
+                "men-ind-p69560",
+                "men-ind-p70500"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                11
+              ],
+              [
+                21,
+                13
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-kor-p86607"
+              ],
+              [
+                "men-ind-p93627"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                15,
+                21
+              ],
+              [
+                16,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-kor-p74816",
+                "men-kor-p82494"
+              ],
+              [
+                "men-ind-p77156",
+                "men-ind-p77389"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                11
+              ],
+              [
+                21,
+                16
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "men-bwf-42",
+        "stage": "men-knockout",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "group_rank": [
+              "men-d",
+              2
+            ]
+          },
+          {
+            "group_rank": [
+              "men-c",
+              1
+            ]
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-06T17:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-5"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-mas",
+            "men-jpn"
+          ],
+          "score": [
+            0,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-5"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-mas-p68392"
+              ],
+              [
+                "men-jpn-p86672"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                17,
+                21
+              ],
+              [
+                22,
+                20
+              ],
+              [
+                11,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-mas-p67949",
+                "men-mas-p88322"
+              ],
+              [
+                "men-jpn-p81657",
+                "men-jpn-p67903"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                14,
+                21
+              ],
+              [
+                12,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-mas-p79110"
+              ],
+              [
+                "men-jpn-p97174"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                22,
+                20
+              ],
+              [
+                11,
+                21
+              ],
+              [
+                3,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "men-bwf-43",
+        "stage": "men-knockout",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "group_rank": [
+              "men-a",
+              2
+            ]
+          },
+          {
+            "group_rank": [
+              "men-d",
+              1
+            ]
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-06T17:00:00+08:00",
+        "court": 4,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-5"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-tha",
+            "men-ina"
+          ],
+          "score": [
+            2,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-5"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-tha-p85845"
+              ],
+              [
+                "men-ina-p60321"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                13,
+                21
+              ],
+              [
+                20,
+                22
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-tha-p84102",
+                "men-tha-p65674"
+              ],
+              [
+                "men-ina-p68633",
+                "men-ina-p79658"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                14,
+                21
+              ],
+              [
+                21,
+                15
+              ],
+              [
+                21,
+                17
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-tha-p63171"
+              ],
+              [
+                "men-ina-p59614"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                7,
+                21
+              ],
+              [
+                21,
+                17
+              ],
+              [
+                18,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-tha-p50937",
+                "men-tha-p60060"
+              ],
+              [
+                "men-ina-p99781",
+                "men-ina-p55669"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                19
+              ],
+              [
+                21,
+                18
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "men-tha-p82517"
+              ],
+              [
+                "men-ina-p89808"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                5,
+                21
+              ],
+              [
+                17,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "men-bwf-38",
+        "stage": "men-knockout",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "men-bwf-40"
+          },
+          {
+            "winner": "men-bwf-41"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-07T17:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-5"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-chn",
+            "men-kor"
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-5"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-chn-p89163"
+              ],
+              [
+                "men-kor-p97115"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                19,
+                21
+              ],
+              [
+                21,
+                16
+              ],
+              [
+                13,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-chn-p59673",
+                "men-chn-p84812"
+              ],
+              [
+                "men-kor-p74816",
+                "men-kor-p61444"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                15,
+                21
+              ],
+              [
+                17,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-chn-p73591"
+              ],
+              [
+                "men-kor-p86607"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                13
+              ],
+              [
+                21,
+                19
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-chn-p81798",
+                "men-chn-p68305"
+              ],
+              [
+                "men-kor-p90792",
+                "men-kor-p82494"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                15
+              ],
+              [
+                21,
+                14
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "men-chn-p95516"
+              ],
+              [
+                "men-kor-p86283"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                6
+              ],
+              [
+                21,
+                19
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "men-bwf-39",
+        "stage": "men-knockout",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "men-bwf-42"
+          },
+          {
+            "winner": "men-bwf-43"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-07T17:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-5"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-jpn",
+            "men-ina"
+          ],
+          "score": [
+            3,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-5"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-jpn-p85394"
+              ],
+              [
+                "men-ina-p60321"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                20,
+                22
+              ],
+              [
+                16,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-jpn-p79906",
+                "men-jpn-p63530"
+              ],
+              [
+                "men-ina-p91130",
+                "men-ina-p68633"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                16
+              ],
+              [
+                21,
+                17
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-jpn-p86672"
+              ],
+              [
+                "men-ina-p59614"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                11
+              ],
+              [
+                21,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "men-jpn-p78839",
+                "men-jpn-p79501"
+              ],
+              [
+                "men-ina-p99781",
+                "men-ina-p55669"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                17
+              ],
+              [
+                21,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "men-bwf-37",
+        "stage": "men-knockout",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "men-bwf-38"
+          },
+          {
+            "winner": "men-bwf-39"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-08T18:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-5"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "men-chn",
+            "men-jpn"
+          ],
+          "score": [
+            0,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-5"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "men-chn-p73591"
+              ],
+              [
+                "men-jpn-p86672"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                10,
+                21
+              ],
+              [
+                18,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "men-chn-p59673",
+                "men-chn-p84812"
+              ],
+              [
+                "men-jpn-p79906",
+                "men-jpn-p63530"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                17,
+                21
+              ],
+              [
+                21,
+                14
+              ],
+              [
+                15,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "men-chn-p97345"
+              ],
+              [
+                "men-jpn-p97174"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                24,
+                22
+              ],
+              [
+                17,
+                21
+              ],
+              [
+                18,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-5"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "women-bwf-57",
+        "stage": "women-group",
+        "round": "W组",
+        "slots": [
+          {
+            "team": "women-chn"
+          },
+          {
+            "team": "women-mas"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-04T11:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-6"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "women-chn",
+            "women-mas"
+          ],
+          "score": [
+            4,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-6"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-chn-p92928"
+              ],
+              [
+                "women-mas-p59367"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                18
+              ],
+              [
+                21,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-6"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-chn-p65144",
+                "women-chn-p85914"
+              ],
+              [
+                "women-mas-p80386",
+                "women-mas-p60219"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                10
+              ],
+              [
+                21,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-6"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-chn-p60915"
+              ],
+              [
+                "women-mas-p77296"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                14
+              ],
+              [
+                21,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-6"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "women-chn-p97313",
+                "women-chn-p62035"
+              ],
+              [
+                "women-mas-p23008",
+                "women-mas-p71883"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                13
+              ],
+              [
+                18,
+                21
+              ],
+              [
+                17,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-6"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "women-chn-p69046"
+              ],
+              [
+                "women-mas-p80440"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                11
+              ],
+              [
+                21,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-6"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "women-w"
+      },
+      {
+        "id": "women-bwf-68",
+        "stage": "women-group",
+        "round": "X组",
+        "slots": [
+          {
+            "team": "women-jpn"
+          },
+          {
+            "team": "women-hkg"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-03T11:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-7"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "women-jpn",
+            "women-hkg"
+          ],
+          "score": [
+            5,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-7"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-jpn-p76079"
+              ],
+              [
+                "women-hkg-p73746"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                16
+              ],
+              [
+                24,
+                22
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-7"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-jpn-p87428",
+                "women-jpn-p68282"
+              ],
+              [
+                "women-hkg-p68015",
+                "women-hkg-p75864"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                7
+              ],
+              [
+                21,
+                19
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-7"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-jpn-p68479"
+              ],
+              [
+                "women-hkg-p91021"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                10
+              ],
+              [
+                21,
+                16
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-7"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "women-jpn-p76295",
+                "women-jpn-p66794"
+              ],
+              [
+                "women-hkg-p87893",
+                "women-hkg-p95205"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                13
+              ],
+              [
+                21,
+                12
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-7"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "women-jpn-p34195"
+              ],
+              [
+                "women-hkg-p66266"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                17
+              ],
+              [
+                21,
+                14
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-7"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "women-x"
+      },
+      {
+        "id": "women-bwf-69",
+        "stage": "women-group",
+        "round": "X组",
+        "slots": [
+          {
+            "team": "women-ina"
+          },
+          {
+            "team": "women-hkg"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-04T11:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-7"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "women-ina",
+            "women-hkg"
+          ],
+          "score": [
+            4,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-7"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-ina-p64600"
+              ],
+              [
+                "women-hkg-p86261"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                23
+              ],
+              [
+                19,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-7"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-ina-p79664",
+                "women-ina-p82364"
+              ],
+              [
+                "women-hkg-p68015",
+                "women-hkg-p75864"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                16
+              ],
+              [
+                21,
+                19
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-7"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-ina-p64956"
+              ],
+              [
+                "women-hkg-p73746"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                11
+              ],
+              [
+                22,
+                20
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-7"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "women-ina-p94567",
+                "women-ina-p55481"
+              ],
+              [
+                "women-hkg-p87893",
+                "women-hkg-p95205"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                23
+              ],
+              [
+                21,
+                18
+              ],
+              [
+                21,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-7"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "women-ina-p85048"
+              ],
+              [
+                "women-hkg-p66266"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                17
+              ],
+              [
+                21,
+                14
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-7"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "women-x"
+      },
+      {
+        "id": "women-bwf-66",
+        "stage": "women-group",
+        "round": "X组",
+        "slots": [
+          {
+            "team": "women-jpn"
+          },
+          {
+            "team": "women-ina"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-05T11:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-7"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "women-jpn",
+            "women-ina"
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-7"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-jpn-p76079"
+              ],
+              [
+                "women-ina-p64600"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                14
+              ],
+              [
+                21,
+                16
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-7"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-jpn-p79558",
+                "women-jpn-p68282"
+              ],
+              [
+                "women-ina-p94567",
+                "women-ina-p55481"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                12,
+                21
+              ],
+              [
+                21,
+                18
+              ],
+              [
+                21,
+                23
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-7"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-jpn-p68479"
+              ],
+              [
+                "women-ina-p64956"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                2
+              ],
+              [
+                21,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-7"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "women-jpn-p87428",
+                "women-jpn-p70692"
+              ],
+              [
+                "women-ina-p67761",
+                "women-ina-p88097"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                22,
+                20
+              ],
+              [
+                21,
+                16
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-7"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "women-jpn-p34195"
+              ],
+              [
+                "women-ina-p92444"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                6,
+                21
+              ],
+              [
+                20,
+                22
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-7"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "women-x"
+      },
+      {
+        "id": "women-bwf-77",
+        "stage": "women-group",
+        "round": "Y组",
+        "slots": [
+          {
+            "team": "women-tha"
+          },
+          {
+            "team": "women-mya"
+          }
+        ],
+        "order": [
+          1,
+          3,
+          5,
+          2,
+          4
+        ],
+        "scheduled_at": "2026-02-03T11:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-8"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "women-tha",
+            "women-mya"
+          ],
+          "score": [
+            5,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-8"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-tha-p58271"
+              ],
+              [
+                "women-mya-p62385"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                10
+              ],
+              [
+                21,
+                13
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-8"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-tha-p69463"
+              ],
+              [
+                "women-mya-p57097"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                3
+              ],
+              [
+                21,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-8"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-tha-p72280"
+              ],
+              [
+                "women-mya-p39425"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                9
+              ],
+              [
+                21,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-8"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "women-tha-p76091",
+                "women-tha-p84839"
+              ],
+              [
+                "women-mya-p57097",
+                "women-mya-p62385"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                5
+              ],
+              [
+                21,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-8"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "women-tha-p99375",
+                "women-tha-p88785"
+              ],
+              [
+                "women-mya-p39425",
+                "women-mya-p81382"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                15
+              ],
+              [
+                21,
+                12
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-8"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "women-y"
+      },
+      {
+        "id": "women-bwf-78",
+        "stage": "women-group",
+        "round": "Y组",
+        "slots": [
+          {
+            "team": "women-ind"
+          },
+          {
+            "team": "women-mya"
+          }
+        ],
+        "order": [
+          1,
+          3,
+          5,
+          4,
+          2
+        ],
+        "scheduled_at": "2026-02-04T11:00:00+08:00",
+        "court": 3,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-8"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "women-ind",
+            "women-mya"
+          ],
+          "score": [
+            5,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-8"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-ind-p99042"
+              ],
+              [
+                "women-mya-p62385"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                13
+              ],
+              [
+                21,
+                16
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-8"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-ind-p91807"
+              ],
+              [
+                "women-mya-p57097"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                12
+              ],
+              [
+                21,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-8"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-ind-p88471"
+              ],
+              [
+                "women-mya-p39425"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                9
+              ],
+              [
+                21,
+                12
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-8"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "women-ind-p50322",
+                "women-ind-p57265"
+              ],
+              [
+                "women-mya-p81382",
+                "women-mya-p62385"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                15
+              ],
+              [
+                21,
+                16
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-8"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "women-ind-p71612",
+                "women-ind-p59966"
+              ],
+              [
+                "women-mya-p39425",
+                "women-mya-p57097"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                8
+              ],
+              [
+                21,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-8"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "women-y"
+      },
+      {
+        "id": "women-bwf-75",
+        "stage": "women-group",
+        "round": "Y组",
+        "slots": [
+          {
+            "team": "women-tha"
+          },
+          {
+            "team": "women-ind"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-05T11:00:00+08:00",
+        "court": 3,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-8"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "women-tha",
+            "women-ind"
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-8"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-tha-p58271"
+              ],
+              [
+                "women-ind-p99042"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                14,
+                21
+              ],
+              [
+                21,
+                17
+              ],
+              [
+                18,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-8"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-tha-p66362",
+                "women-tha-p96990"
+              ],
+              [
+                "women-ind-p71612",
+                "women-ind-p59966"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                14,
+                21
+              ],
+              [
+                22,
+                20
+              ],
+              [
+                11,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-8"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-tha-p69463"
+              ],
+              [
+                "women-ind-p91807"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                19
+              ],
+              [
+                21,
+                17
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-8"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "women-tha-p76091",
+                "women-tha-p84839"
+              ],
+              [
+                "women-ind-p94165",
+                "women-ind-p57265"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                19,
+                21
+              ],
+              [
+                21,
+                14
+              ],
+              [
+                21,
+                15
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-8"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "women-tha-p72280"
+              ],
+              [
+                "women-ind-p88471"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                18
+              ],
+              [
+                21,
+                14
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-8"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "women-y"
+      },
+      {
+        "id": "women-bwf-86",
+        "stage": "women-group",
+        "round": "Z组",
+        "slots": [
+          {
+            "team": "women-kor"
+          },
+          {
+            "team": "women-sgp"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-03T11:00:00+08:00",
+        "court": 3,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-9"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "women-kor",
+            "women-sgp"
+          ],
+          "score": [
+            5,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-9"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-kor-p70930"
+              ],
+              [
+                "women-sgp-p83822"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                8
+              ],
+              [
+                21,
+                5
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-9"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-kor-p83419",
+                "women-kor-p71391"
+              ],
+              [
+                "women-sgp-p97698",
+                "women-sgp-p73013"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                9
+              ],
+              [
+                21,
+                11
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-9"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-kor-p66485"
+              ],
+              [
+                "women-sgp-p57465"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                22,
+                20
+              ],
+              [
+                21,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-9"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "women-kor-p57281",
+                "women-kor-p80005"
+              ],
+              [
+                "women-sgp-p84871",
+                "women-sgp-p80097"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                4
+              ],
+              [
+                21,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-9"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "women-kor-p75513"
+              ],
+              [
+                "women-sgp-p65556"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                17,
+                21
+              ],
+              [
+                24,
+                22
+              ],
+              [
+                21,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-9"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "women-z"
+      },
+      {
+        "id": "women-bwf-87",
+        "stage": "women-group",
+        "round": "Z组",
+        "slots": [
+          {
+            "team": "women-tpe"
+          },
+          {
+            "team": "women-sgp"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-04T11:00:00+08:00",
+        "court": 4,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-9"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "women-tpe",
+            "women-sgp"
+          ],
+          "score": [
+            5,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-9"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-tpe-p80862"
+              ],
+              [
+                "women-sgp-p57465"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                12
+              ],
+              [
+                21,
+                12
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-9"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-tpe-p96973",
+                "women-tpe-p69009"
+              ],
+              [
+                "women-sgp-p97698",
+                "women-sgp-p73013"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                13
+              ],
+              [
+                21,
+                14
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-9"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-tpe-p96725"
+              ],
+              [
+                "women-sgp-p65556"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                11
+              ],
+              [
+                21,
+                10
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-9"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "women-tpe-p75270",
+                "women-tpe-p78687"
+              ],
+              [
+                "women-sgp-p80097",
+                "women-sgp-p79396"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                12
+              ],
+              [
+                21,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-9"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "women-tpe-p89583"
+              ],
+              [
+                "women-sgp-p94594"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                15
+              ],
+              [
+                21,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-9"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "women-z"
+      },
+      {
+        "id": "women-bwf-84",
+        "stage": "women-group",
+        "round": "Z组",
+        "slots": [
+          {
+            "team": "women-kor"
+          },
+          {
+            "team": "women-tpe"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-05T11:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-9"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "women-kor",
+            "women-tpe"
+          ],
+          "score": [
+            4,
+            1
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-9"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-kor-p87442"
+              ],
+              [
+                "women-tpe-p80862"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                10
+              ],
+              [
+                21,
+                13
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-9"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-kor-p56706",
+                "women-kor-p83419"
+              ],
+              [
+                "women-tpe-p96973",
+                "women-tpe-p69009"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                6
+              ],
+              [
+                21,
+                6
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-9"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-kor-p70930"
+              ],
+              [
+                "women-tpe-p96725"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                13,
+                21
+              ],
+              [
+                21,
+                14
+              ],
+              [
+                21,
+                14
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-9"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "women-kor-p57281",
+                "women-kor-p80005"
+              ],
+              [
+                "women-tpe-p74561",
+                "women-tpe-p65349"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                19,
+                21
+              ],
+              [
+                19,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-9"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "women-kor-p66485"
+              ],
+              [
+                "women-tpe-p88807"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                18
+              ],
+              [
+                17,
+                21
+              ],
+              [
+                21,
+                8
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-9"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ],
+        "group": "women-z"
+      },
+      {
+        "id": "women-bwf-91",
+        "stage": "women-knockout",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "group_rank": [
+              "women-w",
+              1
+            ]
+          },
+          {
+            "group_rank": [
+              "women-y",
+              2
+            ]
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-06T10:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-10"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "women-chn",
+            "women-ind"
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-10"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-chn-p78116"
+              ],
+              [
+                "women-ind-p99042"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                9
+              ],
+              [
+                21,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-chn-p65144",
+                "women-chn-p85914"
+              ],
+              [
+                "women-ind-p71612",
+                "women-ind-p59966"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                24,
+                22
+              ],
+              [
+                21,
+                18
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-chn-p60915"
+              ],
+              [
+                "women-ind-p91807"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                14,
+                21
+              ],
+              [
+                21,
+                15
+              ],
+              [
+                21,
+                17
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "women-bwf-92",
+        "stage": "women-knockout",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "group_rank": [
+              "women-x",
+              1
+            ]
+          },
+          {
+            "group_rank": [
+              "women-z",
+              2
+            ]
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-06T10:00:00+08:00",
+        "court": 4,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-10"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "women-jpn",
+            "women-tpe"
+          ],
+          "score": [
+            2,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-10"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-jpn-p76079"
+              ],
+              [
+                "women-tpe-p80862"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                13
+              ],
+              [
+                21,
+                16
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-jpn-p87428",
+                "women-jpn-p70692"
+              ],
+              [
+                "women-tpe-p74561",
+                "women-tpe-p65349"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                15
+              ],
+              [
+                21,
+                17
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-jpn-p68479"
+              ],
+              [
+                "women-tpe-p96725"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                17
+              ],
+              [
+                19,
+                21
+              ],
+              [
+                15,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "women-jpn-p76295",
+                "women-jpn-p66794"
+              ],
+              [
+                "women-tpe-p96973",
+                "women-tpe-p78687"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                20,
+                22
+              ],
+              [
+                21,
+                12
+              ],
+              [
+                13,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "women-jpn-p34195"
+              ],
+              [
+                "women-tpe-p89583"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                18,
+                21
+              ],
+              [
+                21,
+                8
+              ],
+              [
+                15,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "women-bwf-93",
+        "stage": "women-knockout",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "group_rank": [
+              "women-x",
+              2
+            ]
+          },
+          {
+            "group_rank": [
+              "women-y",
+              1
+            ]
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-06T10:00:00+08:00",
+        "court": 3,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-10"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "women-ina",
+            "women-tha"
+          ],
+          "score": [
+            3,
+            2
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-10"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-ina-p64600"
+              ],
+              [
+                "women-tha-p58271"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                22,
+                24
+              ],
+              [
+                18,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-ina-p79664",
+                "women-ina-p82364"
+              ],
+              [
+                "women-tha-p66362",
+                "women-tha-p96990"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                14
+              ],
+              [
+                21,
+                18
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-ina-p92444"
+              ],
+              [
+                "women-tha-p69463"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                19
+              ],
+              [
+                17,
+                21
+              ],
+              [
+                13,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "women-ina-p67761",
+                "women-ina-p88097"
+              ],
+              [
+                "women-tha-p76091",
+                "women-tha-p84839"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                13
+              ],
+              [
+                21,
+                9
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 5,
+            "lineup": [
+              [
+                "women-ina-p85048"
+              ],
+              [
+                "women-tha-p72280"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                13
+              ],
+              [
+                21,
+                16
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "women-bwf-94",
+        "stage": "women-knockout",
+        "round": "1/4决赛",
+        "slots": [
+          {
+            "group_rank": [
+              "women-w",
+              2
+            ]
+          },
+          {
+            "group_rank": [
+              "women-z",
+              1
+            ]
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-06T10:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-10"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "women-mas",
+            "women-kor"
+          ],
+          "score": [
+            0,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-10"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-mas-p59367"
+              ],
+              [
+                "women-kor-p87442"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                11,
+                21
+              ],
+              [
+                11,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-mas-p80386",
+                "women-mas-p60219"
+              ],
+              [
+                "women-kor-p56706",
+                "women-kor-p83419"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                13,
+                21
+              ],
+              [
+                9,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-mas-p77296"
+              ],
+              [
+                "women-kor-p66485"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                16,
+                21
+              ],
+              [
+                12,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "women-bwf-89",
+        "stage": "women-knockout",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "women-bwf-91"
+          },
+          {
+            "winner": "women-bwf-92"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-07T10:00:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-10"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "women-chn",
+            "women-tpe"
+          ],
+          "score": [
+            3,
+            0
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-10"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-chn-p78116"
+              ],
+              [
+                "women-tpe-p80862"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                18,
+                21
+              ],
+              [
+                21,
+                17
+              ],
+              [
+                21,
+                16
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-chn-p65144",
+                "women-chn-p85914"
+              ],
+              [
+                "women-tpe-p74561",
+                "women-tpe-p65349"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                11
+              ],
+              [
+                21,
+                7
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-chn-p60915"
+              ],
+              [
+                "women-tpe-p96725"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                16,
+                21
+              ],
+              [
+                21,
+                10
+              ],
+              [
+                21,
+                13
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "women-bwf-90",
+        "stage": "women-knockout",
+        "round": "半决赛",
+        "slots": [
+          {
+            "winner": "women-bwf-93"
+          },
+          {
+            "winner": "women-bwf-94"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-07T10:00:00+08:00",
+        "court": 2,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-10"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "women-ina",
+            "women-kor"
+          ],
+          "score": [
+            1,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-10"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-ina-p64600"
+              ],
+              [
+                "women-kor-p70930"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                5,
+                21
+              ],
+              [
+                4,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-ina-p94567",
+                "women-ina-p55481"
+              ],
+              [
+                "women-kor-p56706",
+                "women-kor-p83419"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                14,
+                21
+              ],
+              [
+                10,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-ina-p92444"
+              ],
+              [
+                "women-kor-p66485"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                14
+              ],
+              [
+                21,
+                13
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 4,
+            "lineup": [
+              [
+                "women-ina-p67761",
+                "women-ina-p88097"
+              ],
+              [
+                "women-kor-p57281",
+                "women-kor-p80005"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                19,
+                21
+              ],
+              [
+                19,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ]
+      },
+      {
+        "id": "women-bwf-88",
+        "stage": "women-knockout",
+        "round": "决赛",
+        "slots": [
+          {
+            "winner": "women-bwf-89"
+          },
+          {
+            "winner": "women-bwf-90"
+          }
+        ],
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "scheduled_at": "2026-02-08T09:30:00+08:00",
+        "court": 1,
+        "schedule_verification": {
+          "source_ids": [
+            "bwf-draw-10"
+          ],
+          "verified_at": "2026-12-31T08:03:26+08:00"
+        },
+        "official_result": {
+          "result_for": [
+            "women-chn",
+            "women-kor"
+          ],
+          "score": [
+            0,
+            3
+          ],
+          "verification": {
+            "source_ids": [
+              "bwf-draw-10"
+            ],
+            "verified_at": "2026-12-31T08:03:26+08:00"
+          }
+        },
+        "matches": [
+          {
+            "position": 1,
+            "lineup": [
+              [
+                "women-chn-p92928"
+              ],
+              [
+                "women-kor-p87442"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                7,
+                21
+              ],
+              [
+                14,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 2,
+            "lineup": [
+              [
+                "women-chn-p65144",
+                "women-chn-p85914"
+              ],
+              [
+                "women-kor-p56706",
+                "women-kor-p83419"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                22,
+                24
+              ],
+              [
+                8,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          },
+          {
+            "position": 3,
+            "lineup": [
+              [
+                "women-chn-p60915"
+              ],
+              [
+                "women-kor-p70930"
+              ]
+            ],
+            "status": "completed",
+            "games": [
+              [
+                21,
+                19
+              ],
+              [
+                10,
+                21
+              ],
+              [
+                17,
+                21
+              ]
+            ],
+            "verification": {
+              "source_ids": [
+                "bwf-draw-10"
+              ],
+              "verified_at": "2026-12-31T08:03:26+08:00"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
