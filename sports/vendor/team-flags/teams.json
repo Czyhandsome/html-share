@@ -12,6 +12,10 @@
       "name": "阿根廷",
       "flag": "4x3/ar.svg"
     },
+    "ARM": {
+      "name": "亚美尼亚",
+      "flag": "4x3/am.svg"
+    },
     "AUS": {
       "name": "澳大利亚",
       "flag": "4x3/au.svg"
@@ -76,6 +80,10 @@
       "name": "古巴",
       "flag": "4x3/cu.svg"
     },
+    "CYP": {
+      "name": "塞浦路斯",
+      "flag": "4x3/cy.svg"
+    },
     "CZE": {
       "name": "捷克",
       "flag": "4x3/cz.svg"
@@ -123,6 +131,10 @@
     "GER": {
       "name": "德国",
       "flag": "4x3/de.svg"
+    },
+    "GHA": {
+      "name": "加纳",
+      "flag": "4x3/gh.svg"
     },
     "GRE": {
       "name": "希腊",
@@ -239,6 +251,10 @@
     "MON": {
       "name": "摩纳哥",
       "flag": "4x3/mc.svg"
+    },
+    "MRI": {
+      "name": "毛里求斯",
+      "flag": "4x3/mu.svg"
     },
     "MYA": {
       "name": "缅甸",
