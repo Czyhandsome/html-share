@@ -8,6 +8,10 @@
       "name": "阿尔及利亚",
       "flag": "4x3/dz.svg"
     },
+    "ANT": {
+      "name": "安提瓜和巴布达",
+      "flag": "4x3/ag.svg"
+    },
     "ARG": {
       "name": "阿根廷",
       "flag": "4x3/ar.svg"
@@ -39,6 +43,10 @@
     "BEL": {
       "name": "比利时",
       "flag": "4x3/be.svg"
+    },
+    "BEN": {
+      "name": "贝宁",
+      "flag": "4x3/bj.svg"
     },
     "BRA": {
       "name": "巴西",
@@ -95,6 +103,10 @@
     "DOM": {
       "name": "多米尼加",
       "flag": "4x3/do.svg"
+    },
+    "ECU": {
+      "name": "厄瓜多尔",
+      "flag": "4x3/ec.svg"
     },
     "EGY": {
       "name": "埃及",
@@ -228,6 +240,10 @@
       "name": "中国澳门",
       "flag": "4x3/mo.svg"
     },
+    "MAD": {
+      "name": "马达加斯加",
+      "flag": "4x3/mg.svg"
+    },
     "MAS": {
       "name": "马来西亚",
       "flag": "4x3/my.svg"
@@ -331,6 +347,10 @@
     "SCO": {
       "name": "苏格兰",
       "flag": "4x3/gb-sct.svg"
+    },
+    "SEN": {
+      "name": "塞内加尔",
+      "flag": "4x3/sn.svg"
     },
     "SGP": {
       "name": "新加坡",
